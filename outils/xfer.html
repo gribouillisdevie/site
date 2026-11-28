@@ -4,6 +4,6 @@
 (async()=>{const q=new URLSearchParams(location.search);const f=q.get('f');const ok=['https://www.instagram.com','https://business.facebook.com','https://www.facebook.com','https://fr.pinterest.com','https://www.tiktok.com'];
 if(!f||!/^[\w\/.\-]+$/.test(f)){document.getElementById('s').textContent='?';return;}
 const r=await fetch('/'+f+'?t='+Date.now());const buf=await r.arrayBuffer();
-for(const o of ok){try{window.opener&&window.opener.postMessage({xfer:f,buf},o);}catch(e){}}
+for(const o of ok){for(const t of [window.opener,window.parent!==window?window.parent:null]){try{t&&t.postMessage({xfer:f,buf},o);}catch(e){}}}
 document.getElementById('s').textContent='OK '+buf.byteLength;setTimeout(()=>window.close(),1500);})();
 </script></body></html>
