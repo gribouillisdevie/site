@@ -1,0 +1,9 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Transfert</title></head><body>
+<p id="s">Transfert…</p>
+<script>
+(async()=>{const q=new URLSearchParams(location.search);const f=q.get('f');const ok=['https://www.instagram.com','https://business.facebook.com','https://www.facebook.com','https://fr.pinterest.com','https://www.tiktok.com'];
+if(!f||!/^[\w\/.\-]+$/.test(f)){document.getElementById('s').textContent='?';return;}
+const r=await fetch('/'+f+'?t='+Date.now());const buf=await r.arrayBuffer();
+for(const o of ok){try{window.opener&&window.opener.postMessage({xfer:f,buf},o);}catch(e){}}
+document.getElementById('s').textContent='OK '+buf.byteLength;setTimeout(()=>window.close(),1500);})();
+</script></body></html>
