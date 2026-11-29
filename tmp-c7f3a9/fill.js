@@ -8,6 +8,7 @@ window.__fill = async (D) => {
     el.dispatchEvent(new Event('blur', { bubbles: true }));
   };
   const clk = el => { const b = el.shadowRoot?.querySelector('button') || el; b.click(); };
+  if (!D.skipPhotos) {
   // video
   for (const v of document.querySelectorAll('[data-testid=video-delete-button]')) { clk(v); await S(800); }
   // photos
@@ -17,8 +18,9 @@ window.__fill = async (D) => {
   const files = [];
   for (const u of D.photos) { const b = await (await fetch(u, { cache: 'no-store' })).blob(); files.push(new File([b], u.split('/').pop(), { type: 'image/jpeg' })); }
   const dt = new DataTransfer(); files.forEach(f => dt.items.add(f));
-  const inp = document.querySelector('input[name=listing-media-upload]'); inp.files = dt.files; inp.dispatchEvent(new Event('change', { bubbles: true }));
+  const inp = document.querySelector('input[name=listing-media-upload]') || document.querySelector('#field-listingImages input[type=file]'); inp.files = dt.files; inp.dispatchEvent(new Event('change', { bubbles: true }));
   log.push('photos uploaded ' + files.length);
+  }
   // digital files
   for (const r of document.querySelectorAll('[data-testid=digital_file_action_remove]')) { clk(r); await S(600); }
   log.push('files left ' + document.querySelectorAll('[data-testid=digital_file_action_remove]').length);
