@@ -268,7 +268,7 @@
     const en=document.documentElement.lang==='en', t=T[en?'en':'fr'], tt=o=>en?o.en:o.fr;
     const c=CATS.find(x=>x.id===p.cat), s=c.subs&&c.subs.find(x=>x.id===p.sub);
     const lettre=p.cat==='lettres';
-    const F=p.livre?[['papier',p.cartes?t.cartes:t.livre,p.prix]]:lettre?[['papier',t.lp,p.pp],['pdf',t.pdf,p.pd],['en_',t.en_,p.pd]]:[['papier',t.papier,'24,00'],['pdf',t.pdf,'10,00']];
+    const F=p.livre?[['papier',p.flab?tt(p.flab):p.cartes?t.cartes:t.livre,p.prix]]:lettre?[['papier',t.lp,p.pp],['pdf',t.pdf,p.pd],['en_',t.en_,p.pd]]:[['papier',t.papier,'24,00'],['pdf',t.pdf,'10,00']];
     if(!F.find(f=>f[0]===fmt)) fmt='papier';
     const id=(en&&p.pen)?p.pen:p[fmt], d=window.ETSY&&ETSY[id];
     const imgs=d?d[1]:[];
@@ -279,8 +279,8 @@
       <div class="main"><div id="mw">${media(imgs[idx],tt(p))}</div>
       <button class="nav-b prev" aria-label="précédente">‹</button><button class="nav-b next" aria-label="suivante">›</button><span class="count">${idx+1} / ${imgs.length}</span></div></div>`
       :`<div class="main art prod"><div class="ph art" style="width:100%;height:100%"><div class="wash w-${p.w}"></div><img src="img/${p.ic}.png" alt=""></div></div>`;
-    const list=p.livre?(p.cartes?t.carL:t.livreL):lettre?(fmt==='papier'?t.lpL:fmt==='pdf'?t.ldL:t.leL):(fmt==='papier'?t.papierL:t.pdfL);
-    const how=p.livre?(p.cartes?t.howCar:t.howLiv):lettre?t.howLL:t.howL;
+    const list=p.lst?tt(p.lst):p.livre?(p.cartes?t.carL:t.livreL):lettre?(fmt==='papier'?t.lpL:fmt==='pdf'?t.ldL:t.leL):(fmt==='papier'?t.papierL:t.pdfL);
+    const how=p.hw?tt(p.hw):p.livre?(p.cartes?t.howCar:t.howLiv):lettre?t.howLL:t.howL;
     document.getElementById('pg').innerHTML=gal+`<div class="info">
       <p class="tag">${tt(c)}${s?' · '+tt(s):''}</p><h1>${tt(p)}</h1><p class="lead">${lead}</p>
       <p class="fmt-l">${t.format}</p>
