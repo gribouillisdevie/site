@@ -21,9 +21,9 @@ for (const p of P) {
   const lettre = p.cat === 'lettres';
   const c = CATS.find(x => x.id === p.cat), s = c.subs && c.subs.find(x => x.id === p.sub);
   const url = `${SITE}/${p.slug}.html`;
-  const genre = p.lot ? 'coffret affiches et cartes à imprimer' : p.cartes ? 'cartes étapes à imprimer' : p.livre ? "livre d'énigmes à imprimer" : lettre ? 'lettres à écrire' : (p.cat === 'voyage' ? 'affiche voyage' : 'affiche personnalisée');
+  const genre = p.sub === 'chasse' ? 'chasse au trésor à imprimer' : p.lot ? 'coffret affiches et cartes à imprimer' : p.cartes ? 'cartes étapes à imprimer' : p.livre ? "livre d'énigmes à imprimer" : lettre ? 'lettres à écrire' : (p.cat === 'voyage' ? 'affiche voyage' : 'affiche personnalisée');
   const title = `${cap(p.fr)} · ${genre} | Gribouillis de vie`;
-  const suite = p.lot ? `Coffret PDF personnalisé (${p.prix} €), en français ou en anglais.` : p.cartes ? `Jeu de cartes A6 en PDF à imprimer (${p.prix} €), aussi en anglais.` : p.livre ? `Livre PDF à imprimer (${p.prix} €), solutions incluses.` : lettre
+  const suite = p.sub === 'chasse' ? `Jeu PDF à imprimer (${p.prix} €), versions 4-7 et 7-10 ans incluses, aussi en anglais.` : p.lot ? `Coffret PDF personnalisé (${p.prix} €), en français ou en anglais.` : p.cartes ? `Jeu de cartes A6 en PDF à imprimer (${p.prix} €), aussi en anglais.` : p.livre ? `Livre PDF à imprimer (${p.prix} €), solutions incluses.` : lettre
     ? `Lettres imprimées livrées en France (${p.pp} €) ou PDF à imprimer (${p.pd} €).`
     : 'Affiche A3 imprimée, livraison offerte en France (24 €), ou PDF à imprimer (10 €).';
   const desc = `${strip(p.dfr)} ${suite}`;
