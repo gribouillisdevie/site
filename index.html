@@ -164,55 +164,150 @@
     .poster .it:nth-child(n+11){display:none}
     section{padding:60px 0}
   }
+
+  /* ===== refonte 2026-12 : beige, marron, kaki ===== */
+  body{background:#fbf8f4}
+  header{background:rgba(251,248,244,.96)}
+  .btn{border-color:#6b5444;color:#6b5444}
+  .btn.full{background:#6b5444;border-color:#6b5444;color:#fff}
+  .cats button.on{background:#6b5444;border-color:#6b5444}
+  .menu{display:flex;gap:26px;align-items:center;font-size:.95rem}
+  .menu>a,.menu>button{border:0;background:none;font:inherit;color:#6b5444;text-decoration:none;cursor:pointer;padding:8px 0;display:flex;align-items:center;gap:5px}
+  .menu>a:hover,.menu>button:hover{color:#2b2420}
+  .menu svg{width:11px;height:11px}
+  .drop{display:none;position:absolute;left:0;right:0;top:100%;background:#fbf8f4;border-top:1px solid #ece3d8;border-bottom:1px solid #ece3d8;box-shadow:0 18px 30px rgba(70,50,30,.10)}
+  .drop.open{display:block}
+  .drop .in{max-width:1080px;margin:0 auto;padding:24px;display:grid;gap:18px}
+  .drop.qui .in{grid-template-columns:repeat(8,1fr)}
+  .drop.qui a{text-align:center;text-decoration:none}
+  .drop.qui img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;margin-bottom:8px}
+  .drop.qui span{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:.8rem;line-height:1.6}
+  .drop.type .in{grid-template-columns:repeat(3,1fr)}
+  .drop.type button{display:flex;gap:14px;align-items:center;text-align:left;border:0;background:none;cursor:pointer;font:inherit;padding:6px;border-radius:10px}
+  .drop.type button:hover{background:#f2ebe2}
+  .drop.type img{width:60px;height:60px;object-fit:cover;border-radius:8px;flex:0 0 60px}
+  .drop.type b{display:block;font-weight:600;font-size:.95rem}
+  .drop.type small{display:block;font-size:.8rem;color:#6e5f54;line-height:1.4}
+  .burger{display:none;border:0;background:none;width:44px;height:44px;cursor:pointer}
+  .hero2{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:50px 0 40px;text-align:left}
+  .hero2 .txt{flex:1 1 420px;min-width:0}
+  .hero2 h1{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.8;color:#2b2420}
+  .hero2 .sub{margin:26px 0 30px;font-size:1.06rem;color:#5e5048;max-width:31em}
+  .hero2 .btns{justify-content:flex-start;margin-top:0}
+  .collage{flex:1 1 480px;min-width:0;position:relative;padding:26px 30px;background:url(img/wash-beige.png) center/contain no-repeat}
+  .collage .g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}
+  .collage .g img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;box-shadow:0 12px 26px rgba(80,60,40,.16)}
+  .collage .g img:first-child{grid-row:span 2;height:100%;aspect-ratio:auto}
+  .collage .d{position:absolute;width:80px}
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .tile{position:relative;display:block;border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:#efe6db;text-decoration:none;cursor:pointer;border:0;padding:0;font:inherit;text-align:left;width:100%}
+  .tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .tile:hover img{transform:scale(1.04)}
+  .tile .lab{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(251,248,244,.95);border-radius:10px;padding:12px 14px}
+  .tile .lab b{display:block;font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:1rem;line-height:1.7;color:#2b2420}
+  .tile .lab small{display:block;font-size:.78rem;line-height:1.45;color:#6e5f54}
+  .tile.on{outline:3px solid #6b5444;outline-offset:3px}
+  .who{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:-20px 0 30px}
+  .who span{background:#efe5d8;border-radius:999px;padding:8px 16px;font-size:.88rem;color:#4d3b2f}
+  .who button{border:0;background:none;cursor:pointer;font:inherit;font-size:.85rem;color:#a0523f;text-decoration:underline}
+  .news{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .news a{display:block;background:#fff;border-radius:12px;overflow:hidden;text-decoration:none}
+  .news img{width:100%;aspect-ratio:1;object-fit:cover}
+  .news div{padding:14px 16px 18px}
+  .news small{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#8a7462}
+  .news b{display:block;font-weight:600;font-size:.95rem;line-height:1.4;margin:6px 0 8px}
+  .news span{font-size:.9rem}
+  @media (max-width:860px){
+    .menu{display:none}.burger{display:block}
+    .menu.open{display:flex;flex-direction:column;align-items:flex-start;gap:4px;position:absolute;left:0;right:0;top:100%;background:#fbf8f4;padding:14px 24px 20px;border-bottom:1px solid #ece3d8}
+    .drop.qui .in{grid-template-columns:repeat(4,1fr)}.drop.type .in{grid-template-columns:1fr}
+    .tiles,.news{grid-template-columns:1fr 1fr}
+    .hero2{padding-top:24px;text-align:center}.hero2 .btns{justify-content:center}.hero2 .sub{margin-left:auto;margin-right:auto}
+    .collage .d{width:52px}
+  }
+  @media (max-width:540px){
+    .hero2 h1{font-size:1.75rem;line-height:1.9}
+    .hero2 .txt{flex-basis:100%}
+    .collage{flex-basis:100%;padding:18px 14px}
+    .collage .g{gap:8px}
+    .tiles{gap:12px}
+    .tile .lab{left:8px;right:8px;bottom:8px;padding:8px 10px}
+    .tile .lab b{font-size:.82rem;line-height:1.6}
+    .tile .lab small{display:none}
+    .news{gap:12px}
+    .drop.qui .in{grid-template-columns:repeat(4,1fr);gap:12px}
+    .collage .d:nth-of-type(1){left:0!important}.collage .d:nth-of-type(2),.collage .d:nth-of-type(3){right:0!important}
+  }
 </style>
 </head>
 <body>
 <div class="noel" style="background:#6e5442;color:#fff;text-align:center;font-size:14px;line-height:1.45;padding:9px 16px"><span data-fr="Noël : commandez avant le 15 décembre pour recevoir vos affiches et lettres imprimées à temps." data-en="Christmas: order by December 15 to receive your printed posters and letters in time.">Noël : commandez avant le 15 décembre pour recevoir vos affiches et lettres imprimées à temps.</span> <a href="coffret-lettres.html" style="color:#f4d9a8;font-weight:600;white-space:nowrap" data-fr="Idée cadeau : le coffret de 41 lettres →" data-en="Gift idea: the 41-letter box →">Idée cadeau : le coffret de 41 lettres →</a></div>
 
 <header>
-  <div class="wrap nav">
+  <div class="wrap nav" style="position:relative">
+    <button class="burger" aria-label="Menu" id="burger"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4d3b2f" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <a class="logo" href="#top"><img src="img/logo.png?v=2" alt="gribouillis de vie" class="logo-img"></a>
-    <nav class="links">
-      <a href="#creations" data-fr="mes créations" data-en="my creations">mes créations</a>
-      <a href="#comment" data-fr="comment ça marche" data-en="how it works">comment ça marche</a>
-      <a href="#moi" data-fr="qui suis-je" data-en="about me">qui suis-je</a>
+    <nav class="menu" id="menu">
+      <button data-drop="qui"><span data-fr="pour qui ?" data-en="who for?">pour qui ?</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <button data-drop="type"><span data-fr="nos créations" data-en="our creations">nos créations</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <a href="#creations" data-cat="coffrets" data-fr="coffrets" data-en="gift sets">coffrets</a>
+      <a href="#moi" data-fr="qui suis-je ?" data-en="about me">qui suis-je ?</a>
       <a href="#faq" data-fr="questions" data-en="questions">questions</a>
       <span class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button></span>
     </nav>
   </div>
+  <div class="drop qui" id="drop-qui"><div class="in" id="drop-qui-in"></div></div>
+  <div class="drop type" id="drop-type"><div class="in" id="drop-type-in"></div></div>
 </header>
 
 <main id="top">
-  <!-- HERO façon affiche -->
-  <div class="hero wrap">
-    <h1 data-fr="pour garder les précieux moments de la vie" data-en="to keep life's precious moments">pour garder les précieux moments de la vie</h1>
-
-    <div class="poster">
-      <div class="it"><img src="img/i-soleil.png" alt=""><span data-fr="mon 1er sourire" data-en="my first smile">mon 1er sourire</span></div>
-      <div class="it"><img src="img/i-poussette.png" alt=""><span data-fr="ma 1ère balade" data-en="my first walk">ma 1ère balade</span></div>
-      <div class="it"><img src="img/i-coeurs-bocal.png" alt=""><span data-fr="ma lettre à ouvrir" data-en="my letter to open">ma lettre à ouvrir</span></div>
-      <div class="it"><img src="img/i-maman.png" alt=""><span data-fr="1 mois de grossesse" data-en="1 month pregnant">1 mois de grossesse</span></div>
-      <div class="it"><img src="img/i-abc.png" alt=""><span data-fr="mon 1er mot" data-en="my first word">mon 1er mot</span></div>
-      <div class="it"><img src="img/i-dent.png" alt=""><span data-fr="ma 1ère dent" data-en="my first tooth">ma 1ère dent</span></div>
-
-      <div class="it"><img src="img/i-poulpe.png" alt=""><span data-fr="mon 1er doudou" data-en="my first cuddly toy">mon 1er doudou</span></div>
-      <div class="center">
-        <div class="wash"></div>
-        <div>
-          <p class="hand" data-fr="affiches, cartes et lettres pour garder vos souvenirs, et des livres d'énigmes pour jouer en famille" data-en="posters, cards and letters to keep your memories, and puzzle books to play together as a family">affiches, cartes et lettres pour garder vos souvenirs, et des livres d'énigmes pour jouer en famille</p>
-          <p class="sub" data-fr="La grossesse, la naissance, les premières fois, les mots qu'on veut transmettre… pour ne rien oublier, et le raconter un jour." data-en="Pregnancy, birth, first times, the words you want to pass on… so you never forget, and can tell the story one day.">La grossesse, la naissance, les premières fois, les mots qu'on veut transmettre… pour ne rien oublier, et le raconter un jour.</p>
-        </div>
+  <div class="hero2 wrap">
+    <div class="txt">
+      <h1 data-fr="pour garder les précieux moments de la vie" data-en="to keep life's precious moments">pour garder les précieux moments de la vie</h1>
+      <p class="sub" data-fr="De la grossesse aux grands-parents : des affiches à dater, des cartes à photographier, des lettres à écrire et des jeux pour se parler. Des souvenirs qui se remplissent au fil des années." data-en="From pregnancy to grandparents: posters to date, cards to photograph, letters to write and games to really talk. Memories that fill up over the years.">De la grossesse aux grands-parents : des affiches à dater, des cartes à photographier, des lettres à écrire et des jeux pour se parler. Des souvenirs qui se remplissent au fil des années.</p>
+      <div class="btns">
+        <a class="btn full" href="#pourqui" data-fr="trouver un cadeau" data-en="find a gift">trouver un cadeau</a>
+        <a class="btn" href="#creations" data-fr="voir toutes les créations" data-en="see all creations">voir toutes les créations</a>
       </div>
-      <div class="it"><img src="img/i-bain.png" alt=""><span data-fr="mon 1er bain" data-en="my first bath">mon 1er bain</span></div>
-      <div class="it"><img src="img/i-lune.png" alt=""><span data-fr="ma 1ère nuit" data-en="my first night">ma 1ère nuit</span></div>
-      <div class="it"><img src="img/i-ballons.png" alt=""><span data-fr="mon 1er anniversaire" data-en="my first birthday">mon 1er anniversaire</span></div>
     </div>
-
-    <div class="btns">
-      <a class="btn full" href="https://www.etsy.com/shop/LesGribouillisDeVie" target="_blank" rel="noopener" data-fr="voir la boutique Etsy" data-en="visit the Etsy shop">voir la boutique Etsy</a>
-      <a class="btn" href="#creations" data-fr="découvrir mes créations" data-en="see my creations">découvrir mes créations</a>
+    <div class="collage">
+      <div class="g">
+        <img src="https://i.etsystatic.com/55991679/r/il/1f6939/8872043658/il_794xN.8872043658_jppc.jpg" alt="Affiche les premières fois de bébé">
+        <img src="https://i.etsystatic.com/55991679/r/il/a03f22/8992780672/il_794xN.8992780672_14aa.jpg" alt="Lettres à ouvrir quand… pour maman">
+        <img src="img/cartes/fr/grossesse_1.jpg" alt="Cartes étapes ma grossesse">
+        <img src="https://i.etsystatic.com/55991679/r/il/b239b6/9044747147/il_794xN.9044747147_l519.jpg" alt="Jeu de questions Toi et moi">
+        <img src="img/livres/4-7ans_1.jpg" alt="Livre d'énigmes 4-7 ans">
+      </div>
+      <img class="d" src="img/i-poulpe.png" alt="" style="left:-14px;top:-18px">
+      <img class="d" src="img/i-ballons-coeurs.png" alt="" style="right:-12px;top:-26px;width:64px">
+      <img class="d" src="img/i-coeurs-bocal.png" alt="" style="right:-12px;bottom:-18px;width:66px">
     </div>
   </div>
+
+  <!-- POUR QUI -->
+  <section id="pourqui" style="padding-bottom:20px">
+    <div class="wrap">
+      <div class="title reveal">
+        <div class="wash w-beige"></div>
+        <h2 data-fr="je cherche un cadeau pour…" data-en="I'm looking for a gift for…">je cherche un cadeau pour…</h2>
+        <p data-fr="Chaque moment de la vie a sa collection." data-en="Every moment of life has its collection.">Chaque moment de la vie a sa collection.</p>
+      </div>
+      <div class="tiles" id="tiles"></div>
+    </div>
+  </section>
+
+  <!-- NOUVEAUTÉS -->
+  <section style="background:#f2ebe2;margin-top:50px">
+    <div class="wrap">
+      <div class="title reveal" style="margin-bottom:34px"><h2 data-fr="les nouveautés" data-en="what's new">les nouveautés</h2></div>
+      <div class="news">
+        <a href="lettres-ouvrir-maman.html"><img src="https://i.etsystatic.com/55991679/r/il/a03f22/8992780672/il_794xN.8992780672_14aa.jpg" alt="" loading="lazy"><div><small data-fr="lettres à écrire" data-en="letters to write">lettres à écrire</small><b data-fr="lettres à ouvrir quand… pour maman" data-en="open when letters for mom">lettres à ouvrir quand… pour maman</b><span data-fr="7,90 € · PDF" data-en="€7.90 · PDF">7,90 € · PDF</span></div></a>
+        <a href="lettres-ouvrir-papa.html"><img src="https://i.etsystatic.com/55991679/r/il/881ef4/8997641938/il_794xN.8997641938_ooob.jpg" alt="" loading="lazy"><div><small data-fr="lettres à écrire" data-en="letters to write">lettres à écrire</small><b data-fr="lettres à ouvrir quand… pour papa" data-en="open when letters for dad">lettres à ouvrir quand… pour papa</b><span data-fr="7,90 € · PDF" data-en="€7.90 · PDF">7,90 € · PDF</span></div></a>
+        <a href="jeu-toi-et-moi.html"><img src="https://i.etsystatic.com/55991679/r/il/b239b6/9044747147/il_794xN.9044747147_l519.jpg" alt="" loading="lazy"><div><small data-fr="jeux de questions" data-en="question games">jeux de questions</small><b data-fr="toi et moi · jeu pour couple" data-en="you and me · couples game">toi et moi · jeu pour couple</b><span data-fr="24,90 € · jeu imprimé" data-en="€24.90 · printed game">24,90 € · jeu imprimé</span></div></a>
+        <a href="enigmes-noel-2-5-ans.html"><img src="img/livres/Noel_2-5ans_1.jpg" alt="" loading="lazy"><div><small data-fr="livres d'énigmes" data-en="puzzle books">livres d'énigmes</small><b data-fr="enquêtes de Noël · 2-5 ans" data-en="Christmas mysteries · ages 2-5">enquêtes de Noël · 2-5 ans</b><span data-fr="5,90 € · PDF" data-en="€5.90 · PDF">5,90 € · PDF</span></div></a>
+      </div>
+    </div>
+  </section>
 
   <!-- CRÉATIONS -->
   <section id="creations">
@@ -224,6 +319,7 @@
         <p class="soon" style="position:relative;display:block;margin-top:10px" data-fr="les commandes se font pour l'instant sur Etsy · bientôt directement ici" data-en="orders currently go through Etsy · soon directly here">les commandes se font pour l'instant sur Etsy · bientôt directement ici</p>
       </div>
 
+      <div class="who" id="who"></div>
       <div class="cats" id="cats"></div>
       <div class="subs" id="subs"></div>
       <div class="grid" id="catalog"></div>
@@ -321,13 +417,14 @@
 <script src="etsy-data.js?v=12"></script>
 <script src="catalog.js?v=10"></script>
 <script>
-  let curCat='all',curSub=null;
+  let curCat='all',curSub=null,COFFRETS=false;
   function renderCatalog(){
     const en=document.documentElement.lang==='en', t=o=>en?o.en:o.fr;
     document.getElementById('cats').innerHTML=CATS.map(c=>`<button data-c="${c.id}" class="${c.id===curCat?'on':''}">${t(c)}</button>`).join('');
     const cat=CATS.find(c=>c.id===curCat);
     document.getElementById('subs').innerHTML=cat.subs?[{id:null,fr:'tout',en:'all'},...cat.subs].map(s=>`<button data-s="${s.id}" class="${s.id===curSub?'on':''}">${t(s)}</button>`).join(''):'';
-    const list=P.filter(p=>(curCat==='all'||p.cat===curCat)&&(!curSub||p.sub===curSub));
+    const W=typeof curWho!=='undefined'&&curWho?WHO.find(w=>w.id===curWho):null;
+    const list=P.filter(p=>(curCat==='all'||p.cat===curCat)&&(!curSub||p.sub===curSub)&&(!W||W.s.includes(p.slug))&&(!COFFRETS||p.pl||p.lot||/^(lot|coffret|chasses-au-tresor-lot|cartes-collection)/.test(p.slug)));
     document.getElementById('catalog').innerHTML=list.map(p=>{
       const c=CATS.find(x=>x.id===p.cat), s=c.subs&&c.subs.find(x=>x.id===p.sub);
       const lettre=p.cat==='lettres', d=window.ETSY&&ETSY[(en&&p.pen)?p.pen:p.papier];
@@ -337,15 +434,60 @@
         <div class="price">${p.pl?(en?`<b>€${p.prix}</b> printed set`:`<b>${p.prix} €</b> lot imprimé`):p.q?(en?`<b>€${p.prix}</b> printed game`:`<b>${p.prix} €</b> jeu imprimé`):p.imp?(en?`<b>€${p.pimp}</b> printed · <b>€${p.prix}</b> PDF`:`<b>${p.pimp} €</b> imprimées · <b>${p.prix} €</b> PDF`):p.livre?(en?`<b>€${p.prix}</b> PDF to print`:`<b>${p.prix} €</b> PDF à imprimer`):lettre?(en?`<b>€${p.pp}</b> printed · <b>€${p.pd}</b> PDF`:`<b>${p.pp} €</b> imprimées · <b>${p.pd} €</b> PDF`):(en?'<b>€24</b> paper · <b>€10</b> PDF':'<b>24 €</b> papier · <b>10 €</b> PDF')}</div>
         <span class="see">${en?'see the product':'voir le produit'} →</span></a>`}).join('');
   }
-  document.getElementById('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;curCat=b.dataset.c;curSub=null;renderCatalog()});
+  document.getElementById('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;curCat=b.dataset.c;curSub=null;COFFRETS=false;if(typeof curWho!=='undefined'){curWho=null;renderWho()}renderCatalog()});
   document.getElementById('subs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;curSub=b.dataset.s==='null'?null:b.dataset.s;renderCatalog()});
+
+  // ===== pour qui ? =====
+  const WHO=[
+    {id:'grossesse',fr:'grossesse',en:'pregnancy',dfr:'affiche à dater, cartes étapes, annonce à la famille',den:'poster to date, milestone cards, family announcement',img:'img/scenes/scene-grossesse-femme-enceinte.jpg',s:['grossesse','cartes-grossesse','cartes-annonce','lot-grossesse-complete','jeu-en-attendant-toi']},
+    {id:'bebe',fr:'bébé',en:'baby',dfr:'affiches premières fois, cartes étapes, coffrets naissance',den:'first times posters, milestone cards, baby sets',img:'img/scenes/scene-bebe-papa-et-fille-accrochent.jpg',s:['bebe','bebe-chretien','bebe-juif','bebe-musulman','fruits-legumes','cartes-bebe','cartes-grandit','lot-naissance']},
+    {id:'parents',fr:'maman & papa',en:'mum & dad',dfr:'affiches, cartes, lettres à ouvrir quand…',den:'posters, cards, open when letters',img:'img/scenes/scene-papa-et-son-fils-devant-le-cadre.jpg',s:['maman','papa','cartes-maman','cartes-papa','lot-jeunes-parents','jeu-nous-jeunes-parents','lettres-ouvrir-maman','lettres-ouvrir-papa','lettres-plus-tard','lettres-souvenirs']},
+    {id:'enfants',fr:'enfants',en:'children',dfr:'premières fois de grand, premières bêtises, jeux Dis-moi tout',den:'big kid firsts, first mischief, Tell me all games',img:'img/scenes/scene-grand-garcon-et-maman.jpg',s:['grand','betises','cartes-betises','cartes-grand','lot-enfance','coffret-enfance','jeu-dis-moi-tout-petit','jeu-dis-moi-tout-grand']},
+    {id:'enigmes',fr:'énigmes & chasses au trésor',en:'mysteries & scavenger hunts',dfr:'Inspecteur Gribouille, de 2 à 12 ans, spécial Noël',den:'Inspector Gribouille, ages 2 to 12, Christmas special',img:'img/livres/4-7ans_1.jpg',s:P.filter(p=>p.cat==='livres').map(p=>p.slug)},
+    {id:'couple',fr:'couple',en:'couple',dfr:'lettres notre histoire, jeu Toi et moi',den:'our story letters, You and me game',img:'ETSY:53ad13/8893432775/1496',s:['jeu-toi-et-moi','lettres-couple']},
+    {id:'mamie',fr:'mamie & papi',en:'grandma & grandpa',dfr:'affiche premières fois, jeu Raconte-moi',den:'first times poster, Tell me your story game',img:'img/scenes/scene-mamie-noel-grands-parents-cadeau.jpg',s:['mamie-papi','jeu-raconte-moi']},
+    {id:'aussi',fr:'et aussi…',en:'and also…',dfr:'voyages, chien & chat, lettres pour vos proches',den:'travel, dogs & cats, letters for loved ones',img:'img/scenes/decor-city-trip-bureau.jpg',s:['chien-chat','city-world-trip','lettres-proches','lettres-reconfort','coffret-lettres','cartes-collection-complete']}
+  ];
+  WHO.forEach(w=>{if(w.img.indexOf('ETSY:')===0){const p=w.img.slice(5).split('/');w.img='https://i.etsystatic.com/55991679/r/il/'+p[0]+'/'+p[1]+'/il_794xN.'+p[1]+'_'+p[2]+'.jpg'}});
+  const TYPES=[
+    {cat:'pf',img:'https://i.etsystatic.com/55991679/r/il/1f6939/8872043658/il_794xN.8872043658_jppc.jpg',dfr:'bébé, enfant, famille, animaux',den:'baby, child, family, pets'},
+    {cat:'dater',img:'https://i.etsystatic.com/55991679/r/il/707ceb/8871943094/il_794xN.8871943094_h5b9.jpg',dfr:'grossesse, bêtises, fruits et légumes',den:'pregnancy, mischief, fruits and veg'},
+    {cat:'cartes',img:'img/cartes/fr/grossesse_1.jpg',dfr:'à photographier, avec l’anecdote au dos',den:'to photograph, with the story on the back'},
+    {cat:'questions',img:'https://i.etsystatic.com/55991679/r/il/b239b6/9044747147/il_794xN.9044747147_l519.jpg',dfr:'100 cartes pour se parler vraiment',den:'100 cards to really talk'},
+    {cat:'lettres',img:'https://i.etsystatic.com/55991679/r/il/a03f22/8992780672/il_794xN.8992780672_14aa.jpg',dfr:'à ouvrir quand…, couple, proches',den:'open when, couple, loved ones'},
+    {cat:'livres',img:'img/livres/Noel_2-5ans_1.jpg',dfr:'Inspecteur Gribouille, chasses au trésor',den:'Inspector Gribouille, scavenger hunts'},
+    {cat:'voyage',img:'img/scenes/decor-city-trip-bureau.jpg',dfr:'city trip et world trip',den:'city trip and world trip'}
+  ];
+  let curWho=null;
+  function lang(){return document.documentElement.lang==='en'}
+  function renderWho(){
+    const en=lang(),t=o=>en?o.en:o.fr;
+    document.getElementById('tiles').innerHTML=WHO.map(w=>`<button class="tile${w.id===curWho?' on':''}" data-w="${w.id}"><img src="${w.img}" alt="" loading="lazy"><span class="lab"><b>${t(w)}</b><small>${en?w.den:w.dfr}</small></span></button>`).join('');
+    document.getElementById('drop-qui-in').innerHTML=WHO.map(w=>`<a href="#creations" data-w="${w.id}"><img src="${w.img}" alt="" loading="lazy"><span>${t(w)}</span></a>`).join('');
+    document.getElementById('drop-type-in').innerHTML=TYPES.map(x=>{const c=CATS.find(c=>c.id===x.cat);return `<button data-c="${x.cat}"><img src="${x.img}" alt="" loading="lazy"><span><b>${t(c)}</b><small>${en?x.den:x.dfr}</small></span></button>`}).join('');
+    const w=WHO.find(w=>w.id===curWho);
+    document.getElementById('who').innerHTML=w?`<span>${en?'for':'pour'} : ${t(w)}</span><button data-clear="1">${en?'see everything':'tout voir'}</button>`:'';
+  }
+  function pickWho(id){curWho=id;curCat='all';curSub=null;renderWho();renderCatalog();closeDrops();document.getElementById('creations').scrollIntoView({behavior:'smooth'})}
+  function pickCat(id){curWho=null;curCat=id;curSub=null;renderWho();renderCatalog();closeDrops();document.getElementById('creations').scrollIntoView({behavior:'smooth'})}
+  function closeDrops(){document.querySelectorAll('.drop').forEach(d=>d.classList.remove('open'));document.getElementById('menu').classList.remove('open')}
+  document.getElementById('tiles').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(b)pickWho(b.dataset.w)});
+  document.getElementById('drop-qui').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(b){e.preventDefault();pickWho(b.dataset.w)}});
+  document.getElementById('drop-type').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pickCat(b.dataset.c)});
+  document.getElementById('who').addEventListener('click',e=>{if(e.target.closest('[data-clear]')){curWho=null;renderWho();renderCatalog()}});
+  document.querySelectorAll('[data-drop]').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById('drop-'+b.dataset.drop),o=d.classList.contains('open');closeDrops();if(!o)d.classList.add('open')}));
+  document.getElementById('burger').addEventListener('click',()=>{const m=document.getElementById('menu');const o=m.classList.contains('open');closeDrops();if(!o)m.classList.add('open')});
+  document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>closeDrops()));
+  document.querySelector('[data-cat="coffrets"]').addEventListener('click',e=>{e.preventDefault();curWho=null;curCat='all';curSub=null;COFFRETS=true;renderWho();renderCatalog();closeDrops();document.getElementById('creations').scrollIntoView({behavior:'smooth'})});
+  document.addEventListener('click',e=>{if(!e.target.closest('header'))closeDrops()});
+  renderWho();
   renderCatalog();
   function setLang(l){
     document.documentElement.lang=l;
     document.querySelectorAll('[data-fr]').forEach(el=>{const t=el.getAttribute('data-'+l); if(t!==null) el.innerHTML=t;});
     document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
     try{localStorage.setItem('gdv-lang',l)}catch(e){}
-    renderCatalog();
+    renderWho();renderCatalog();
   }
   document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
   try{if(localStorage.getItem('gdv-lang')==='en') setLang('en')}catch(e){}
