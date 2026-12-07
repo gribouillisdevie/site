@@ -52,6 +52,22 @@ for (const p of P) {
     .replace('<div class="pgrid" id="pg"></div>', `<div class="pgrid" id="pg">${statique}</div>`)
     .replace("const slug=new URLSearchParams(location.search).get('p');", `const slug='${p.slug}';`)
     .replace("history.replaceState(null,'','?p='+p.slug+'&f='+fmt)", "history.replaceState(null,'','?f='+fmt)")
+
+  if (p.cat === 'livres' && p.sub !== 'chasse') {
+    const enq = `<section class="enq" id="enquete">
+    <span class="badge" data-fr="mini-enquête à résoudre" data-en="mini mystery to solve">mini-enquête à résoudre</span>
+    <h2 data-fr="qui a mangé le dernier biscuit ?" data-en="who ate the last cookie?">qui a mangé le dernier biscuit ?</h2>
+    <p class="clue" data-fr="Indice d'Inspecteur Gribouille : le coupable a des miettes sur <b>tous ses bras</b>… et il en a beaucoup ! Clique sur le suspect." data-en="Inspector Gribouille's clue: the culprit has crumbs on <b>all of its arms</b>… and it has lots of them! Tap the suspect.">Indice d'Inspecteur Gribouille : le coupable a des miettes sur <b>tous ses bras</b>… et il en a beaucoup ! Clique sur le suspect.</p>
+    <div class="sus">
+      <button data-s="ok" style="background:#dfe0cb"><img src="img/i-poulpe.png" alt=""><span data-fr="le poulpe" data-en="the octopus">le poulpe</span></button>
+      <button data-s="no" style="background:#efe2cc"><img src="img/i-lune.png" alt=""><span data-fr="la lune" data-en="the moon">la lune</span></button>
+      <button data-s="no" style="background:#f3e4d6"><img src="img/i-soleil.png" alt=""><span data-fr="le soleil" data-en="the sun">le soleil</span></button>
+    </div>
+    <p class="ans" id="enq-ans" data-fr="Alors, inspecteur ? Qui est le coupable ?" data-en="So, inspector? Who is the culprit?">Alors, inspecteur ? Qui est le coupable ?</p>
+    <script>document.querySelector('.sus').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;document.querySelectorAll('.sus button').forEach(function(x){x.classList.toggle('pick',x===b)});var en=document.documentElement.lang==='en',a=document.getElementById('enq-ans');a.textContent=b.dataset.s==='ok'?(en?'Well done, inspector! Eight arms, eight times more crumbs. The book is full of mysteries like this one.':'Bravo, inspecteur ! Huit bras, huit fois plus de miettes. Le livre contient plein d\\'autres enquêtes comme celle-ci.'):(en?'Not at all! Look closely: who has the most arms?':'Pas du tout ! Regarde bien : qui a le plus de bras ?')});</script>
+  </section>`;
+    html = html.replace('</div></main>', enq + '\n</div></main>');
+  }
   if (!html.includes(`const slug='${p.slug}'`) || !html.includes('rel="canonical"')) throw new Error('Modèle modele-produit.html inattendu pour ' + p.slug);
   fs.writeFileSync(path.join(ROOT, `${p.slug}.html`), html);
   urls.push(url);

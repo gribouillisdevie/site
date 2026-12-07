@@ -203,6 +203,22 @@
     .gal{grid-template-columns:1fr;position:static}
     .thumbs{flex-direction:row;order:2;max-height:none}
   }
+  body{background:#fbf8f4}
+  header{background:rgba(251,248,244,.96)!important}
+  .cta{background:#6b5444}
+  .fmts button.on{border-color:#6b5444;box-shadow:0 0 0 1px #6b5444 inset}
+  .btn{border-color:#6b5444;color:#6b5444}.btn.full{background:#6b5444;color:#fff}
+  .enq{background:#ebe4d3;border-radius:18px;padding:40px 28px;margin:50px 0 20px;text-align:center}
+  .enq .badge{display:inline-block;background:#7d7650;color:#fff;border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:600}
+  .enq h2{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.4rem,3vw,2rem);line-height:1.9;margin:12px 0 6px}
+  .enq .clue{max-width:34em;margin:0 auto 24px;color:#3d3a37}
+  .sus{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:720px;margin:0 auto 20px}
+  .sus button{border:0;border-radius:20px;padding:20px 10px 16px;cursor:pointer;font:600 1rem 'Quicksand';color:#2b2420}
+  .sus button img{height:100px;width:auto;margin:0 auto 10px;animation:wig 2.6s ease-in-out infinite}
+  .sus button.pick{outline:3px solid #6b5444}
+  @keyframes wig{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+  .enq .ans{max-width:720px;margin:0 auto;background:#fffdf8;border:2px dashed #b9ad8a;border-radius:16px;padding:16px 20px;font-weight:600}
+  @media (max-width:540px){.sus{gap:8px}.sus button img{height:64px}.enq{padding:28px 14px}}
 </style>
 </head>
 <body>
@@ -212,7 +228,8 @@
   <div class="wrap nav">
     <a class="logo" href="index.html"><img src="img/logo.png?v=2" alt="gribouillis de vie" class="logo-img"></a>
     <nav class="links">
-      <a href="index.html#creations" data-fr="mes créations" data-en="my creations">mes créations</a>
+      <a href="index.html#pourqui" data-fr="pour qui ?" data-en="who for?">pour qui ?</a>
+      <a href="index.html#creations" data-fr="nos créations" data-en="our creations">nos créations</a>
       <a href="index.html#comment" data-fr="comment ça marche" data-en="how it works">comment ça marche</a>
       <a href="index.html#moi" data-fr="qui suis-je" data-en="about me">qui suis-je</a>
       <a href="index.html#faq" data-fr="questions" data-en="questions">questions</a>
@@ -224,6 +241,18 @@
 <main class="pp"><div class="wrap">
   <a class="back" href="index.html#creations" data-fr="← toutes les créations" data-en="← all creations">← toutes les créations</a>
   <div class="pgrid" id="pg"><div class="info"><p class="tag">livres d'énigmes · par âge</p><h1>59 enquêtes · 4-7 ans</h1><p class="lead">59 enquêtes rigolotes avec les petits monstres des Noisetiers ! Un ballon dans la fenêtre, des chaussettes mélangées, un cookie croqué… Votre enfant lit l'histoire (seul ou avec un grand), observe les suspects et élimine un par un grâce aux indices illustrés.</p></div></div>
+<section class="enq" id="enquete">
+    <span class="badge" data-fr="mini-enquête à résoudre" data-en="mini mystery to solve">mini-enquête à résoudre</span>
+    <h2 data-fr="qui a mangé le dernier biscuit ?" data-en="who ate the last cookie?">qui a mangé le dernier biscuit ?</h2>
+    <p class="clue" data-fr="Indice d'Inspecteur Gribouille : le coupable a des miettes sur <b>tous ses bras</b>… et il en a beaucoup ! Clique sur le suspect." data-en="Inspector Gribouille's clue: the culprit has crumbs on <b>all of its arms</b>… and it has lots of them! Tap the suspect.">Indice d'Inspecteur Gribouille : le coupable a des miettes sur <b>tous ses bras</b>… et il en a beaucoup ! Clique sur le suspect.</p>
+    <div class="sus">
+      <button data-s="ok" style="background:#dfe0cb"><img src="img/i-poulpe.png" alt=""><span data-fr="le poulpe" data-en="the octopus">le poulpe</span></button>
+      <button data-s="no" style="background:#efe2cc"><img src="img/i-lune.png" alt=""><span data-fr="la lune" data-en="the moon">la lune</span></button>
+      <button data-s="no" style="background:#f3e4d6"><img src="img/i-soleil.png" alt=""><span data-fr="le soleil" data-en="the sun">le soleil</span></button>
+    </div>
+    <p class="ans" id="enq-ans" data-fr="Alors, inspecteur ? Qui est le coupable ?" data-en="So, inspector? Who is the culprit?">Alors, inspecteur ? Qui est le coupable ?</p>
+    <script>document.querySelector('.sus').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;document.querySelectorAll('.sus button').forEach(function(x){x.classList.toggle('pick',x===b)});var en=document.documentElement.lang==='en',a=document.getElementById('enq-ans');a.textContent=b.dataset.s==='ok'?(en?'Well done, inspector! Eight arms, eight times more crumbs. The book is full of mysteries like this one.':'Bravo, inspecteur ! Huit bras, huit fois plus de miettes. Le livre contient plein d\'autres enquêtes comme celle-ci.'):(en?'Not at all! Look closely: who has the most arms?':'Pas du tout ! Regarde bien : qui a le plus de bras ?')});</script>
+  </section>
 </div></main>
 
 <footer>

@@ -12,7 +12,7 @@
 <meta property="og:title" content="Le coffret des 5 collections">
 <meta property="og:description" content="Les 41 lettres des 5 collections, avec leurs enveloppes. Lettres imprimées livrées en France (39,90 €) ou PDF à imprimer (24,90 €).">
 <meta property="og:url" content="https://gribouillisdevie.fr/coffret-lettres.html">
-<meta property="og:image" content="https://i.etsystatic.com/55991679/r/il/86c291/8893403417/il_794xN.8893403417_9q3w.jpg">
+<meta property="og:image" content="https://i.etsystatic.com/55991679/r/il/86c291/8893403417/il_1140xN.8893403417_9q3w.jpg">
 <style>
 @font-face{font-family:'Playwrite FR Trad';font-weight:200;font-display:swap;src:url(fonts/playwrite-fr-trad-latin-200-normal.woff2) format('woff2')}
 @font-face{font-family:'Playwrite FR Trad';font-weight:300;font-display:swap;src:url(fonts/playwrite-fr-trad-latin-300-normal.woff2) format('woff2')}
@@ -203,6 +203,22 @@
     .gal{grid-template-columns:1fr;position:static}
     .thumbs{flex-direction:row;order:2;max-height:none}
   }
+  body{background:#fbf8f4}
+  header{background:rgba(251,248,244,.96)!important}
+  .cta{background:#6b5444}
+  .fmts button.on{border-color:#6b5444;box-shadow:0 0 0 1px #6b5444 inset}
+  .btn{border-color:#6b5444;color:#6b5444}.btn.full{background:#6b5444;color:#fff}
+  .enq{background:#ebe4d3;border-radius:18px;padding:40px 28px;margin:50px 0 20px;text-align:center}
+  .enq .badge{display:inline-block;background:#7d7650;color:#fff;border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:600}
+  .enq h2{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.4rem,3vw,2rem);line-height:1.9;margin:12px 0 6px}
+  .enq .clue{max-width:34em;margin:0 auto 24px;color:#3d3a37}
+  .sus{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:720px;margin:0 auto 20px}
+  .sus button{border:0;border-radius:20px;padding:20px 10px 16px;cursor:pointer;font:600 1rem 'Quicksand';color:#2b2420}
+  .sus button img{height:100px;width:auto;margin:0 auto 10px;animation:wig 2.6s ease-in-out infinite}
+  .sus button.pick{outline:3px solid #6b5444}
+  @keyframes wig{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+  .enq .ans{max-width:720px;margin:0 auto;background:#fffdf8;border:2px dashed #b9ad8a;border-radius:16px;padding:16px 20px;font-weight:600}
+  @media (max-width:540px){.sus{gap:8px}.sus button img{height:64px}.enq{padding:28px 14px}}
 </style>
 </head>
 <body>
@@ -212,7 +228,8 @@
   <div class="wrap nav">
     <a class="logo" href="index.html"><img src="img/logo.png?v=2" alt="gribouillis de vie" class="logo-img"></a>
     <nav class="links">
-      <a href="index.html#creations" data-fr="mes créations" data-en="my creations">mes créations</a>
+      <a href="index.html#pourqui" data-fr="pour qui ?" data-en="who for?">pour qui ?</a>
+      <a href="index.html#creations" data-fr="nos créations" data-en="our creations">nos créations</a>
       <a href="index.html#comment" data-fr="comment ça marche" data-en="how it works">comment ça marche</a>
       <a href="index.html#moi" data-fr="qui suis-je" data-en="about me">qui suis-je</a>
       <a href="index.html#faq" data-fr="questions" data-en="questions">questions</a>
