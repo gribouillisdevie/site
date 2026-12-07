@@ -5,12 +5,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cartes étapes · premières fois de bébé · cartes étapes à imprimer | Gribouillis de vie</title>
-<meta name="description" content="30 cartes : premier bain, premier sourire, premiers pas… Jeu de cartes A6 en PDF à imprimer (7,90 €), aussi en anglais.">
+<meta name="description" content="30 cartes : premier bain, premier sourire, premiers pas… Jeu de cartes A6 imprimé (22,90 €), livraison offerte en France, ou PDF à imprimer (7,90 €), aussi en anglais.">
 <link rel="canonical" href="https://gribouillisdevie.fr/cartes-bebe.html">
 <meta property="og:type" content="product">
 <meta property="og:site_name" content="Gribouillis de vie">
 <meta property="og:title" content="Cartes étapes · premières fois de bébé">
-<meta property="og:description" content="30 cartes : premier bain, premier sourire, premiers pas… Jeu de cartes A6 en PDF à imprimer (7,90 €), aussi en anglais.">
+<meta property="og:description" content="30 cartes : premier bain, premier sourire, premiers pas… Jeu de cartes A6 imprimé (22,90 €), livraison offerte en France, ou PDF à imprimer (7,90 €), aussi en anglais.">
 <meta property="og:url" content="https://gribouillisdevie.fr/cartes-bebe.html">
 <meta property="og:image" content="https://gribouillisdevie.fr/img/cartes/fr/bebe_1.jpg">
 <style>
@@ -234,12 +234,12 @@
   </div>
 </footer>
 
-<script src="etsy-data.js?v=8"></script>
-<script src="catalog.js?v=7"></script>
+<script src="etsy-data.js?v=9"></script>
+<script src="catalog.js?v=8"></script>
 <script>
   const slug='cartes-bebe';
   const p=P.find(x=>x.slug===slug)||P[0];
-  let fmt=new URLSearchParams(location.search).get('f')||'papier', idx=0;
+  let fmt=new URLSearchParams(location.search).get('f')||(p.imp?'imp':'papier'), idx=0;
   const T={
     fr:{papier:'affiche papier',pdf:'PDF à imprimer',lp:'lettres imprimées',en_:'PDF en anglais',format:'choisissez le format',
       cta:'commander sur Etsy',note:'Le paiement se fait pour l’instant sur Etsy, en toute sécurité.',
@@ -247,7 +247,9 @@
       papierL:['Une affiche personnalisée, imprimée sur papier épais, format A3 (A4 sur demande)','Le prénom ou le nom de votre choix, ou sans prénom','En français ou en anglais, au choix','Livraison offerte en France, préparée sous 3 à 5 jours','Affiche seule : sans cadre ni tampon'],
       pdfL:['Un fichier PDF personnalisé, en haute qualité','Le prénom ou le nom de votre choix, ou sans prénom','En français ou en anglais, au choix','À imprimer chez vous ou chez un imprimeur, en A3 ou en A4','Aucun envoi postal'],
       livreL:['Un livre PDF au format A4, en français','Les solutions et un diplôme de détective','À imprimer chez vous, autant de fois que vous voulez','Disponible tout de suite après l’achat','Aucun envoi postal'],
-      howLiv:['Commandez sur Etsy, le PDF arrive tout de suite','Imprimez les pages, en couleur ou en noir et blanc','Observez les suspects, lisez les indices… et trouvez le coupable !'],livre:'livre PDF à imprimer',cartes:'cartes PDF à imprimer',
+      howLiv:['Commandez sur Etsy, le PDF arrive tout de suite','Imprimez les pages, en couleur ou en noir et blanc','Observez les suspects, lisez les indices… et trouvez le coupable !'],livre:'livre PDF à imprimer',cartes:'cartes PDF à imprimer',imp:'cartes imprimées',jeu:'jeu imprimé',
+      impL:['Le jeu de cartes A6 imprimé sur papier épais, coins arrondis','Avec leurs dos à remplir (date et souvenir)','En français ou en anglais, au choix','Imprimé et préparé à la main en France','Livraison offerte en France, envoi sous 3 à 5 jours'],
+      howImp:['Choisissez la langue et commandez sur Etsy','Vous recevez les cartes chez vous','Prenez la photo avec la carte, puis écrivez la date et le souvenir au dos'],
       carL:['Un jeu de cartes A6 en PDF, en français','Les planches A4 (4 cartes par page, recto verso, repères de coupe) et un fichier A6 pour l’imprimeur','À imprimer chez vous ou chez un imprimeur, autant de fois que vous voulez','Disponible tout de suite après l’achat','Aucun envoi postal'],
       howCar:['Commandez sur Etsy, le PDF arrive tout de suite','Imprimez et découpez les cartes, sur papier épais','Prenez la photo avec la carte, puis écrivez la date et le souvenir au dos'],
       howL:['Choisissez le format et la langue','Indiquez le prénom à inscrire au moment de la commande','Notez la date de chaque moment, au fil de votre histoire'],
@@ -262,7 +264,9 @@
       papierL:['A personalised poster printed on thick paper, A3 (A4 on request)','The name of your choice, or no name','In French or in English','Free delivery in France, prepared within 3 to 5 days','Poster only: no frame or stamp'],
       pdfL:['A personalised high-quality PDF file','The name of your choice, or no name','In French or in English','Print it at home or at a print shop, A3 or A4','Nothing is shipped'],
       livreL:['An A4 PDF book, in English','Solutions and a detective diploma','Print it at home as many times as you like','Available right after purchase','Nothing is shipped'],
-      howLiv:['Order on Etsy, the PDF arrives straight away','Print the pages, in colour or black and white','Look at the suspects, read the clues… and find the culprit!'],livre:'PDF book to print',cartes:'PDF cards to print',
+      howLiv:['Order on Etsy, the PDF arrives straight away','Print the pages, in colour or black and white','Look at the suspects, read the clues… and find the culprit!'],livre:'PDF book to print',cartes:'PDF cards to print',imp:'printed cards',jeu:'printed game',
+      impL:['The A6 card deck printed on thick card, rounded corners','With backs to fill in (date and memory)','In English or in French','Printed and prepared by hand in France','Free delivery in France, shipped within 3 to 5 days'],
+      howImp:['Choose the language and order on Etsy','The cards are delivered to your home','Take the photo with the card, then write the date and the memory on the back'],
       carL:['A deck of A6 cards as a PDF, in English','US Letter and A4 sheets (4 cards per page, double-sided, cutting marks) and a 4x6 print shop file','Print at home or at a print shop as many times as you like','Available right after purchase','Nothing is shipped'],
       howCar:['Order on Etsy, the PDF arrives straight away','Print and cut the cards on thick paper','Take the photo with the card, then write the date and the memory on the back'],
       howL:['Choose the format and the language','Enter the name when you order','Write down the date of each moment as your story unfolds'],
@@ -276,9 +280,9 @@
     const en=document.documentElement.lang==='en', t=T[en?'en':'fr'], tt=o=>en?o.en:o.fr;
     const c=CATS.find(x=>x.id===p.cat), s=c.subs&&c.subs.find(x=>x.id===p.sub);
     const lettre=p.cat==='lettres';
-    const F=p.livre?[['papier',p.flab?tt(p.flab):p.cartes?t.cartes:t.livre,p.prix]]:lettre?[['papier',t.lp,p.pp],['pdf',t.pdf,p.pd],['en_',t.en_,p.pd]]:[['papier',t.papier,'24,00'],['pdf',t.pdf,'10,00']];
+    const F=p.q?[['papier',t.jeu,p.prix]]:p.livre?[...(p.imp?[['imp',t.imp,p.pimp]]:[]),['papier',p.flab?tt(p.flab):p.cartes?t.cartes:t.livre,p.prix]]:lettre?[['papier',t.lp,p.pp],['pdf',t.pdf,p.pd],['en_',t.en_,p.pd]]:[['papier',t.papier,'24,00'],['pdf',t.pdf,'10,00']];
     if(!F.find(f=>f[0]===fmt)) fmt='papier';
-    const id=(en&&p.pen)?p.pen:p[fmt], d=window.ETSY&&ETSY[id];
+    const id=(en&&p.pen&&fmt!=='imp')?p.pen:p[fmt], d=window.ETSY&&ETSY[id];
     const imgs=d?d[1]:[];
     if(idx>=imgs.length) idx=0;
     const lead=(ETSY[p.papier]&&ETSY[p.papier][0]&&!en)?ETSY[p.papier][0]:(en?p.den:p.dfr);
@@ -287,8 +291,8 @@
       <div class="main"><div id="mw">${media(imgs[idx],tt(p))}</div>
       <button class="nav-b prev" aria-label="précédente">‹</button><button class="nav-b next" aria-label="suivante">›</button><span class="count">${idx+1} / ${imgs.length}</span></div></div>`
       :`<div class="main art prod"><div class="ph art" style="width:100%;height:100%"><div class="wash w-${p.w}"></div><img src="img/${p.ic}.png" alt=""></div></div>`;
-    const list=p.lst?tt(p.lst):p.livre?(p.cartes?t.carL:t.livreL):lettre?(fmt==='papier'?t.lpL:fmt==='pdf'?t.ldL:t.leL):(fmt==='papier'?t.papierL:t.pdfL);
-    const how=p.hw?tt(p.hw):p.livre?(p.cartes?t.howCar:t.howLiv):lettre?t.howLL:t.howL;
+    const list=fmt==='imp'?t.impL:p.lst?tt(p.lst):p.livre?(p.cartes?t.carL:t.livreL):lettre?(fmt==='papier'?t.lpL:fmt==='pdf'?t.ldL:t.leL):(fmt==='papier'?t.papierL:t.pdfL);
+    const how=fmt==='imp'?t.howImp:p.hw?tt(p.hw):p.livre?(p.cartes?t.howCar:t.howLiv):lettre?t.howLL:t.howL;
     document.getElementById('pg').innerHTML=gal+`<div class="info">
       <p class="tag">${tt(c)}${s?' · '+tt(s):''}</p><h1>${tt(p)}</h1><p class="lead">${lead}</p>
       <p class="fmt-l">${t.format}</p>
@@ -296,10 +300,10 @@
       <a class="cta" id="buy" href="${L(id)}" target="_blank" rel="noopener">${t.cta}</a>
       <p class="cta-note">${t.note}</p>
       <div class="det"><h2>${t.what}</h2><ul>${list.map(x=>`<li>${x}</li>`).join('')}</ul>
-      <h2>${t.how}</h2><ul>${how.map(x=>`<li>${x}</li>`).join('')}</ul>${(lettre||p.livre)?'':`<p style="margin-top:18px;font-size:.85rem">${t.lt}</p>`}</div></div>`;
+      <h2>${t.how}</h2><ul>${how.map(x=>`<li>${x}</li>`).join('')}</ul>${(lettre||p.livre||p.q)?'':`<p style="margin-top:18px;font-size:.85rem">${t.lt}</p>`}</div></div>`;
   }
   function media(m,a){return /\.mp4$/.test(m)?`<video src="${m}" autoplay muted loop playsinline controls></video>`:`<img id="mi" src="${etsyImg(m,'794xN')}" alt="${a||''}">`}
-  function show(i){const en=document.documentElement.lang==='en';const d=ETSY[(en&&p.pen)?p.pen:p[fmt]];if(!d)return;const n=d[1].length;idx=(i+n)%n;document.getElementById('mw').innerHTML=media(d[1][idx]);
+  function show(i){const en=document.documentElement.lang==='en';const d=ETSY[(en&&p.pen&&fmt!=='imp')?p.pen:p[fmt]];if(!d)return;const n=d[1].length;idx=(i+n)%n;document.getElementById('mw').innerHTML=media(d[1][idx]);
     document.querySelectorAll('.thumbs button').forEach((b,k)=>b.classList.toggle('on',k===idx));document.querySelector('.count').textContent=(idx+1)+' / '+n;
     const tb=document.querySelectorAll('.thumbs button')[idx];tb&&tb.scrollIntoView({block:'nearest',inline:'nearest'});}
   document.getElementById('pg').addEventListener('click',e=>{
