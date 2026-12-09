@@ -1,7 +1,7 @@
 /* Bulle « énigme offerte + -15 % » : apparaît après quelques secondes, revient à chaque nouvelle visite (fermée = cachée jusqu'à la fin de la visite). */
 (function(){
   var KEY='gdv-bulle-fermee', page=location.pathname;
-  if(/enigme-offerte|merci-enigme/.test(page)) return;
+  if(/enigme-offerte|merci-enigme|free-mystery|thank-you-mystery/.test(page)) return;
   try{ if(sessionStorage.getItem(KEY)) return; }catch(e){}
   var css=document.createElement('style');
   css.textContent=
@@ -17,15 +17,14 @@
   document.head.appendChild(css);
   var d=document.createElement('div');
   d.className='gdv-bulle'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Énigme offerte');
-  d.innerHTML='<button aria-label="Fermer">×</button><b>Une enquête de Noël offerte</b>'+
-    '<p>Une énigme d\'Inspecteur Gribouille à imprimer, et <span class="pct">-15 %</span> sur la boutique.</p>'+
-    '<a class="go" href="enigme-offerte.html">Je la reçois →</a>';
+  function fill(en){ d.setAttribute('aria-label',en?'Free mystery':'Énigme offerte'); d.innerHTML=en?
+    '<button aria-label="Close">×</button><b>A free Christmas mystery</b><p>A printable Inspector Gribouille mystery, and <span class="pct">15% off</span> the shop.</p><a class="go" href="/free-mystery.html">Send it to me →</a>':
+    '<button aria-label="Fermer">×</button><b>Une enquête de Noël offerte</b><p>Une énigme d\'Inspecteur Gribouille à imprimer, et <span class="pct">-15 %</span> sur la boutique.</p><a class="go" href="/enigme-offerte.html">Je la reçois →</a>';
+    d.querySelector('button').onclick=close; d.querySelector('a.go').onclick=function(){ try{sessionStorage.setItem(KEY,1)}catch(e){} }; }
   function close(){ d.classList.remove('on'); try{sessionStorage.setItem(KEY,1)}catch(e){} setTimeout(function(){d.remove()},400); }
-  d.querySelector('button').onclick=close;
-  d.querySelector('a.go').onclick=function(){ try{sessionStorage.setItem(KEY,1)}catch(e){} };
   function isEn(){ if(document.documentElement.lang==='en') return true; try{ if(new URLSearchParams(location.search).get('lang')==='en') return true; if(localStorage.getItem('gdv-lang')==='en') return true; }catch(e){} return false; }
-  function show(){ if(isEn()) return; document.body.appendChild(d); requestAnimationFrame(function(){d.classList.add('on')}); }
+  function show(){ fill(isEn()); document.body.appendChild(d); requestAnimationFrame(function(){d.classList.add('on')}); }
   /* si on passe le site en anglais alors que la bulle est affichée, on la retire */
-  try{ new MutationObserver(function(){ if(document.documentElement.lang==='en' && d.parentNode){ d.remove(); } }).observe(document.documentElement,{attributes:true,attributeFilter:['lang']}); }catch(e){}
+  try{ new MutationObserver(function(){ if(d.parentNode){ fill(document.documentElement.lang==='en'); } }).observe(document.documentElement,{attributes:true,attributeFilter:['lang']}); }catch(e){}
   setTimeout(show,6000);
 })();
