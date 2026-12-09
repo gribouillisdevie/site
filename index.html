@@ -511,7 +511,7 @@
     renderWho();renderCatalog();
   }
   document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
-  try{if(localStorage.getItem('gdv-lang')==='en') setLang('en')}catch(e){}
+  try{var qp=new URLSearchParams(location.search).get('lang');if(qp==='en'||qp==='fr')setLang(qp);else if(localStorage.getItem('gdv-lang')==='en') setLang('en')}catch(e){}
   const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1}):null;
   document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
 </script>
