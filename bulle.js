@@ -23,6 +23,9 @@
   function close(){ d.classList.remove('on'); try{sessionStorage.setItem(KEY,1)}catch(e){} setTimeout(function(){d.remove()},400); }
   d.querySelector('button').onclick=close;
   d.querySelector('a.go').onclick=function(){ try{sessionStorage.setItem(KEY,1)}catch(e){} };
-  function show(){ if(document.documentElement.lang==='en') return; document.body.appendChild(d); requestAnimationFrame(function(){d.classList.add('on')}); }
+  function isEn(){ if(document.documentElement.lang==='en') return true; try{ if(new URLSearchParams(location.search).get('lang')==='en') return true; if(localStorage.getItem('gdv-lang')==='en') return true; }catch(e){} return false; }
+  function show(){ if(isEn()) return; document.body.appendChild(d); requestAnimationFrame(function(){d.classList.add('on')}); }
+  /* si on passe le site en anglais alors que la bulle est affichée, on la retire */
+  try{ new MutationObserver(function(){ if(document.documentElement.lang==='en' && d.parentNode){ d.remove(); } }).observe(document.documentElement,{attributes:true,attributeFilter:['lang']}); }catch(e){}
   setTimeout(show,6000);
 })();
