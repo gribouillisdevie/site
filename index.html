@@ -249,6 +249,21 @@
   @keyframes wig{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
   .enq .ans{max-width:720px;margin:0 auto;background:#fffdf8;border:2px dashed #b9ad8a;border-radius:16px;padding:16px 20px;font-weight:600}
   @media (max-width:540px){.sus{gap:8px}.sus button img{height:64px}.enq{padding:26px 14px}}
+  .avis-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:900px;margin:0 auto}
+  .avis{background:#fffdf8;border:1.5px dashed #b9ad8a;border-radius:18px;padding:26px 26px 22px;position:relative}
+  .avis .st{color:#b8894f;letter-spacing:3px;font-size:1.05rem}
+  .avis blockquote{margin:12px 0 16px;font-size:1rem;line-height:1.7;color:#3d3a37}
+  .avis blockquote:before{content:"“";font-family:Georgia,serif;font-size:2.6rem;line-height:0;vertical-align:-.45em;color:#cdb596;margin-right:4px}
+  .avis,.avis *{text-align:left}
+  .avis .a-who{font-weight:600;font-size:.92rem;color:#6e5240;margin:0;padding:0}
+  .avis .a-what,.avis .tr{margin:0;padding:0}
+  .avis-grid{align-items:start}
+  .avis .a-what{font-size:.82rem;color:#8a857f;margin-top:2px}
+  .avis .tr{font-size:.75rem;color:#a8a29c;font-style:italic;margin-top:6px}
+  .avis-note{text-align:center;margin-top:26px;font-size:.95rem;color:#5e5a56}
+  .avis-note b{color:#b8894f;letter-spacing:2px}
+  .avis-note a{color:#6e5240;font-weight:600}
+  @media(max-width:720px){.avis-grid{grid-template-columns:1fr}}
 </style>
 <meta property="og:image" content="https://gribouillisdevie.fr/img/partage-gribouillis.jpg">
 <meta property="og:image:width" content="1200">
@@ -411,6 +426,33 @@
         <details><summary data-fr="Comment commander ?" data-en="How do I order?">Comment commander ?</summary><p data-fr="Toutes les commandes se font sur ma boutique Etsy, en toute sécurité. Vous choisissez le format et la langue, puis vous indiquez le prénom." data-en="All orders go through my Etsy shop, safely. Choose the format and the language, then add the name.">Toutes les commandes se font sur ma boutique Etsy, en toute sécurité. Vous choisissez le format et la langue, puis vous indiquez le prénom.</p></details>
         <details><summary data-fr="C'est une bonne idée de cadeau de naissance ?" data-en="Is it a good birth gift?">C'est une bonne idée de cadeau de naissance ?</summary><p data-fr="C'est même l'idée de départ : un cadeau original, utile pendant des années, qui devient un vrai souvenir de famille." data-en="That's the whole idea: an original gift, useful for years, that becomes a real family keepsake.">C'est même l'idée de départ : un cadeau original, utile pendant des années, qui devient un vrai souvenir de famille.</p></details>
       </div>
+    </div>
+  </section>
+
+  <!-- AVIS -->
+  <section id="avis" style="background:#f2ebe2">
+    <div class="wrap">
+      <div class="title reveal">
+        <div class="wash w-beige" style="opacity:.6"></div>
+        <h2 data-fr="ce qu'en disent mes clientes" data-en="what my customers say">ce qu'en disent mes clientes</h2>
+      </div>
+      <div class="avis-grid reveal">
+        <div class="avis">
+          <div class="st" aria-label="5 étoiles sur 5">★★★★★</div>
+          <blockquote data-fr="Très belles affiches (et j'ai reçu deux cartes en cadeau, aussi très belles). Stéphanie est très réactive, elle a tout de suite vérifier ce que j'avais commandé (si l'anglais n'était pas une erreur), a pris le temps d'écrire pour me tenir au courant. et je suis très contente de ce cadeau que je vais pouvoir faire à Noël." data-en="Very beautiful posters (and I received two cards as a gift, also very beautiful). Stéphanie is very responsive: she checked my order right away (whether the English wasn't a mistake) and took the time to write to keep me updated. I'm very happy with this gift I'll be giving for Christmas.">Très belles affiches (et j'ai reçu deux cartes en cadeau, aussi très belles). Stéphanie est très réactive, elle a tout de suite vérifier ce que j'avais commandé (si l'anglais n'était pas une erreur), a pris le temps d'écrire pour me tenir au courant. et je suis très contente de ce cadeau que je vais pouvoir faire à Noël.</blockquote>
+          <div class="a-who" data-fr="Mélanie · décembre 2026" data-en="Mélanie · December 2026">Mélanie · décembre 2026</div>
+          <div class="a-what" data-fr="affiche grossesse personnalisée" data-en="personalised pregnancy poster">affiche grossesse personnalisée</div>
+          <div class="tr" data-fr="" data-en="translated from French"></div>
+        </div>
+        <div class="avis">
+          <div class="st" aria-label="5 étoiles sur 5">★★★★★</div>
+          <blockquote data-fr="Je suis très contente de l'affiche qui correspond à mes attentes et qui est très jolie !" data-en="I'm very happy with the poster, it's just what I expected and it's very pretty!">Je suis très contente de l'affiche qui correspond à mes attentes et qui est très jolie !</blockquote>
+          <div class="a-who" data-fr="Acheteuse Etsy · juin 2026" data-en="Etsy buyer · June 2026">Acheteuse Etsy · juin 2026</div>
+          <div class="a-what" data-fr="affiche « mes premières fois » bébé musulman" data-en="“my first moments” poster, Muslim baby">affiche « mes premières fois » bébé musulman</div>
+          <div class="tr" data-fr="" data-en="translated from French"></div>
+        </div>
+      </div>
+      <p class="avis-note reveal"><b>★★★★★</b> <span data-fr="5/5 sur Etsy ·" data-en="5/5 on Etsy ·">5/5 sur Etsy ·</span> <a href="https://www.etsy.com/shop/LesGribouillisDeVie#reviews" target="_blank" rel="noopener" data-fr="voir tous les avis" data-en="see all reviews">voir tous les avis</a></p>
     </div>
   </section>
 
