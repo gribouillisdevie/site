@@ -65,7 +65,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-</head>
+<style>mark{background:#fff3c4;padding:0 4px;border-radius:4px}.lg{text-align:center;margin-bottom:10px}.lg button{border:0;background:none;cursor:pointer;font:500 .85rem 'Quicksand';color:#aaa;padding:4px 8px}.lg button.on{color:#1c1c1c;text-decoration:underline;text-underline-offset:4px}</style></head>
 <body>
 <header>
   <div class="wrap nav">
@@ -80,8 +80,9 @@
   </div>
 </header>
 <main><div class="wrap legal">
-  <h1>Politique de confidentialité</h1>
-  <p class="maj">Dernière mise à jour : 28 novembre 2026</p>
+<div class="lg"><button data-l="fr">FR</button><button data-l="en">EN</button></div>
+<div id="v-fr" lang="fr"><h1>Politique de confidentialité</h1>
+  <p class="maj">Dernière mise à jour : 14 décembre 2026</p>
 
   <h2>Qui s'occupe de tes données ?</h2>
   <p>Le site gribouillisdevie.fr et la newsletter sont tenus par Gribouillis de vie. Pour toute question, tu peux écrire à <a href="mailto:contact@gribouillisdevie.fr">contact@gribouillisdevie.fr</a>.</p>
@@ -109,11 +110,40 @@
   <p>Tu peux demander à voir, corriger ou supprimer tes données, ou t'opposer à leur utilisation, en écrivant à <a href="mailto:contact@gribouillisdevie.fr">contact@gribouillisdevie.fr</a>. Je te réponds sous un mois. Si tu penses que tes droits ne sont pas respectés, tu peux t'adresser à la <a href="https://www.cnil.fr/fr/plaintes" target="_blank" rel="noopener">CNIL</a>.</p>
 
   <h2>Cookies</h2>
-  <p>Le site n'utilise aucun cookie publicitaire ni outil de suivi. Il retient seulement, le temps de ta visite, que tu as fermé la petite bulle de l'énigme offerte (pour ne pas te la remontrer).</p>
+  <p>Le site n'utilise aucun cookie publicitaire ni outil de suivi ou de statistiques. Il retient seulement, dans ton navigateur, trois petites choses utiles au site : la langue choisie (français ou anglais), le fait que tu as fermé la petite bulle de l'énigme offerte (pour ne pas te la remontrer), et le contenu du coffret que tu composes. Rien n'est envoyé à qui que ce soit, et c'est pour cela qu'aucun bandeau d'accord n'est nécessaire.</p>
 
   <h2>Achats</h2>
   <p>Les achats se font sur Etsy. Pour les données liées à une commande, c'est la <a href="https://www.etsy.com/fr/legal/privacy/" target="_blank" rel="noopener">politique de confidentialité d'Etsy</a> qui s'applique.</p>
+
 </div>
+<div id="v-en" lang="en" hidden><h1>Privacy policy</h1>
+<p class="maj">Last updated: December 14, 2026</p>
+<h2>Who looks after your data?</h2>
+<p>The website gribouillisdevie.fr and the newsletter are run by Gribouillis de vie. For any question, write to <a href="mailto:contact@gribouillisdevie.fr">contact@gribouillisdevie.fr</a>.</p>
+<h2>What data do I collect?</h2>
+<p>Only your email address, when you sign up for the newsletter (for example to get the free mystery). I never ask for your name, address or phone number.</p>
+<h2>Why?</h2>
+<ul><li>to send you what you asked for (the free mystery and the discount code);</li><li>to send you, from time to time, news, ideas and offers from the shop.</li></ul>
+<p>I do this because you agreed by ticking the box on the form. You can withdraw your consent at any time.</p>
+<h2>Who can see it?</h2>
+<p>Only me. Emails are sent with <a href="https://www.brevo.com/legal/privacypolicy/" target="_blank" rel="noopener">Brevo</a>, a French service that keeps data in Europe. Your address is never sold, rented or shared.</p>
+<h2>For how long?</h2>
+<p>As long as you are subscribed. If you unsubscribe, your address is removed from the list. If you don't open any email for 3 years, your address is deleted.</p>
+<h2>Unsubscribe</h2>
+<p>Every email has an "unsubscribe" link: one click is enough. You can also write to <a href="mailto:contact@gribouillisdevie.fr">contact@gribouillisdevie.fr</a>.</p>
+<h2>Your rights</h2>
+<p>You can ask to see, correct or delete your data, or object to its use, by writing to <a href="mailto:contact@gribouillisdevie.fr">contact@gribouillisdevie.fr</a>. I will reply within one month. If you feel your rights are not respected, you can contact the French data protection authority, the <a href="https://www.cnil.fr/en" target="_blank" rel="noopener">CNIL</a>.</p>
+<h2>Cookies</h2>
+<p>This website uses no advertising cookies and no tracking or analytics tools. It only remembers, in your browser, three small things the site needs: your language (French or English), the fact that you closed the free-mystery bubble (so it doesn't show again), and the contents of the gift box you put together. Nothing is sent to anyone, which is why no consent banner is needed.</p>
+<h2>Purchases</h2>
+<p>Purchases are made on Etsy. For data related to an order, <a href="https://www.etsy.com/legal/privacy/" target="_blank" rel="noopener">Etsy's privacy policy</a> applies.</p>
+</div>
+</div>
+<script>
+function sl(l){document.getElementById('v-fr').hidden=l!=='fr';document.getElementById('v-en').hidden=l!=='en';document.documentElement.lang=l;document.querySelectorAll('.lg button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));document.querySelectorAll('[data-fr]').forEach(el=>{const t=el.getAttribute('data-'+l);if(t!==null)el.innerHTML=t});try{localStorage.setItem('gdv-lang',l)}catch(e){}}
+document.querySelectorAll('.lg button').forEach(b=>b.addEventListener('click',()=>sl(b.dataset.l)));
+var L='fr';try{var q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='fr')L=q;else if(localStorage.getItem('gdv-lang')==='en')L='en'}catch(e){}sl(L);
+</script>
 </main>
 <footer>
   <div class="wrap">
