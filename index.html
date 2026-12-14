@@ -482,7 +482,7 @@
 </footer>
 
 <script src="etsy-data.js?v=12"></script>
-<script src="catalog.js?v=10"></script>
+<script src="catalog.js?v=11"></script>
 <script>
   let curCat='all',curSub=null,COFFRETS=false;
   function renderCatalog(){
@@ -500,7 +500,7 @@
       const ph=d?`<div class="ph"><img src="${etsyImg(d[1][0],'570xN')}" alt="${t(p)}" loading="lazy"></div>`:`<div class="ph art"><div class="wash w-${p.w}"></div><img src="img/${p.ic}.png" alt=""></div>`;
       return `<a class="prod in" href="${p.slug}.html">${ph}
         <p class="tag">${t(c)}${s?' · '+t(s):''}</p><h3>${t(p)}</h3><p>${en?p.den:p.dfr}</p>
-        <div class="price">${p.pl?(en?`<b>€${p.prix}</b> printed set`:`<b>${p.prix} €</b> lot imprimé`):p.q?(en?`<b>€${p.prix}</b> printed game`:`<b>${p.prix} €</b> jeu imprimé`):p.imp?(en?`<b>€${p.pimp}</b> printed · <b>€${p.prix}</b> PDF`:`<b>${p.pimp} €</b> imprimées · <b>${p.prix} €</b> PDF`):p.livre?(en?`<b>€${p.prix}</b> PDF to print`:`<b>${p.prix} €</b> PDF à imprimer`):lettre?(en?`<b>€${p.pp}</b> printed · <b>€${p.pd}</b> PDF`:`<b>${p.pp} €</b> imprimées · <b>${p.pd} €</b> PDF`):(en?'<b>€24</b> paper · <b>€10</b> PDF':'<b>24 €</b> papier · <b>10 €</b> PDF')}</div>
+        <div class="price">${p.amz?(en?`<b>€${p.prix}</b> hardcover book · soon on Amazon`:`<b>${p.prix} €</b> livre relié · bientôt sur Amazon`):p.pl?(en?`<b>€${p.prix}</b> printed set`:`<b>${p.prix} €</b> lot imprimé`):p.q?(en?`<b>€${p.prix}</b> printed game`:`<b>${p.prix} €</b> jeu imprimé`):p.imp?(en?`<b>€${p.pimp}</b> printed · <b>€${p.prix}</b> PDF`:`<b>${p.pimp} €</b> imprimées · <b>${p.prix} €</b> PDF`):p.livre?(en?`<b>€${p.prix}</b> PDF to print`:`<b>${p.prix} €</b> PDF à imprimer`):lettre?(en?`<b>€${p.pp}</b> printed · <b>€${p.pd}</b> PDF`:`<b>${p.pp} €</b> imprimées · <b>${p.pd} €</b> PDF`):(en?'<b>€24</b> paper · <b>€10</b> PDF':'<b>24 €</b> papier · <b>10 €</b> PDF')}</div>
         <span class="see">${en?'see the product':'voir le produit'} →</span></a>`}).join('');
   }
   document.getElementById('enq-home').addEventListener('click',function(e){var b=e.target.closest('.sus button');if(!b)return;document.querySelectorAll('#enq-home .sus button').forEach(function(x){x.classList.toggle('pick',x===b)});var en=document.documentElement.lang==='en',a=document.getElementById('enq-ans');a.textContent=b.dataset.s==='ok'?(en?'Well done, inspector! Eight arms, eight times more crumbs. The books are full of mysteries like this one.':'Bravo, inspecteur ! Huit bras, huit fois plus de miettes. Les livres contiennent plein d\'autres enquêtes comme celle-ci.'):(en?'Not at all! Look closely: who has the most arms?':'Pas du tout ! Regarde bien : qui a le plus de bras ?')});
@@ -509,8 +509,8 @@
 
   // ===== pour qui ? =====
   const WHO=[
-    {id:'grossesse',fr:'grossesse',en:'pregnancy',dfr:'affiche à dater, cartes étapes, annonce à la famille',den:'poster to date, milestone cards, family announcement',img:'img/scenes/scene-grossesse-femme-enceinte.jpg',s:['grossesse','cartes-grossesse','cartes-annonce','lot-grossesse-complete','jeu-en-attendant-toi']},
-    {id:'bebe',fr:'bébé',en:'baby',dfr:'affiches premières fois, cartes étapes, coffrets naissance',den:'first times posters, milestone cards, baby sets',img:'img/scenes/scene-bebe-papa-et-fille-accrochent.jpg',s:['bebe','bebe-chretien','bebe-juif','bebe-musulman','fruits-legumes','cartes-bebe','cartes-grandit','lot-naissance']},
+    {id:'grossesse',fr:'grossesse',en:'pregnancy',dfr:'affiche à dater, cartes étapes, annonce à la famille',den:'poster to date, milestone cards, family announcement',img:'img/scenes/scene-grossesse-femme-enceinte.jpg',s:['grossesse','cartes-grossesse','cartes-annonce','lot-grossesse-complete','jeu-en-attendant-toi','livre-premieres-fois']},
+    {id:'bebe',fr:'bébé',en:'baby',dfr:'affiches premières fois, cartes étapes, coffrets naissance',den:'first times posters, milestone cards, baby sets',img:'img/scenes/scene-bebe-papa-et-fille-accrochent.jpg',s:['bebe','bebe-chretien','bebe-juif','bebe-musulman','fruits-legumes','cartes-bebe','cartes-grandit','lot-naissance','livre-premieres-fois']},
     {id:'parents',fr:'maman & papa',en:'mum & dad',dfr:'affiches, cartes, lettres à ouvrir quand…',den:'posters, cards, open when letters',img:'img/scenes/scene-papa-et-son-fils-devant-le-cadre.jpg',s:['maman','papa','cartes-maman','cartes-papa','lot-jeunes-parents','jeu-nous-jeunes-parents','lettres-ouvrir-maman','lettres-ouvrir-papa','lettres-plus-tard','lettres-souvenirs']},
     {id:'enfants',fr:'enfants',en:'children',dfr:'premières fois de grand, premières bêtises, jeux Dis-moi tout',den:'big kid firsts, first mischief, Tell me all games',img:'img/scenes/scene-grand-garcon-et-maman.jpg',s:['grand','betises','cartes-betises','cartes-grand','lot-enfance','coffret-enfance','jeu-dis-moi-tout-petit','jeu-dis-moi-tout-grand']},
     {id:'enigmes',fr:'énigmes & chasses au trésor',en:'mysteries & scavenger hunts',dfr:'Inspecteur Gribouille, de 2 à 12 ans, spécial Noël',den:'Inspector Gribouille, ages 2 to 12, Christmas special',img:'img/livres/4-7ans_1.jpg',s:P.filter(p=>p.cat==='livres').map(p=>p.slug)},
