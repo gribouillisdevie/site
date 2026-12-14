@@ -318,7 +318,7 @@
     const list=p.amz?t.amzL:fmt==='imp'?t.impL:p.lst?tt(p.lst):p.livre?(p.cartes?t.carL:t.livreL):lettre?(fmt==='papier'?t.lpL:fmt==='pdf'?t.ldL:t.leL):(fmt==='papier'?t.papierL:t.pdfL);
     const how=p.amz?t.amzH:fmt==='imp'?t.howImp:p.hw?tt(p.hw):p.livre?(p.cartes?t.howCar:t.howLiv):lettre?t.howLL:t.howL;
     document.getElementById('pg').innerHTML=gal+`<div class="info">
-      <p class="tag">${tt(c)}${s?' · '+tt(s):''}</p><h1>${tt(p)}</h1><p class="lead">${lead}</p>
+      <p class="tag">${tt(c)}${s?' · '+tt(s):''}</p><h1>${p.amz?tt(p).replace(/(\d+)/g,'<span style="font-size:.62em">$1</span>'):tt(p)}</h1><p class="lead">${lead}</p>
       <p class="fmt-l">${t.format}</p>
       <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
       ${p.amz?`<span class="cta" id="buy" style="opacity:.75;cursor:default">${t.amzCta}</span>

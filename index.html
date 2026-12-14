@@ -499,7 +499,7 @@
       const lettre=p.cat==='lettres', d=window.ETSY&&ETSY[(en&&p.pen)?p.pen:p.papier];
       const ph=d?`<div class="ph"><img src="${etsyImg(d[1][0],'570xN')}" alt="${t(p)}" loading="lazy"></div>`:`<div class="ph art"><div class="wash w-${p.w}"></div><img src="img/${p.ic}.png" alt=""></div>`;
       return `<a class="prod in" href="${p.slug}.html">${ph}
-        <p class="tag">${t(c)}${s?' · '+t(s):''}</p><h3>${t(p)}</h3><p>${en?p.den:p.dfr}</p>
+        <p class="tag">${t(c)}${s?' · '+t(s):''}</p><h3>${p.amz?t(p).replace(/(\d+)/g,'<span style="font-size:.62em">$1</span>'):t(p)}</h3><p>${en?p.den:p.dfr}</p>
         <div class="price">${p.amz?(en?`<b>€${p.prix}</b> hardcover book · soon on Amazon`:`<b>${p.prix} €</b> livre relié · bientôt sur Amazon`):p.pl?(en?`<b>€${p.prix}</b> printed set`:`<b>${p.prix} €</b> lot imprimé`):p.q?(en?`<b>€${p.prix}</b> printed game`:`<b>${p.prix} €</b> jeu imprimé`):p.imp?(en?`<b>€${p.pimp}</b> printed · <b>€${p.prix}</b> PDF`:`<b>${p.pimp} €</b> imprimées · <b>${p.prix} €</b> PDF`):p.livre?(en?`<b>€${p.prix}</b> PDF to print`:`<b>${p.prix} €</b> PDF à imprimer`):lettre?(en?`<b>€${p.pp}</b> printed · <b>€${p.pd}</b> PDF`:`<b>${p.pp} €</b> imprimées · <b>${p.pd} €</b> PDF`):(en?'<b>€24</b> paper · <b>€10</b> PDF':'<b>24 €</b> papier · <b>10 €</b> PDF')}</div>
         <span class="see">${en?'see the product':'voir le produit'} →</span></a>`}).join('');
   }
