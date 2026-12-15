@@ -255,7 +255,7 @@
 </footer>
 
 <script src="etsy-data.js?v=12"></script>
-<script src="catalog.js?v=13"></script>
+<script src="catalog.js?v=14"></script>
 <script>
   const slug='cartes-betises';
   const p=P.find(x=>x.slug===slug)||P[0];
@@ -301,8 +301,9 @@
     const c=CATS.find(x=>x.id===p.cat), s=c.subs&&c.subs.find(x=>x.id===p.sub);
     const lettre=p.cat==='lettres';
     const F=p.q?[['papier',t.jeu,p.prix]]:p.pl?[['papier',t.lotp,p.prix]]:p.livre?[...(p.imp?[['imp',t.imp,p.pimp]]:[]),['papier',p.flab?tt(p.flab):p.cartes?t.cartes:t.livre,p.prix]]:lettre?[['papier',t.lp,p.pp],['pdf',t.pdf,p.pd],['en_',t.en_,p.pd]]:[['papier',t.papier,'24,00'],['pdf',t.pdf,'10,00']];
+    const az=en?p.amzus:p.amzfr; if(az&&p.livre){F[F.length-1][1]=en?'PDF book to print · on Etsy':'livre PDF à imprimer · sur Etsy';F.push(['amz',en?'printed book · on Amazon':'livre imprimé · sur Amazon',en?p.paus:p.pafr])}
     if(!F.find(f=>f[0]===fmt)) fmt='papier';
-    const id=(en&&p.pen&&fmt!=='imp')?p.pen:p[fmt], d=window.ETSY&&ETSY[id];
+    const id=(en&&p.pen&&fmt!=='imp')?p.pen:p[fmt==='amz'?'papier':fmt], d=window.ETSY&&ETSY[id];
     const imgs=d?d[1]:[];
     if(idx>=imgs.length) idx=0;
     const lead=(ETSY[p.papier]&&ETSY[p.papier][0]&&!en)?ETSY[p.papier][0]:(en?p.den:p.dfr);
@@ -311,15 +312,15 @@
       <div class="main"><div id="mw">${media(imgs[idx],tt(p))}</div>
       <button class="nav-b prev" aria-label="précédente">‹</button><button class="nav-b next" aria-label="suivante">›</button><span class="count">${idx+1} / ${imgs.length}</span></div></div>`
       :`<div class="main art prod"><div class="ph art" style="width:100%;height:100%"><div class="wash w-${p.w}"></div><img src="img/${p.ic}.png" alt=""></div></div>`;
-    const list=fmt==='imp'?t.impL:p.lst?tt(p.lst):p.livre?(p.cartes?t.carL:t.livreL):lettre?(fmt==='papier'?t.lpL:fmt==='pdf'?t.ldL:t.leL):(fmt==='papier'?t.papierL:t.pdfL);
-    const how=fmt==='imp'?t.howImp:p.hw?tt(p.hw):p.livre?(p.cartes?t.howCar:t.howLiv):lettre?t.howLL:t.howL;
+    const list=fmt==='amz'?(en?['A real printed book (paperback)','The solutions are inside the book','Ordered and shipped by Amazon']:['Un vrai livre imprimé (broché)','Les solutions sont dans le livre','Commandé et livré par Amazon']):fmt==='imp'?t.impL:p.lst?tt(p.lst):p.livre?(p.cartes?t.carL:t.livreL):lettre?(fmt==='papier'?t.lpL:fmt==='pdf'?t.ldL:t.leL):(fmt==='papier'?t.papierL:t.pdfL);
+    const how=fmt==='amz'?(en?['Click the button to open the book on Amazon','Order it as usual on Amazon']:['Cliquez sur le bouton pour ouvrir le livre sur Amazon','Commandez-le comme d’habitude sur Amazon']):fmt==='imp'?t.howImp:p.hw?tt(p.hw):p.livre?(p.cartes?t.howCar:t.howLiv):lettre?t.howLL:t.howL;
     document.getElementById('pg').innerHTML=gal+`<div class="info">
       <p class="tag">${tt(c)}${s?' · '+tt(s):''}</p><h1>${tt(p)}</h1><p class="lead">${lead}</p>
       <p class="fmt-l">${t.format}</p>
-      <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
-      <a class="cta" id="buy" href="${L(id)}" target="_blank" rel="noopener">${(en?p.amzus:p.amzfr)?(en?'order the PDF on Etsy':'commander sur Etsy en PDF'):t.cta}</a>
-      <p class="cta-note">${t.note}</p>
-      ${(en?p.amzus:p.amzfr)?`<p class="cta-ou">${en?'or':'ou'}</p><a class="cta cta-amz" href="https://www.amazon.${en?'com':'fr'}/dp/${en?p.amzus:p.amzfr}" target="_blank" rel="noopener">${en?'order the printed book on Amazon':'commander le livre imprimé sur Amazon'}</a><p class="cta-note">${en?'Paperback, shipped by Amazon.':'Livre broché, livré par Amazon.'}</p>`:''}
+      <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${f[0]==='amz'&&en?'$'+f[2]:en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
+      ${fmt==='amz'?`<a class="cta" id="buy" href="https://www.amazon.${en?'com':'fr'}/dp/${az}" target="_blank" rel="noopener">${en?'order on Amazon':'commander sur Amazon'}</a>
+      <p class="cta-note">${en?'Paperback, shipped by Amazon.':'Livre broché, livré par Amazon.'}</p>`:`<a class="cta" id="buy" href="${L(id)}" target="_blank" rel="noopener">${az&&p.livre?(en?'order on Etsy':'commander sur Etsy'):t.cta}</a>
+      <p class="cta-note">${t.note}</p>`}
       <div class="det"><h2>${t.what}</h2><ul>${list.map(x=>`<li>${x}</li>`).join('')}</ul>
       <h2>${t.how}</h2><ul>${how.map(x=>`<li>${x}</li>`).join('')}</ul>${(lettre||p.livre||p.q||p.pl)?'':`<p style="margin-top:18px;font-size:.85rem">${t.lt}</p>`}</div></div>`;
   }
