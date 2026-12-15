@@ -193,6 +193,8 @@
   .fmts button.on{border-color:var(--ink);color:var(--ink);box-shadow:0 0 0 1px var(--ink) inset}
   .cta{display:block;text-align:center;background:var(--ink);color:#fff;text-decoration:none;border-radius:999px;padding:15px 22px;font-weight:600;margin-bottom:10px}
   .cta:hover{opacity:.9}
+  .cta-ou{text-align:center;color:var(--soft);margin:-14px 0 14px;font-size:.95rem}
+  .cta.cta-amz{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
   .cta-note{font-size:.8rem;color:var(--soft);text-align:center;margin-bottom:30px}
   .det h2{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:1.05rem;margin:26px 0 10px}
   .det ul{padding-left:18px;color:var(--soft);font-size:.95rem}
@@ -253,7 +255,7 @@
 </footer>
 
 <script src="etsy-data.js?v=12"></script>
-<script src="catalog.js?v=12"></script>
+<script src="catalog.js?v=13"></script>
 <script>
   const slug='lettres-reconfort';
   const p=P.find(x=>x.slug===slug)||P[0];
@@ -315,8 +317,9 @@
       <p class="tag">${tt(c)}${s?' · '+tt(s):''}</p><h1>${tt(p)}</h1><p class="lead">${lead}</p>
       <p class="fmt-l">${t.format}</p>
       <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
-      <a class="cta" id="buy" href="${L(id)}" target="_blank" rel="noopener">${t.cta}</a>
+      <a class="cta" id="buy" href="${L(id)}" target="_blank" rel="noopener">${(en?p.amzus:p.amzfr)?(en?'order the PDF on Etsy':'commander sur Etsy en PDF'):t.cta}</a>
       <p class="cta-note">${t.note}</p>
+      ${(en?p.amzus:p.amzfr)?`<p class="cta-ou">${en?'or':'ou'}</p><a class="cta cta-amz" href="https://www.amazon.${en?'com':'fr'}/dp/${en?p.amzus:p.amzfr}" target="_blank" rel="noopener">${en?'order the printed book on Amazon':'commander le livre imprimé sur Amazon'}</a><p class="cta-note">${en?'Paperback, shipped by Amazon.':'Livre broché, livré par Amazon.'}</p>`:''}
       <div class="det"><h2>${t.what}</h2><ul>${list.map(x=>`<li>${x}</li>`).join('')}</ul>
       <h2>${t.how}</h2><ul>${how.map(x=>`<li>${x}</li>`).join('')}</ul>${(lettre||p.livre||p.q||p.pl)?'':`<p style="margin-top:18px;font-size:.85rem">${t.lt}</p>`}</div></div>`;
   }
