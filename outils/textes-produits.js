@@ -245,3 +245,4 @@ module.exports = {
     ]
   }
 };
+Object.assign(module.exports, require('./textes-produits-2.js'));
