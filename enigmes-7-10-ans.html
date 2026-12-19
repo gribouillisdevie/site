@@ -288,7 +288,7 @@
 </footer>
 
 <script src="etsy-data.js?v=12"></script>
-<script src="catalog.js?v=24"></script>
+<script src="catalog.js?v=25"></script>
 <script>
   const slug='enigmes-7-10-ans';
   const p=P.find(x=>x.slug===slug)||P[0];
@@ -332,7 +332,7 @@
   function render(){
     const en=document.documentElement.lang==='en', t=T[en?'en':'fr'], tt=o=>en?o.en:o.fr;
     const c=CATS.find(x=>x.id===p.cat), s=c.subs&&c.subs.find(x=>x.id===p.sub);
-    const lettre=p.cat==='lettres';
+    const lettre=(p.cat==='lettres'||p.lettre);
     const F=p.q?[['papier',t.jeu,p.prix]]:p.pl?[['papier',t.lotp,p.prix]]:p.livre?[...(p.imp?[['imp',t.imp,p.pimp]]:[]),['papier',p.flab?tt(p.flab):p.cartes?t.cartes:t.livre,p.prix]]:lettre?[['papier',t.lp,p.pp],['pdf',t.pdf,p.pd],['en_',t.en_,p.pd]]:[['papier',t.papier,'24,00'],['pdf',t.pdf,'10,00']];
     const az=en?p.amzus:p.amzfr; if(az&&p.livre){F[F.length-1][1]=en?'PDF book to print · on Etsy':'livre PDF à imprimer · sur Etsy';F.push(['amz',en?'printed book · on Amazon':'livre imprimé · sur Amazon',en?p.paus:p.pafr])}
     if(!F.find(f=>f[0]===fmt)) fmt='papier';
@@ -358,7 +358,7 @@
       <h2>${t.how}</h2><ul>${how.map(x=>`<li>${x}</li>`).join('')}</ul>${(lettre||p.livre||p.q||p.pl)?'':`<p style="margin-top:18px;font-size:.85rem">${t.lt}</p>`}</div></div>`;
   }
   function media(m,a){return /\.mp4$/.test(m)?`<video src="${m}" autoplay muted loop playsinline controls></video>`:`<img id="mi" src="${etsyImg(m,'794xN')}" alt="${a||''}">`}
-  function show(i){const en=document.documentElement.lang==='en';const d=ETSY[(en&&p.pen&&fmt!=='imp')?p.pen:p[fmt]];if(!d)return;const n=d[1].length;idx=(i+n)%n;document.getElementById('mw').innerHTML=media(d[1][idx],tt(p));
+  function show(i){const en=document.documentElement.lang==='en';const d=ETSY[(en&&p.pen&&fmt!=='imp')?p.pen:p[fmt==='amz'?'papier':fmt]];if(!d)return;const n=d[1].length;idx=(i+n)%n;document.getElementById('mw').innerHTML=media(d[1][idx],en?p.en:p.fr);
     document.querySelectorAll('.thumbs button').forEach((b,k)=>b.classList.toggle('on',k===idx));document.querySelector('.count').textContent=(idx+1)+' / '+n;
     const tb=document.querySelectorAll('.thumbs button')[idx];tb&&tb.scrollIntoView({block:'nearest',inline:'nearest'});}
   document.getElementById('pg').addEventListener('click',e=>{

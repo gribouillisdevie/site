@@ -482,7 +482,7 @@
 </footer>
 
 <script src="etsy-data.js?v=12"></script>
-<script src="catalog.js?v=24"></script>
+<script src="catalog.js?v=25"></script>
 <script>
   let curCat='all',curSub=null,COFFRETS=false;
   function renderCatalog(){
@@ -496,11 +496,11 @@
     const list=P.filter(p=>(curCat==='all'||p.cat===curCat)&&(!curSub||p.sub===curSub)&&(!W||W.s.includes(p.slug))&&(!COFFRETS||p.pl||p.lot||/^(lot|coffret|chasses-au-tresor-lot|cartes-collection)/.test(p.slug)));
     document.getElementById('catalog').innerHTML=list.map(p=>{
       const c=CATS.find(x=>x.id===p.cat), s=c.subs&&c.subs.find(x=>x.id===p.sub);
-      const lettre=p.cat==='lettres', d=window.ETSY&&ETSY[(en&&p.pen)?p.pen:p.papier];
+      const lettre=(p.cat==='lettres'||p.lettre), d=window.ETSY&&ETSY[(en&&p.pen)?p.pen:p.papier];
       const ph=d?`<div class="ph"><img src="${etsyImg(d[1][0],'570xN')}" alt="${t(p)}" loading="lazy"></div>`:`<div class="ph art"><div class="wash w-${p.w}"></div><img src="img/${p.ic}.png" alt=""></div>`;
       return `<a class="prod in" href="${p.slug}.html">${ph}
         <p class="tag">${t(c)}${s?' · '+t(s):''}</p><h3>${t(p)}</h3><p>${en?p.den:p.dfr}</p>
-        <div class="price">${p.amz?(en?`<b>€${p.prix}</b> hardcover book · soon on Amazon`:`<b>${p.prix} €</b> livre relié · bientôt sur Amazon`):p.pl?(en?`<b>€${p.prix}</b> printed set`:`<b>${p.prix} €</b> lot imprimé`):p.q?(en?`<b>€${p.prix}</b> printed game`:`<b>${p.prix} €</b> jeu imprimé`):p.imp?(en?`<b>€${p.pimp}</b> printed · <b>€${p.prix}</b> PDF`:`<b>${p.pimp} €</b> imprimées · <b>${p.prix} €</b> PDF`):p.livre?(en?`<b>€${p.prix}</b> PDF to print`:`<b>${p.prix} €</b> PDF à imprimer`):lettre?(en?`<b>€${p.pp}</b> printed · <b>€${p.pd}</b> PDF`:`<b>${p.pp} €</b> imprimées · <b>${p.pd} €</b> PDF`):(en?'<b>€24</b> paper · <b>€10</b> PDF':'<b>24 €</b> papier · <b>10 €</b> PDF')}</div>
+        <div class="price">${p.amz?(p.amzfr&&!en?`<b>${p.prix} €</b> livre relié · sur Amazon`:en?`<b>€${p.prix}</b> hardcover book · soon on Amazon`:`<b>${p.prix} €</b> livre relié · bientôt sur Amazon`):p.pl?(en?`<b>€${p.prix}</b> printed set`:`<b>${p.prix} €</b> lot imprimé`):p.q?(en?`<b>€${p.prix}</b> printed game`:`<b>${p.prix} €</b> jeu imprimé`):p.imp?(en?`<b>€${p.pimp}</b> printed · <b>€${p.prix}</b> PDF`:`<b>${p.pimp} €</b> imprimées · <b>${p.prix} €</b> PDF`):p.livre?(en?`<b>€${p.prix}</b> PDF to print`:`<b>${p.prix} €</b> PDF à imprimer`):lettre?(en?`<b>€${p.pp}</b> printed · <b>€${p.pd}</b> PDF`:`<b>${p.pp} €</b> imprimées · <b>${p.pd} €</b> PDF`):(en?'<b>€24</b> paper · <b>€10</b> PDF':'<b>24 €</b> papier · <b>10 €</b> PDF')}</div>
         <span class="see">${en?'see the product':'voir le produit'} →</span></a>`}).join('');
   }
   document.getElementById('enq-home').addEventListener('click',function(e){var b=e.target.closest('.sus button');if(!b)return;document.querySelectorAll('#enq-home .sus button').forEach(function(x){x.classList.toggle('pick',x===b)});var en=document.documentElement.lang==='en',a=document.getElementById('enq-ans');a.textContent=b.dataset.s==='ok'?(en?'Well done, inspector! Eight arms, eight times more crumbs. The books are full of mysteries like this one.':'Bravo, inspecteur ! Huit bras, huit fois plus de miettes. Les livres contiennent plein d\'autres enquêtes comme celle-ci.'):(en?'Not at all! Look closely: who has the most arms?':'Pas du tout ! Regarde bien : qui a le plus de bras ?')});

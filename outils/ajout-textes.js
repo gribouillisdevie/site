@@ -68,7 +68,7 @@ for (const [slug, tx] of Object.entries(TEXTES)) {
 
   // Une description sur chaque photo de la galerie.
   html = html.replace("`<img src=\"${etsyImg(m,'340x270')}\" alt=\"\" loading=\"lazy\">`", "`<img src=\"${etsyImg(m,'340x270')}\" alt=\"${tt(p)} · photo ${i+1}\" loading=\"lazy\">`")
-             .replace("document.getElementById('mw').innerHTML=media(d[1][idx]);", "document.getElementById('mw').innerHTML=media(d[1][idx],tt(p));");
+             .replace("document.getElementById('mw').innerHTML=media(d[1][idx]);", "document.getElementById('mw').innerHTML=media(d[1][idx],en?p.en:p.fr);");
 
   // Titre choisi pour Google (sinon raccourci quand il dépasse ce que Google affiche).
   if (tx.titre) html = html.replace(/<title>[^<]*<\/title>/, `<title>${esc(tx.titre)} | Gribouillis de vie</title>`);
