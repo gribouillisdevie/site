@@ -232,7 +232,7 @@ module.exports = {
       "2 versions incluses : 4-7 ans (rébus en dessins, pas besoin de lire) et 7-10 ans (vraies devinettes)",
       "Le guide des parents, la fiche d'enquête, les 8 cartes, 2 cartes « Bravo », une carte vierge et un diplôme de détective",
       "Les solutions",
-      "2 PDF au format A4, en français (9,90 €), téléchargement immédiat"
+      "2 PDF au format A4, en français (5,90 €), téléchargement immédiat"
     ],
     usage: [
       "Imprimez les pages et cachez les cartes en suivant le guide.",
