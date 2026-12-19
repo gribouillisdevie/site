@@ -540,6 +540,66 @@ module.exports = {
     faq: [["Est-ce envoyé par la poste ?", "Non, c'est un PDF à imprimer chez vous, chaque année et pour chacun de vos enfants."], ["Pour quel âge ?", "Pour les enfants de 4 à 10 ans environ : les plus petits le font avec un parent, les plus grands lisent seuls."]]
   },
 
+  'lot-saint-valentin': {
+    titre: "Lot Saint-Valentin à imprimer · affiche couple personnalisée et lettres d'amour",
+    intro: [
+      "Il y a eu ce premier regard, ce premier message, ce premier baiser… et tous ces petits moments qu'on croit ne jamais oublier. Ce lot les garde pour toujours : l'affiche de vos premières fois avec vos deux prénoms au cœur, et 5 lettres d'amour pour enfin écrire ce que l'on n'ose pas toujours dire.",
+      "Un cadeau qui touche en plein cœur pour la Saint-Valentin, un anniversaire de rencontre, des fiançailles ou des noces."
+    ],
+    contenu: [
+      "L'affiche « nos premières fois » personnalisée avec vos deux prénoms : 31 moments de couple à dater, 2 modèles au choix",
+      "5 lettres d'amour à écrire, avec leurs enveloppes, une planche d'étiquettes et un guide d'écriture",
+      "En français ou en anglais, au choix",
+      "14,90 € le lot au lieu de 16,90 € (fichiers PDF, aucun envoi postal)"
+    ],
+    usage: [
+      "Commandez sur Etsy en indiquant vos deux prénoms.",
+      "Vos fichiers sont prêts sous 24 à 48 h.",
+      "Imprimez, datez vos premières fois, écrivez vos lettres… et offrez."
+    ],
+    faq: [["Est-ce envoyé par la poste ?", "Non, ce sont des PDF à imprimer chez vous ou chez un imprimeur. Aucun cadre n'est fourni."], ["Puis-je l'avoir en anglais ?", "Oui, choisissez la langue au moment de commander."]]
+  },
+
+  'lot-future-maman': {
+    titre: "Lot future maman à imprimer · cartes grossesse, annonce à la famille et kit baby shower",
+    intro: [
+      "Neuf mois, ça passe si vite… Ce lot accompagne la future maman du premier « on attend un bébé » jusqu'à la fête prénatale, pour qu'aucun de ces moments ne s'efface.",
+      "Les cartes étapes pour photographier le ventre qui s'arrondit, les cartes pour annoncer la grande nouvelle à la famille, et le kit baby shower pour que chacun laisse un mot à bébé."
+    ],
+    contenu: [
+      "26 cartes étapes « Ma grossesse », en planches A4 et en format A6 pour imprimeur",
+      "11 cartes « Annonce grossesse à la famille » : mamie, papi, tata, tonton, grand frère, grande sœur, parrain, marraine…",
+      "Le kit baby shower : capsule temporelle avec lettres à ouvrir à 1, 10 et 18 ans, et jeux pour la fête",
+      "16,90 € le lot au lieu de 25,86 €, PDF disponibles tout de suite, aussi en anglais"
+    ],
+    usage: [
+      "Téléchargez les PDF juste après l'achat.",
+      "Imprimez chez vous ou chez un imprimeur.",
+      "Prenez les photos, annoncez la nouvelle et fêtez bébé."
+    ],
+    faq: [["Est-ce envoyé par la poste ?", "Non, ce sont des PDF à imprimer chez vous."], ["Existe-t-il en anglais ?", "Oui, une version anglaise du lot existe aussi."]]
+  },
+
+  'lot-lettres-maman-papa': {
+    titre: "Lettres à ouvrir quand… pour maman et papa · lot de 40 lettres à imprimer",
+    intro: [
+      "Ils nous ont tout donné. Ces 40 lettres sont une façon de leur rendre un peu de cet amour : 20 lettres pour maman et 20 lettres pour papa, à ouvrir au bon moment… quand ils ont besoin de rire, d'un câlin, ou simplement de se souvenir à quel point ils sont aimés.",
+      "Le cadeau parfait pour la fête des mères et la fête des pères, un anniversaire, Noël… ou sans raison, juste pour leur dire merci."
+    ],
+    contenu: [
+      "20 lettres « à ouvrir quand… » pour maman, chacune avec son cœur aquarelle",
+      "20 lettres « à ouvrir quand… » pour papa, aux cœurs marron, beige, kaki et bordeaux",
+      "Pour chacun : 20 enveloppes à plier et 20 étiquettes rondes",
+      "12,90 € le lot au lieu de 15,80 €, PDF disponibles tout de suite, aussi en anglais"
+    ],
+    usage: [
+      "Téléchargez les 2 PDF juste après l'achat.",
+      "Imprimez chez vous, sur du papier épais de préférence.",
+      "Écrivez, glissez chaque lettre dans son enveloppe… et offrez."
+    ],
+    faq: [["Est-ce envoyé par la poste ?", "Non, ce sont des PDF à imprimer chez vous."], ["Peut-on les acheter séparément ?", "Oui, les lettres pour maman et les lettres pour papa existent aussi chacune seule."]]
+  },
+
   'interview-anniversaire': {
     titre: "Mes interviews d'anniversaire de 1 à 18 ans · livret souvenir à imprimer",
     intro: [
