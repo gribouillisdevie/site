@@ -518,6 +518,28 @@ module.exports = {
     [["À quel âge les offrir ?", "Quand vous le sentez : à 10 ans, à 18 ans ou le jour où il devient parent à son tour."], faqPdf]
   ),
 
+  'calendrier-ramadan': {
+    titre: "Calendrier du Ramadan pour enfant à imprimer · 30 bonnes actions",
+    intro: [
+      "Et si, cette année, votre enfant vivait le Ramadan avec le cœur ? Chaque soir, il tire sa carte du jour : une bonne action toute simple, faire un câlin, offrir une datte au moment de l'iftar, pardonner à quelqu'un… Il la fait, il coche « fait ! », et vous le voyez rayonner de fierté.",
+      "Puis il retourne la carte : une sourate à apprendre, une histoire de prophète ou un « le savais-tu ? ». Un moment rien qu'à vous, blottis l'un contre l'autre. Et chaque jour, il colorie une étoile sur son chemin du Ramadan… jusqu'à l'Aïd."
+    ],
+    contenu: [
+      "Une couverture avec son prénom et le mode d'emploi",
+      "« Mon chemin du Ramadan » : 30 étoiles à colorier, une par jour",
+      "30 cartes recto verso illustrées à l'aquarelle : 30 bonnes actions au recto",
+      "Au verso : 10 sourates courtes en phonétique avec leur sens, 10 histoires de prophètes avec leur leçon, 10 « le savais-tu ? »",
+      "Sur chaque carte, « les mots à connaître » pour expliquer simplement iftar, dou'a, ablutions, Kaaba…",
+      "PDF de 18 pages à imprimer (8,90 €), disponible tout de suite après l'achat, aussi en anglais"
+    ],
+    usage: [
+      "Téléchargez le PDF juste après l'achat.",
+      "Imprimez les cartes en recto verso (bord long), puis découpez-les.",
+      "Chaque soir, une carte, une bonne action, un moment ensemble."
+    ],
+    faq: [["Est-ce envoyé par la poste ?", "Non, c'est un PDF à imprimer chez vous, chaque année et pour chacun de vos enfants."], ["Pour quel âge ?", "Pour les enfants de 4 à 10 ans environ : les plus petits le font avec un parent, les plus grands lisent seuls."]]
+  },
+
   'interview-anniversaire': {
     titre: "Mes interviews d'anniversaire de 1 à 18 ans · livret souvenir à imprimer",
     intro: [
