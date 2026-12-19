@@ -518,6 +518,27 @@ module.exports = {
     [["À quel âge les offrir ?", "Quand vous le sentez : à 10 ans, à 18 ans ou le jour où il devient parent à son tour."], faqPdf]
   ),
 
+  'interview-anniversaire': {
+    titre: "Mes interviews d'anniversaire de 1 à 18 ans · livret souvenir à imprimer",
+    intro: [
+      "Il y a des choses qu'on croit ne jamais oublier… son premier mot préféré, sa peur des orages, ce qu'il voulait faire « quand il serait grand ». Et puis les années passent, si vite.",
+      "Chaque année, le jour de son anniversaire, votre enfant répond aux mêmes questions, et vous essayez de deviner ses réponses. Le jour de ses 18 ans, vous lui offrez le livret : toute son enfance, racontée par lui-même, avec son écriture qui grandit page après page. Un cadeau qui le fera rire… et pleurer un peu aussi."
+    ],
+    contenu: [
+      "Pour chaque âge de 1 à 18 ans, 3 pages : « j'ai … ans », « ma vie à … ans » et « devine mes réponses »",
+      "Sa photo, sa main, sa taille, ses préférés, ses peurs, ses fiertés et son plus beau souvenir de l'année",
+      "Un mot doux des parents chaque année",
+      "3 pages bonus : ma main qui grandit, ma courbe de taille, ce qui a changé de 1 à 18 ans",
+      "PDF de 58 pages à imprimer (8,90 €), A4 et lettre US, disponible tout de suite après l'achat, aussi en anglais"
+    ],
+    usage: [
+      "Téléchargez le PDF juste après l'achat.",
+      "Chaque année, le jour de son anniversaire, imprimez les 3 pages de son âge et remplissez-les ensemble.",
+      "Le jour de ses 18 ans, offrez-lui le livret."
+    ],
+    faq: [["Est-ce envoyé par la poste ?", "Non, c'est un PDF à imprimer chez vous, autant de fois que vous voulez."], ["Et si on commence après 1 an ?", "Aucun souci : commencez à l'âge de votre enfant, chaque année a ses propres pages."]]
+  },
+
   'kit-baby-shower': {
     titre: "Kit baby shower à imprimer · capsule temporelle et jeux",
     intro: [
