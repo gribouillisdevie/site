@@ -518,6 +518,29 @@ module.exports = {
     [["À quel âge les offrir ?", "Quand vous le sentez : à 10 ans, à 18 ans ou le jour où il devient parent à son tour."], faqPdf]
   ),
 
+  'kit-baby-shower': {
+    titre: "Kit baby shower à imprimer · capsule temporelle et jeux",
+    intro: [
+      "Et si votre baby shower laissait à bébé un vrai trésor ? Le jour de la fête, chacun écrit une lettre pour bébé : une à ouvrir pour ses 1 an, une pour ses 10 ans, une pour ses 18 ans. Les enveloppes sont glissées dans la capsule, et les parents la gardent précieusement jusqu'au grand jour.",
+      "Imaginez-le à 18 ans, en train de lire les mots que sa famille et vos amis ont écrits pour lui, avant même sa naissance. Leurs espoirs, leurs conseils, leur amour… intacts, des années plus tard."
+    ],
+    contenu: [
+      "La couverture « notre capsule temporelle », avec les 3 étapes expliquées",
+      "3 lettres à écrire : pour ses 1 an, pour ses 10 ans, pour ses 18 ans",
+      "« Le jour de ta naissance » : la météo, la chanson du moment, ce que papa a dit en voyant bébé… le monde tel qu'il était",
+      "Les étiquettes des enveloppes et la liste « ils t'ont écrit »",
+      "Mes pronostics, mon conseil et mon vœu pour toi, bébé",
+      "3 jeux : le quiz de la future maman, le bingo des cadeaux, le tour de ventre",
+      "PDF de 13 pages à imprimer (6,90 €), disponible tout de suite après l'achat, aussi en anglais"
+    ],
+    usage: [
+      "Téléchargez le PDF juste après l'achat.",
+      "Imprimez autant de pages que vous avez d'invités, chez vous ou en imprimerie.",
+      "Le jour de la fête, chacun écrit, joue, rit… et laisse une trace pour bébé."
+    ],
+    faq: [["Est-ce envoyé par la poste ?", "Non, c'est un PDF à imprimer chez vous, autant de fois que vous voulez."], ["Quel format de papier ?", "Le fichier est au format lettre US et s'imprime parfaitement sur une feuille A4."]]
+  },
+
   'lettres-ouvrir-papa': {
     titre: "Lettres à ouvrir quand… pour papa",
     intro: [
