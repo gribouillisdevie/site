@@ -605,21 +605,21 @@ module.exports = {
   },
 
   'livre-premieres-fois': {
-    titre: "Livre souvenir de la grossesse à 18 ans « Tes premières fois »",
+    titre: "Album souvenir de la grossesse à 10 ans « Tes premières fois »",
     intro: [
-      "Un livre à remplir pour garder toute l'histoire de son enfant : la grossesse, la naissance, chaque première fois, chaque année d'école, jusqu'à ses 18 ans.",
+      "Un album à remplir pour garder toute l'histoire de son enfant : la grossesse, la naissance, sa première année, ses années de petit et de grand, jusqu'à ses 10 ans… et au-delà.",
       "Un seul livre pour tout noter, au lieu de souvenirs éparpillés. Un cadeau de naissance qu'on offre une fois et qu'on remplit toute une enfance."
     ],
     contenu: [
-      "Un livre broché à remplir, de la grossesse à 18 ans",
-      "Des pages pour la grossesse, la naissance, les premières fois et chaque année d'école",
+      "Un livre relié à couverture rigide, 128 pages à remplir, de la grossesse à 10 ans et au-delà",
+      "Des pages pour la grossesse, la naissance, chaque première fois, chaque anniversaire et chaque année d'école, avec des cadres photo",
       "En français ou en anglais",
       "Disponible sur Amazon"
     ],
     usage: [
       "Commandez le livre sur Amazon.",
       "Remplissez les pages au fil des années, avec des dates, des anecdotes et des photos.",
-      "Offrez-le à votre enfant le jour de ses 18 ans."
+      "Offrez-le à votre enfant, avec la lettre à ouvrir le jour de ses 18 ans."
     ],
     faq: [["Où l'acheter ?", "Le livre est vendu sur Amazon, le lien est sur cette page."], ["Existe-t-il en anglais ?", "Oui, une version anglaise est aussi disponible sur Amazon."]]
   },
