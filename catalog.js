@@ -104,8 +104,8 @@ window.ETSY['4643950956']=['',[1,2,3,4,5,6].map(function(i){return 'img/lots/nou
 window.ETSY['4643956921']=['',[1,2,3,4,5,6].map(function(i){return 'img/lots/nouveaux/lp_en_'+i+'.jpg'})];
 window.ETSY['4644111165']=['',['img/chasse/fr/paques_1.jpg','img/chasse/fr/enfant.jpg','img/chasse/fr/paques_2.jpg','img/chasse/fr/paques_3.jpg','img/chasse/fr/paques_4.jpg','img/chasse/fr/paques_5.jpg']];
 window.ETSY['4644104908']=['',['img/chasse/en/paques_1.jpg','img/chasse/en/enfant.jpg','img/chasse/en/paques_2.jpg','img/chasse/en/paques_3.jpg','img/chasse/en/paques_4.jpg','img/chasse/en/paques_5.jpg']];
-window.ETSY['4644106292']=['',[1,2,3].map(function(i){return 'img/livrets/maman_'+i+'.jpg'})];
-window.ETSY['4644114861']=['',[1,2,3].map(function(i){return 'img/livrets/mom_'+i+'.jpg'})];
+window.ETSY['4644106292']=['',[1,2,3].map(function(i){return 'img/livrets/maman_'+i+'.jpg?v=2'})];
+window.ETSY['4644114861']=['',[1,2,3].map(function(i){return 'img/livrets/mom_'+i+'.jpg?v=2'})];
 window.ETSY['4644107034']=['',[1,2,3].map(function(i){return 'img/livrets/papa_'+i+'.jpg'})];
 window.ETSY['4644115523']=['',[1,2,3].map(function(i){return 'img/livrets/dad_'+i+'.jpg'})];
 window.ETSY['4643821258']=['',[1,8,2,3,4,5,6,7].map(function(i){return 'img/ramadan/fr_'+i+'.jpg'})];
