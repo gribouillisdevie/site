@@ -522,7 +522,8 @@ module.exports = {
     titre: "Calendrier du Ramadan pour enfant à imprimer · 30 bonnes actions",
     intro: [
       "Et si, cette année, votre enfant vivait le Ramadan avec le cœur ? Chaque soir, il tire sa carte du jour : une bonne action toute simple, faire un câlin, offrir une datte au moment de l'iftar, pardonner à quelqu'un… Il la fait, il coche « fait ! », et vous le voyez rayonner de fierté.",
-      "Puis il retourne la carte : une sourate à apprendre, une histoire de prophète ou un « le savais-tu ? ». Un moment rien qu'à vous, blottis l'un contre l'autre. Et chaque jour, il colorie une étoile sur son chemin du Ramadan… jusqu'à l'Aïd."
+      "Puis il retourne la carte : une sourate à apprendre, une histoire de prophète ou un « le savais-tu ? ». Un moment rien qu'à vous, blottis l'un contre l'autre. Et chaque jour, il colorie une étoile sur son chemin du Ramadan… jusqu'à l'Aïd.",
+      "Et le matin de l'Aïd, la fête continue : son cadeau a disparu ! Huit petites cartes cachées dans la maison le guident jusqu'à lui, avec un rébus en 3 dessins pour les plus petits et une devinette pour les plus grands. La chasse au trésor de l'Aïd est offerte avec le calendrier."
     ],
     contenu: [
       "Une couverture avec son prénom et le mode d'emploi",
@@ -530,7 +531,8 @@ module.exports = {
       "30 cartes recto verso illustrées à l'aquarelle : 30 bonnes actions au recto",
       "Au verso : 10 sourates courtes en phonétique avec leur sens, 10 histoires de prophètes avec leur leçon, 10 « le savais-tu ? »",
       "Sur chaque carte, « les mots à connaître » pour expliquer simplement iftar, dou'a, ablutions, Kaaba…",
-      "PDF de 18 pages à imprimer (8,90 €), disponible tout de suite après l'achat, aussi en anglais"
+      "En cadeau, la chasse au trésor de l'Aïd : le guide des parents, 8 cartes indices avec rébus et devinettes, 2 cartes « bravo » et 2 cartes vierges",
+      "PDF de 18 pages + 8 pages de chasse à imprimer (9,90 €), disponible tout de suite après l'achat, aussi en anglais"
     ],
     usage: [
       "Téléchargez le PDF juste après l'achat.",
@@ -538,6 +540,69 @@ module.exports = {
       "Chaque soir, une carte, une bonne action, un moment ensemble."
     ],
     faq: [["Est-ce envoyé par la poste ?", "Non, c'est un PDF à imprimer chez vous, chaque année et pour chacun de vos enfants."], ["Pour quel âge ?", "Pour les enfants de 4 à 10 ans environ : les plus petits le font avec un parent, les plus grands lisent seuls."]]
+  },
+
+  'chasse-paques': {
+    titre: "Chasse aux œufs de Pâques à imprimer · enquête Inspecteur Gribouille",
+    intro: [
+      "Le matin de Pâques, les œufs en chocolat ont disparu… Mais qui a bien pu faire le coup ? Noisette, le petit lapin détective, attend votre enfant pour mener l'enquête. Carte après carte, il fouille la maison, devine la cachette suivante et barre les suspects sur sa fiche d'enquête.",
+      "Ses yeux qui brillent, ses petits pas pressés dans le couloir, et ce cri de joie quand il découvre enfin les œufs… et le coupable ! Un matin de Pâques dont il se souviendra longtemps."
+    ],
+    contenu: [
+      "2 versions incluses : 4-7 ans (rébus en 3 dessins, pas besoin de lire) et 7-10 ans (vraies devinettes)",
+      "Chaque version a son propre parcours, son propre coupable et sa propre cachette finale",
+      "Des cachettes nouvelles et faciles, que toutes les maisons ont : brosses à dents, tiroir à chaussettes, cartable, tapis de bain…",
+      "Le guide des parents, la fiche d'enquête, les 8 cartes, 2 cartes « Bravo » (dont une pour les œufs cachés au jardin), une carte vierge et un diplôme",
+      "2 PDF au format A4 (5,90 €), téléchargement immédiat, aussi en anglais"
+    ],
+    usage: [
+      "Imprimez les pages et cachez les cartes en suivant le guide.",
+      "À chaque carte, l'enfant devine la cachette suivante et barre des suspects sur sa fiche.",
+      "À la fin, il trouve les œufs et le nom du coupable."
+    ],
+    faq: [["Et si les œufs sont cachés au jardin ?", "Utilisez la 2e carte « Bravo » : vous y écrivez où se trouvent les œufs, et votre enfant file les chercher dehors."], ["Plusieurs enfants peuvent jouer ?", "Oui, imprimez une fiche d'enquête par enfant. Les 2 versions ont des parcours différents : parfait pour des frères et sœurs d'âges différents."]]
+  },
+
+  'tout-sur-maman': {
+    titre: "Tout sur maman · livret à remplir par l'enfant, cadeau fête des mères à imprimer",
+    intro: [
+      "Il y a des choses que seul un enfant sait dire de sa maman… Qu'elle sent bon comme les gâteaux. Qu'elle est la plus forte du monde pour faire des câlins. Qu'elle mange du chocolat en cachette (il l'a vue !).",
+      "Ce petit livret, c'est votre enfant qui le remplit, avec ses mots à lui, ses fautes d'orthographe et ses dessins. Le jour de la fête des mères, maman l'ouvre… et fond. Dans quelques années, ce sera l'un de ses plus précieux trésors."
+    ],
+    contenu: [
+      "Voici ma maman : un cadre pour la dessiner, son prénom, ses cheveux, ses yeux…",
+      "Ce que maman aime, maman et moi, si maman était…, les petits secrets de maman",
+      "Devine les réponses de maman : l'enfant répond à sa place, puis maman donne la vraie réponse",
+      "Pourquoi j'aime ma maman, mon petit mot pour maman et le diplôme de la meilleure maman du monde",
+      "Livret PDF de 10 pages illustré à l'aquarelle (5,90 €), aussi en anglais"
+    ],
+    usage: [
+      "Téléchargez le PDF juste après l'achat.",
+      "Imprimez le livret chez vous.",
+      "Votre enfant le remplit (les plus petits peuvent dicter)… et l'offre à sa maman."
+    ],
+    faq: [["Pour quel âge ?", "De 3 à 12 ans environ : les plus petits dictent leurs réponses, les plus grands écrivent seuls."], ["Est-ce envoyé par la poste ?", "Non, c'est un PDF à imprimer chez vous, autant de fois que vous voulez : une fois par an, c'est encore plus beau."]]
+  },
+
+  'tout-sur-papa': {
+    titre: "Tout sur papa · livret à remplir par l'enfant, cadeau fête des pères à imprimer",
+    intro: [
+      "Il y a des choses que seul un enfant sait dire de son papa… Qu'il sent bon le café. Qu'il est le plus fort du monde pour faire l'avion. Qu'il chante (très fort) sous la douche.",
+      "Ce petit livret, c'est votre enfant qui le remplit, avec ses mots à lui, ses fautes d'orthographe et ses dessins. Le jour de la fête des pères, papa l'ouvre… et essaie de cacher qu'il est ému. Dans quelques années, ce sera l'un de ses plus précieux trésors."
+    ],
+    contenu: [
+      "Voici mon papa : un cadre pour le dessiner, son prénom, ses cheveux, ses yeux…",
+      "Ce que papa aime, papa et moi, si papa était…, les petits secrets de papa",
+      "Devine les réponses de papa : l'enfant répond à sa place, puis papa donne la vraie réponse",
+      "Pourquoi j'aime mon papa, mon petit mot pour papa et le diplôme du meilleur papa du monde",
+      "Livret PDF de 10 pages illustré à l'aquarelle (5,90 €), aussi en anglais"
+    ],
+    usage: [
+      "Téléchargez le PDF juste après l'achat.",
+      "Imprimez le livret chez vous.",
+      "Votre enfant le remplit (les plus petits peuvent dicter)… et l'offre à son papa."
+    ],
+    faq: [["Pour quel âge ?", "De 3 à 12 ans environ : les plus petits dictent leurs réponses, les plus grands écrivent seuls."], ["Est-ce envoyé par la poste ?", "Non, c'est un PDF à imprimer chez vous, autant de fois que vous voulez : une fois par an, c'est encore plus beau."]]
   },
 
   'lot-saint-valentin': {
@@ -590,10 +655,11 @@ module.exports = {
       "20 lettres « à ouvrir quand… » pour maman, chacune avec son cœur aquarelle",
       "20 lettres « à ouvrir quand… » pour papa, aux cœurs marron, beige, kaki et bordeaux",
       "Pour chacun : 20 enveloppes à plier et 20 étiquettes rondes",
-      "12,90 € le lot au lieu de 15,80 €, PDF disponibles tout de suite, aussi en anglais"
+      "En cadeau : les livrets « Tout sur maman » et « Tout sur papa », que votre enfant remplit avec ses mots à lui",
+      "12,90 € le lot au lieu de 27,60 €, PDF disponibles tout de suite, aussi en anglais"
     ],
     usage: [
-      "Téléchargez les 2 PDF juste après l'achat.",
+      "Téléchargez les 4 PDF juste après l'achat.",
       "Imprimez chez vous, sur du papier épais de préférence.",
       "Écrivez, glissez chaque lettre dans son enveloppe… et offrez."
     ],
