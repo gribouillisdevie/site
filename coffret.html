@@ -348,16 +348,17 @@
 </footer>
 
 <script src="etsy-data.js?v=12"></script>
-<script src="catalog.js?v=25"></script>
+<script src="catalog.js?v=26"></script>
 <script>
   const RATE=0.10, MIN=2;
   const GROUPS=[
     {id:'all',fr:'tout',en:'all'},
-    {id:'affiches',fr:'affiches',en:'posters',t:p=>['pf','dater','voyage'].includes(p.cat)},
+    {id:'affiches',fr:'affiches',en:'posters',t:p=>p.cat==='affiches'},
     {id:'cartes',fr:'cartes étapes',en:'milestone cards',t:p=>p.cat==='cartes'},
-    {id:'questions',fr:'jeux de questions',en:'question games',t:p=>p.cat==='questions'},
-    {id:'lettres',fr:'lettres',en:'letters',t:p=>p.cat==='lettres'},
-    {id:'livres',fr:"énigmes & chasses au trésor",en:'mysteries & hunts',t:p=>p.cat==='livres'}
+    {id:'lettres',fr:'lettres',en:'letters',t:p=>(p.cat==='lettres'||p.lettre)},
+    {id:'souvenirs',fr:'jeux & livrets',en:'games & booklets',t:p=>p.cat==='souvenirs'&&!p.amz},
+    {id:'enigmes',fr:"énigmes & chasses au trésor",en:'mysteries & hunts',t:p=>p.cat==='enigmes'},
+    {id:'fetes',fr:'fêtes',en:'celebrations',t:p=>p.cat==='fetes'}
   ];
   let grp='all';
   let SEL={};
@@ -370,7 +371,7 @@
     if(p.q)return [['papier',L.jeu,p.prix]];
     if(p.pl)return [['papier',L.lotp,p.prix]];
     if(p.livre)return [...(p.imp?[['imp',L.imp,p.pimp]]:[]),['papier',p.flab?tt(p.flab):p.cartes?L.cartes:L.livre,p.prix]];
-    if(p.cat==='lettres')return [['papier',L.lp,p.pp],['pdf',L.pdf,p.pd],['en_',L.en_,p.pd]];
+    if((p.cat==='lettres'||p.lettre))return [['papier',L.lp,p.pp],['pdf',L.pdf,p.pd],['en_',L.en_,p.pd]];
     return [['papier',L.papier,'24,00'],['pdf',L.pdf,'10,00']];
   }
   function link(p,f){const id=(en()&&p.pen&&f!=='imp')?p.pen:p[f];return L(id)}
