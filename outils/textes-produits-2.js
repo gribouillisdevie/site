@@ -570,7 +570,7 @@ module.exports = {
       "26 cartes étapes « Ma grossesse », en planches A4 et en format A6 pour imprimeur",
       "11 cartes « Annonce grossesse à la famille » : mamie, papi, tata, tonton, grand frère, grande sœur, parrain, marraine…",
       "Le kit baby shower : capsule temporelle avec lettres à ouvrir à 1, 10 et 18 ans, et jeux pour la fête",
-      "16,90 € le lot au lieu de 25,86 €, PDF disponibles tout de suite, aussi en anglais"
+      "16,90 € le lot au lieu de 22,70 €, PDF disponibles tout de suite, aussi en anglais"
     ],
     usage: [
       "Téléchargez les PDF juste après l'achat.",
