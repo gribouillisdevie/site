@@ -378,9 +378,9 @@ module.exports = {
   },
 
   'jeu-en-attendant-toi': {
-    titre: "Jeu de questions grossesse « En attendant toi »",
+    titre: "Jeu de questions grossesse « En t'attendant »",
     intro: [
-      "En attendant toi, c'est le jeu pour vivre la grossesse à deux, et pas chacun dans sa tête.",
+      "En t'attendant, c'est le jeu pour vivre la grossesse à deux, et pas chacun dans sa tête.",
       "100 questions pour partager ce que vous ressentez, rêver au bébé qui arrive et parler du parent que chacun veut être. Un cadeau d'annonce ou de baby shower qui crée de vrais moments."
     ],
     contenu: jeu([]),
