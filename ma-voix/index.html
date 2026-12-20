@@ -95,23 +95,37 @@
     <p data-fr="· ou simplement un « je t'aime », chuchoté" data-en="· or simply an “I love you”, whispered">· ou simplement un « je t'aime », chuchoté</p>
   </div>
 
-  <h2 data-fr="pour bien le garder" data-en="to keep it safe">pour bien le garder</h2>
+  <h2 data-fr="ton QR code à coller dans le livre" data-en="your QR code to stick in the book">ton QR code à coller dans le livre</h2>
   <ol>
     <li data-fr="Télécharge ton message : il s'enregistre sur ton téléphone ou ton ordinateur." data-en="Download your message: it is saved on your phone or computer.">Télécharge ton message : il s'enregistre sur ton téléphone ou ton ordinateur.</li>
-    <li data-fr="Fais-en une copie sur une petite clé USB, à glisser dans la capsule temporelle de ton livre." data-en="Copy it onto a small USB stick and slip it into the time capsule page of your book.">Fais-en une copie sur une petite clé USB, à glisser dans la capsule temporelle de ton livre.</li>
-    <li data-fr="Ajoute-le aussi à l'album en ligne de la page « tes vidéos et ta petite voix » : tout sera au même endroit." data-en="Also add it to the online album from the “your videos and little voice” page: everything stays in one place.">Ajoute-le aussi à l'album en ligne de la page « tes vidéos et ta petite voix » : tout sera au même endroit.</li>
-    <li data-fr="Note dans ton livre la date et ce que tu lui as dit." data-en="Write the date in your book, and what you said.">Note dans ton livre la date et ce que tu lui as dit.</li>
+    <li data-fr="Range-le dans ton espace en ligne (Google Drive, iCloud, Google Photos…), ou dans l'album de la page « tes vidéos et ta petite voix », puis copie le lien de partage." data-en="Put it in your online storage (Google Drive, iCloud, Google Photos…), or in the album from the “your videos and little voice” page, then copy the share link.">Range-le dans ton espace en ligne (Google Drive, iCloud, Google Photos…), ou dans l'album de la page « tes vidéos et ta petite voix », puis copie le lien de partage.</li>
+    <li data-fr="Colle ce lien ci-dessous : ton QR code apparaît. Imprime-le, découpe-le et colle-le dans ton livre." data-en="Paste the link below: your QR code appears. Print it, cut it out and stick it in your book.">Colle ce lien ci-dessous : ton QR code apparaît. Imprime-le, découpe-le et colle-le dans ton livre.</li>
   </ol>
+  <div class="box" style="margin-top:20px">
+    <label for="lien" data-fr="le lien de partage de ton message" data-en="the share link of your message">le lien de partage de ton message</label>
+    <input id="lien" type="url" inputmode="url" placeholder="https://…" style="max-width:100%">
+    <p class="err" id="qrErr" hidden></p>
+    <div id="qrRes" hidden>
+      <div id="qrBox" style="margin:22px auto 8px;width:200px;background:#fff;padding:14px;border-radius:12px"></div>
+      <p class="hint" data-fr="Vérifie que ton lien est partagé avec « tous ceux qui ont le lien » : sinon, le QR code ne l'ouvrira pas." data-en="Make sure the link is shared with “anyone who has it”, or the QR code will not open it.">Vérifie que ton lien est partagé avec « tous ceux qui ont le lien » : sinon, le QR code ne l'ouvrira pas.</p>
+      <div class="btns" style="margin-top:12px">
+        <button class="btn" id="qrPrint" type="button" data-fr="imprimer mon QR code" data-en="print my QR code">imprimer mon QR code</button>
+        <a class="btn light" id="qrDl" download="mon-qr-code-voix.png" data-fr="télécharger l'image" data-en="download the image">télécharger l'image</a>
+      </div>
+    </div>
+  </div>
+  <p class="hint" data-fr="Pense aussi à noter dans ton livre la date et ce que tu lui as dit." data-en="Also write the date in your book, and what you said.">Pense aussi à noter dans ton livre la date et ce que tu lui as dit.</p>
 
   <p class="safe" data-fr="Ton enregistrement reste sur ton appareil : rien n'est envoyé, rien n'est gardé sur ce site." data-en="Your recording stays on your device: nothing is sent, nothing is kept on this site.">Ton enregistrement reste sur ton appareil : rien n'est envoyé, rien n'est gardé sur ce site.</p>
   <p style="margin-top:26px"><a class="btn light" href="../livre-premieres-fois.html" data-fr="découvrir le livre « Tes premières fois »" data-en="discover the book “Your Firsts”">découvrir le livre « Tes premières fois »</a></p>
 </div></main>
 <footer><span data-fr="gribouillis de vie · pour garder les précieux moments de la vie" data-en="gribouillis de vie · moments that live forever">gribouillis de vie · pour garder les précieux moments de la vie</span></footer>
 
+<script src="qrcode.js"></script>
 <script>
 (function(){
-  var T={fr:{rec:'enregistrer',stop:'arrêter',wait:'un instant…',noMic:"Impossible d'utiliser le micro. Autorise l'accès au micro dans ton navigateur, puis réessaie.",noSupport:"Ton navigateur ne permet pas d'enregistrer. Essaie avec Safari (iPhone) ou Chrome.",file:'message-pour',max:'5 minutes atteintes : enregistrement arrêté.'},
-         en:{rec:'record',stop:'stop',wait:'one moment…',noMic:'The microphone could not be used. Allow microphone access in your browser, then try again.',noSupport:'Your browser cannot record. Try Safari (iPhone) or Chrome.',file:'message-for',max:'5 minutes reached: recording stopped.'}};
+  var T={fr:{rec:'enregistrer',stop:'arrêter',wait:'un instant…',noMic:"Impossible d'utiliser le micro. Autorise l'accès au micro dans ton navigateur, puis réessaie.",noSupport:"Ton navigateur ne permet pas d'enregistrer. Essaie avec Safari (iPhone) ou Chrome.",file:'message-pour',max:'5 minutes atteintes : enregistrement arrêté.',badLink:"Ce lien ne semble pas valide : il doit commencer par https://",scan:'scanne-moi pour entendre nos voix'},
+         en:{rec:'record',stop:'stop',wait:'one moment…',noMic:'The microphone could not be used. Allow microphone access in your browser, then try again.',noSupport:'Your browser cannot record. Try Safari (iPhone) or Chrome.',file:'message-for',max:'5 minutes reached: recording stopped.',badLink:'This link does not look valid: it must start with https://',scan:'scan me to hear our voices'}};
   var L='fr';
   function t(k){return T[L][k]}
   function setLang(l){
@@ -172,6 +186,29 @@
     result.hidden=false;recBtn.disabled=false;label.textContent=t('rec');
   }
   share.addEventListener('click',function(){if(wavFile)navigator.share({files:[wavFile]}).catch(function(){})});
+
+
+  // QR code personnel à partir du lien de partage
+  var lien=document.getElementById('lien'),qrRes=document.getElementById('qrRes'),qrBox=document.getElementById('qrBox'),qrErr=document.getElementById('qrErr'),qrDl=document.getElementById('qrDl'),qrPng='';
+  function makeQR(){
+    var v=(lien.value||'').trim();qrErr.hidden=true;
+    if(!v){qrRes.hidden=true;return}
+    if(!/^https:\/\/\S+\.\S+/.test(v)){qrRes.hidden=true;qrErr.textContent=t('badLink');qrErr.hidden=false;return}
+    var q=qrcode(0,'M');q.addData(v);q.make();
+    var n=q.getModuleCount(),cell=12,pad=4*cell,size=n*cell+pad*2;
+    var c=document.createElement('canvas');c.width=size;c.height=size;var x=c.getContext('2d');
+    x.fillStyle='#fff';x.fillRect(0,0,size,size);x.fillStyle='#4a3628';
+    for(var r=0;r<n;r++)for(var k=0;k<n;k++)if(q.isDark(r,k))x.fillRect(pad+k*cell,pad+r*cell,cell,cell);
+    qrPng=c.toDataURL('image/png');
+    qrBox.innerHTML='<img src="'+qrPng+'" alt="QR code" style="width:100%;display:block">';
+    qrDl.href=qrPng;qrRes.hidden=false;
+  }
+  lien.addEventListener('input',makeQR);lien.addEventListener('change',makeQR);
+  document.getElementById('qrPrint').addEventListener('click',function(){
+    if(!qrPng)return;var w=window.open('','_blank');if(!w){qrDl.click();return}
+    w.document.write('<!DOCTYPE html><html><head><meta charset="utf-8"><title>QR code</title><style>@page{margin:15mm}body{font-family:sans-serif;text-align:center;color:#4a3628}img{width:4cm;height:4cm;display:block;margin:0 auto}p{font-size:9pt;margin:2mm 0 0}div{display:inline-block;border:1px dashed #cdb596;padding:4mm}</style></head><body><div><img src="'+qrPng+'"><p>'+t('scan')+'</p></div><script>window.onload=function(){setTimeout(function(){window.print()},300)}<\/script></body></html>');
+    w.document.close();
+  });
 
   // Conversion en WAV (format lisible partout, même dans 20 ans)
   function toWav(blob){
