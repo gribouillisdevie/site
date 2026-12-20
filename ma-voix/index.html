@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enregistre ta voix pour ton enfant | Gribouillis de vie</title>
+<meta name="description" content="Enregistre gratuitement un message vocal pour ton enfant, à écouter plus tard. L'enregistrement reste sur ton téléphone : rien n'est envoyé ni gardé.">
+<link rel="canonical" href="https://gribouillisdevie.fr/ma-voix/">
+<meta property="og:title" content="Nos voix pour toi · Gribouillis de vie">
+<meta property="og:description" content="Un message vocal pour ton enfant, à écouter dans quelques années.">
+<meta property="og:image" content="https://gribouillisdevie.fr/img/partage-gribouillis.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:'Playwrite FR Trad';font-weight:300;font-display:swap;src:url(../fonts/playwrite-fr-trad-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Quicksand';font-weight:400;font-display:swap;src:url(../fonts/quicksand-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Quicksand';font-weight:500;font-display:swap;src:url(../fonts/quicksand-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Quicksand';font-weight:600;font-display:swap;src:url(../fonts/quicksand-latin-600-normal.woff2) format('woff2')}
+  :root{--ink:#1c1c1c;--soft:#5e5a56;--line:#e9e4de;--brun:#6e5240;--beige:#f5efe6;--sable:#cdb596}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#fff;color:var(--ink);font-family:'Quicksand',system-ui,sans-serif;font-size:17px;line-height:1.7}
+  a{color:inherit}
+  .wrap{max-width:680px;margin:0 auto;padding:0 22px}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:100px}
+  .logo-img{height:84px;width:auto;display:block}
+  .lang{display:flex;gap:2px}
+  .lang button{border:0;background:none;cursor:pointer;font:500 .8rem 'Quicksand';color:#aaa;padding:4px 7px}
+  .lang button.on{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+  main{padding:10px 0 60px;text-align:center}
+  h1{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.6rem,6vw,2.3rem);line-height:1.9;margin-bottom:10px}
+  .lead{color:var(--soft);margin:0 auto 26px}
+  .box{background:var(--beige);border-radius:24px;padding:28px 20px;margin:0 auto 26px}
+  label{display:block;font-size:.92rem;color:var(--soft);margin-bottom:6px}
+  input{font:500 1rem 'Quicksand';padding:10px 16px;border:1.3px solid var(--sable);border-radius:999px;width:100%;max-width:300px;text-align:center;background:#fff}
+  .rec{margin:26px auto 10px;width:120px;height:120px;border-radius:50%;border:0;background:var(--brun);color:#fff;font:600 1rem 'Quicksand';cursor:pointer;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;box-shadow:0 8px 22px rgba(110,82,64,.25)}
+  .rec .dot{width:26px;height:26px;border-radius:50%;background:#fff}
+  .rec.on{background:#b2523f;animation:pulse 1.4s infinite}
+  .rec.on .dot{border-radius:5px;width:22px;height:22px}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(178,82,63,.35)}50%{box-shadow:0 0 0 16px rgba(178,82,63,0)}}
+  .timer{font-size:1.4rem;font-weight:600;color:var(--brun);min-height:2rem}
+  .hint{font-size:.88rem;color:var(--soft)}
+  audio{width:100%;margin:16px 0 10px}
+  .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:999px;text-decoration:none;background:var(--brun);color:#fff;font:600 .98rem 'Quicksand';border:0;cursor:pointer}
+  .btn.light{background:#fff;color:var(--ink);border:1.3px solid var(--ink)}
+  .err{color:#b2523f;font-size:.92rem;margin-top:10px}
+  h2{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:1.25rem;line-height:1.9;margin:30px 0 10px}
+  ol{text-align:left;max-width:540px;margin:0 auto;padding-left:22px;color:var(--soft)}
+  ol li{margin-bottom:8px}
+  .idees{text-align:left;max-width:540px;margin:0 auto;color:var(--soft)}
+  .idees p{margin-bottom:6px}
+  .safe{font-size:.88rem;color:var(--soft);border-top:1px dashed var(--sable);padding-top:16px;margin-top:28px}
+  footer{border-top:1px solid var(--line);padding:22px 0;font-size:.85rem;color:#8a857f;text-align:center}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="../index.html"><img src="../img/logo.png?v=2" alt="gribouillis de vie" class="logo-img"></a>
+    <span class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button></span>
+  </div>
+</header>
+<main><div class="wrap">
+  <h1 data-fr="nos voix pour toi" data-en="our voices for you">nos voix pour toi</h1>
+  <p class="lead" data-fr="Un jour, ton enfant lira son livre. Et s'il pouvait aussi entendre ta voix d'aujourd'hui, tes rires, tes mots doux ? Prends une minute pour lui laisser un message, rien qu'à lui."
+     data-en="One day, your child will read their book. What if they could also hear your voice today, your laugh, your gentle words? Take a minute to leave them a message, just for them.">Un jour, ton enfant lira son livre. Et s'il pouvait aussi entendre ta voix d'aujourd'hui, tes rires, tes mots doux ? Prends une minute pour lui laisser un message, rien qu'à lui.</p>
+
+  <div class="box">
+    <label for="prenom" data-fr="le prénom de ton enfant (pour le nom du fichier)" data-en="your child's name (for the file name)">le prénom de ton enfant (pour le nom du fichier)</label>
+    <input id="prenom" type="text" maxlength="30" autocomplete="off">
+
+    <button class="rec" id="rec" type="button" aria-live="polite"><span class="dot"></span><span id="recLabel">enregistrer</span></button>
+    <div class="timer" id="timer"></div>
+    <p class="hint" id="hint" data-fr="Appuie pour commencer, puis appuie à nouveau pour arrêter (5 minutes au maximum)." data-en="Tap to start, then tap again to stop (5 minutes maximum).">Appuie pour commencer, puis appuie à nouveau pour arrêter (5 minutes au maximum).</p>
+
+    <div id="result" hidden>
+      <audio id="player" controls></audio>
+      <div class="btns">
+        <a class="btn" id="dl" download data-fr="télécharger mon message" data-en="download my message">télécharger mon message</a>
+        <button class="btn" id="share" type="button" hidden data-fr="enregistrer / envoyer" data-en="save / send">enregistrer / envoyer</button>
+        <button class="btn light" id="again" type="button" data-fr="recommencer" data-en="record again">recommencer</button>
+      </div>
+    </div>
+    <p class="err" id="err" hidden></p>
+  </div>
+
+  <h2 data-fr="des idées de message" data-en="message ideas">des idées de message</h2>
+  <div class="idees">
+    <p data-fr="· ce que tu ressens aujourd'hui, en le regardant" data-en="· what you feel today, looking at them">· ce que tu ressens aujourd'hui, en le regardant</p>
+    <p data-fr="· ses petites habitudes du moment, ses bêtises, ses mots à lui" data-en="· their little habits right now, their mischief, their own words">· ses petites habitudes du moment, ses bêtises, ses mots à lui</p>
+    <p data-fr="· tes rêves pour lui, ce que tu espères lui transmettre" data-en="· your dreams for them, what you hope to pass on">· tes rêves pour lui, ce que tu espères lui transmettre</p>
+    <p data-fr="· sa berceuse, chantée par toi" data-en="· their lullaby, sung by you">· sa berceuse, chantée par toi</p>
+    <p data-fr="· ou simplement un « je t'aime », chuchoté" data-en="· or simply an “I love you”, whispered">· ou simplement un « je t'aime », chuchoté</p>
+  </div>
+
+  <h2 data-fr="pour bien le garder" data-en="to keep it safe">pour bien le garder</h2>
+  <ol>
+    <li data-fr="Télécharge ton message : il s'enregistre sur ton téléphone ou ton ordinateur." data-en="Download your message: it is saved on your phone or computer.">Télécharge ton message : il s'enregistre sur ton téléphone ou ton ordinateur.</li>
+    <li data-fr="Fais-en une copie sur une petite clé USB, à glisser dans la capsule temporelle de ton livre." data-en="Copy it onto a small USB stick and slip it into the time capsule page of your book.">Fais-en une copie sur une petite clé USB, à glisser dans la capsule temporelle de ton livre.</li>
+    <li data-fr="Ajoute-le aussi à l'album en ligne de la page « tes vidéos et ta petite voix » : tout sera au même endroit." data-en="Also add it to the online album from the “your videos and little voice” page: everything stays in one place.">Ajoute-le aussi à l'album en ligne de la page « tes vidéos et ta petite voix » : tout sera au même endroit.</li>
+    <li data-fr="Note dans ton livre la date et ce que tu lui as dit." data-en="Write the date in your book, and what you said.">Note dans ton livre la date et ce que tu lui as dit.</li>
+  </ol>
+
+  <p class="safe" data-fr="Ton enregistrement reste sur ton appareil : rien n'est envoyé, rien n'est gardé sur ce site." data-en="Your recording stays on your device: nothing is sent, nothing is kept on this site.">Ton enregistrement reste sur ton appareil : rien n'est envoyé, rien n'est gardé sur ce site.</p>
+  <p style="margin-top:26px"><a class="btn light" href="../livre-premieres-fois.html" data-fr="découvrir le livre « Tes premières fois »" data-en="discover the book “Your Firsts”">découvrir le livre « Tes premières fois »</a></p>
+</div></main>
+<footer><span data-fr="gribouillis de vie · pour garder les précieux moments de la vie" data-en="gribouillis de vie · moments that live forever">gribouillis de vie · pour garder les précieux moments de la vie</span></footer>
+
+<script>
+(function(){
+  var T={fr:{rec:'enregistrer',stop:'arrêter',wait:'un instant…',noMic:"Impossible d'utiliser le micro. Autorise l'accès au micro dans ton navigateur, puis réessaie.",noSupport:"Ton navigateur ne permet pas d'enregistrer. Essaie avec Safari (iPhone) ou Chrome.",file:'message-pour',max:'5 minutes atteintes : enregistrement arrêté.'},
+         en:{rec:'record',stop:'stop',wait:'one moment…',noMic:'The microphone could not be used. Allow microphone access in your browser, then try again.',noSupport:'Your browser cannot record. Try Safari (iPhone) or Chrome.',file:'message-for',max:'5 minutes reached: recording stopped.'}};
+  var L='fr';
+  function t(k){return T[L][k]}
+  function setLang(l){
+    L=l;document.documentElement.lang=l;
+    document.querySelectorAll('[data-fr]').forEach(function(el){var v=el.getAttribute('data-'+l);if(v!==null)el.innerHTML=v});
+    document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.lang===l)});
+    document.getElementById('recLabel').textContent=recording?t('stop'):t('rec');
+    try{localStorage.setItem('gdv-lang',l)}catch(e){}
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
+
+  var recBtn=document.getElementById('rec'),label=document.getElementById('recLabel'),timer=document.getElementById('timer'),
+      result=document.getElementById('result'),player=document.getElementById('player'),dl=document.getElementById('dl'),
+      share=document.getElementById('share'),err=document.getElementById('err'),hint=document.getElementById('hint');
+  var MAX=300,recording=false,mr=null,chunks=[],stream=null,start=0,tick=null,wavFile=null;
+
+  try{var qp=new URLSearchParams(location.search).get('lang');if(qp==='en'||qp==='fr')setLang(qp);else if(localStorage.getItem('gdv-lang')==='en')setLang('en')}catch(e){}
+
+  function showErr(m){err.textContent=m;err.hidden=false}
+  function fmt(s){return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+
+  recBtn.addEventListener('click',function(){recording?stop():begin()});
+  document.getElementById('again').addEventListener('click',function(){result.hidden=true;timer.textContent='';hint.hidden=false;begin()});
+
+  function begin(){
+    err.hidden=true;
+    if(!navigator.mediaDevices||!window.MediaRecorder){showErr(t('noSupport'));return}
+    navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}}).then(function(s){
+      stream=s;chunks=[];
+      try{mr=new MediaRecorder(s)}catch(e){showErr(t('noSupport'));return}
+      mr.ondataavailable=function(e){if(e.data&&e.data.size)chunks.push(e.data)};
+      mr.onstop=finish;
+      mr.start();recording=true;start=Date.now();
+      recBtn.classList.add('on');label.textContent=t('stop');result.hidden=true;hint.hidden=true;
+      timer.textContent='0:00';
+      tick=setInterval(function(){var s=Math.floor((Date.now()-start)/1000);timer.textContent=fmt(s);if(s>=MAX){stop();showErr(t('max'))}},250);
+    }).catch(function(){showErr(t('noMic'))});
+  }
+  function stop(){
+    if(!mr||!recording)return;
+    recording=false;clearInterval(tick);
+    recBtn.classList.remove('on');label.textContent=t('wait');recBtn.disabled=true;
+    mr.stop();stream.getTracks().forEach(function(tr){tr.stop()});
+  }
+  function finish(){
+    var raw=new Blob(chunks,{type:mr.mimeType||'audio/webm'});
+    toWav(raw).then(function(wav){done(wav,'wav')}).catch(function(){
+      var ext=(raw.type.indexOf('mp4')>-1)?'m4a':'webm';done(raw,ext)});
+  }
+  function done(blob,ext){
+    var name=(document.getElementById('prenom').value||'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+    var d=new Date(),day=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+    var fname=t('file')+(name?'-'+name:'')+'-'+day+'.'+ext;
+    var url=URL.createObjectURL(blob);
+    player.src=url;dl.href=url;dl.setAttribute('download',fname);
+    wavFile=null;
+    try{var f=new File([blob],fname,{type:blob.type});if(navigator.canShare&&navigator.canShare({files:[f]})){wavFile=f;share.hidden=false}else share.hidden=true}catch(e){share.hidden=true}
+    result.hidden=false;recBtn.disabled=false;label.textContent=t('rec');
+  }
+  share.addEventListener('click',function(){if(wavFile)navigator.share({files:[wavFile]}).catch(function(){})});
+
+  // Conversion en WAV (format lisible partout, même dans 20 ans)
+  function toWav(blob){
+    return blob.arrayBuffer().then(function(buf){
+      var AC=window.AudioContext||window.webkitAudioContext;var ac=new AC();
+      return new Promise(function(res,rej){ac.decodeAudioData(buf,res,rej)}).then(function(audio){
+        ac.close&&ac.close();
+        var rate=22050,len=Math.ceil(audio.duration*rate);
+        var OAC=window.OfflineAudioContext||window.webkitOfflineAudioContext;var off=new OAC(1,len,rate);
+        var src=off.createBufferSource();src.buffer=audio;src.connect(off.destination);src.start(0);
+        return off.startRendering().then(function(r){return encode(r.getChannelData(0),rate)});
+      });
+    });
+  }
+  function encode(s,rate){
+    var b=new ArrayBuffer(44+s.length*2),v=new DataView(b);
+    function w(o,str){for(var i=0;i<str.length;i++)v.setUint8(o+i,str.charCodeAt(i))}
+    w(0,'RIFF');v.setUint32(4,36+s.length*2,true);w(8,'WAVE');w(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);
+    v.setUint32(24,rate,true);v.setUint32(28,rate*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,s.length*2,true);
+    for(var i=0,o=44;i<s.length;i++,o+=2){var x=Math.max(-1,Math.min(1,s[i]));v.setInt16(o,x<0?x*0x8000:x*0x7FFF,true)}
+    return new Blob([v],{type:'audio/wav'});
+  }
+})();
+</script>
+</body>
+</html>
