@@ -770,23 +770,13 @@ module.exports = {
     [["Peut-on l'utiliser après Noël ?", "Oui, les enquêtes se jouent toute l'année."], faqPdf]
   ),
 
-  'enigmes-2-4-ans': enigmes(
-    "Livre d'énigmes 2-4 ans à imprimer, 64 enquêtes",
-    [
-      "Les petits animaux font des bêtises : un indice en image, et on trouve le coupable. 64 enquêtes adaptées aux tout-petits.",
-      "Un jeu calme pour apprendre à observer, à comparer et à réfléchir, en s'amusant."
-    ],
-    ["64 enquêtes avec des indices en images", "Les solutions", "PDF à imprimer (6 €), disponible tout de suite après l'achat", "Aussi en anglais"],
-    [["Dès quel âge ?", "Dès 2 ans avec un adulte, qui lit la petite histoire."], faqPdf]
-  ),
-
   'enigmes-7-10-ans': enigmes(
     "Livre d'énigmes 7-10 ans à imprimer, 58 enquêtes",
     [
-      "58 enquêtes de détective avec jusqu'à 8 suspects et des indices pièges. Votre enfant lit, observe et déduit qui est le coupable.",
+      "Qui a volé la cloche de l'école ? Au village des Noisetiers, la cloche a disparu, le vélo du facteur est devenu vert pomme… 58 enquêtes de détective avec jusqu'à 8 suspects et des indices pièges. Votre enfant lit, observe et déduit qui est le coupable.",
       "Les solutions sont expliquées pas à pas, pour comprendre le raisonnement. Idéal pour les vacances, les trajets ou un temps calme."
     ],
-    ["58 enquêtes, jusqu'à 8 suspects", "Les solutions expliquées pas à pas", "PDF à imprimer (6 €), disponible tout de suite après l'achat", "Aussi en anglais"],
+    ["58 enquêtes sur 4 niveaux, jusqu'à 8 suspects", "Les solutions expliquées pas à pas", "Un diplôme d'inspecteur", "PDF à imprimer (6 €), disponible tout de suite après l'achat", "Aussi en anglais"],
     [["Mon enfant peut-il jouer seul ?", "Oui, à partir du moment où il lit bien."], faqPdf]
   ),
 

@@ -199,17 +199,18 @@ module.exports = {
     ]
   },
 
-  'enigmes-4-7-ans': {
-    titre: "Livre d'énigmes 4-7 ans à imprimer",
+  'enigmes-3-6-ans': {
+    titre: "Livre d'énigmes 3-6 ans à imprimer, 51 enquêtes et 12 pages de jeux",
     intro: [
-      "Un ballon dans la fenêtre, des chaussettes mélangées, un cookie croqué… Dans ce livre d'énigmes à imprimer, votre enfant mène 59 enquêtes avec les petits monstres des Noisetiers.",
-      "Il lit l'histoire, seul ou avec un adulte, observe les suspects et les élimine un par un grâce aux indices en images : lunettes, casquette, écharpe, pull à rayures… Un jeu de logique et d'observation, sans écran, pour les 4 à 7 ans."
+      "Qui a renversé la peinture ? Le pirate, la fée, le dragon et toute la bande des petits héros sont très gentils… mais parfois un peu farceurs. Dans ce livre d'énigmes à imprimer, votre enfant mène 51 enquêtes pour trouver le coupable.",
+      "Chaque indice a sa petite image (lunettes, cape, couronne, ballon) : même sans savoir lire, il barre les suspects un par un et entoure le coupable, fier comme un vrai détective. Un jeu de logique et d'observation, sans écran, pour les 3 à 6 ans."
     ],
     contenu: [
       "Un livre PDF de 74 pages au format A4, en français (6 €)",
-      "59 enquêtes, 4 niveaux : facile, moyen, expert et maître",
-      "Les solutions à la fin du livre",
-      "Un diplôme de détective à remplir"
+      "51 enquêtes, 3 niveaux : facile, moyen et expert",
+      "8 petits héros : pirate, fée, dragon, chevalier, sorcière, astronaute, magicien, sirène",
+      "12 pages de jeux en bonus : 7 différences, labyrinthes, cherche et trouve, relie les points, coloriages",
+      "Les solutions expliquées et un diplôme de super détective"
     ],
     usage: [
       "Téléchargez le PDF juste après l'achat.",
@@ -217,10 +218,11 @@ module.exports = {
       "Astuce : glissez une page dans une pochette transparente et jouez avec un feutre effaçable."
     ],
     faq: [
-      ["Mon enfant doit-il savoir lire ?", "Un adulte peut lire l'histoire. Les indices sont en images, donc l'enfant résout l'enquête lui-même."],
-      ["Existe-t-il d'autres âges ?", "Oui : 2-4 ans, 7-10 ans, dès 10 ans, et deux calendriers de l'Avent d'énigmes de Noël."]
+      ["Mon enfant doit-il savoir lire ?", "Non : un adulte lit la petite histoire, et les indices sont en images. L'enfant résout l'enquête lui-même."],
+      ["Existe-t-il d'autres âges ?", "Oui : 7-10 ans (Qui a volé la cloche de l'école ?) et dès 10 ans (Mystère au parc d'attractions)."]
     ]
   },
+
 
   'chasse-tresor-pirates': {
     titre: "Chasse au trésor pirate à imprimer",
