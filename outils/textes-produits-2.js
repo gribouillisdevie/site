@@ -750,26 +750,6 @@ module.exports = {
     faq: [["Où l'acheter ?", "Le livre est vendu sur Amazon, le lien est sur cette page."], ["Existe-t-il en anglais ?", "Oui, une version anglaise est aussi disponible sur Amazon."]]
   },
 
-  'enigmes-noel-2-5-ans': enigmes(
-    "Calendrier de l'Avent énigmes 2-5 ans à imprimer",
-    [
-      "24 petites enquêtes de Noël, une par jour du 1er au 24 décembre. Chaque matin, votre enfant observe l'indice en image et trouve qui a fait la bêtise.",
-      "Un calendrier de l'Avent sans chocolat, qui fait réfléchir et rire, même avant de savoir lire."
-    ],
-    ["24 enquêtes de Noël avec des indices en images", "Les solutions", "PDF à imprimer (5,90 €), disponible tout de suite après l'achat", "Aussi en anglais"],
-    [["Mon enfant ne sait pas lire, peut-il jouer ?", "Oui, tout se joue avec les images. L'adulte lit la petite histoire."], faqPdf]
-  ),
-
-  'enigmes-noel-5-10-ans': enigmes(
-    "Calendrier de l'Avent énigmes 5-10 ans à imprimer",
-    [
-      "24 enquêtes de l'Avent, de plus en plus difficiles, avec 4 à 8 suspects. Chaque jour, un nouveau mystère de Noël à résoudre.",
-      "Un calendrier de l'Avent qui occupe, fait réfléchir et change des chocolats."
-    ],
-    ["24 enquêtes de Noël, de 4 à 8 suspects", "Les solutions expliquées", "PDF à imprimer (5,90 €), disponible tout de suite après l'achat", "Aussi en anglais"],
-    [["Peut-on l'utiliser après Noël ?", "Oui, les enquêtes se jouent toute l'année."], faqPdf]
-  ),
-
   'enigmes-7-10-ans': enigmes(
     "Livre d'énigmes 7-10 ans à imprimer, 58 enquêtes",
     [
