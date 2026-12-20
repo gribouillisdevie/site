@@ -737,7 +737,7 @@ module.exports = {
       "Un seul livre pour tout noter, au lieu de souvenirs éparpillés. Un cadeau de naissance qu'on offre une fois et qu'on remplit toute une enfance."
     ],
     contenu: [
-      "Un livre relié à couverture rigide, 128 pages à remplir, de la grossesse à 10 ans et au-delà",
+      "Un livre relié à couverture rigide, 140 pages à remplir, de la grossesse à 10 ans et au-delà",
       "Des pages pour la grossesse, la naissance, chaque première fois, chaque anniversaire et chaque année d'école, avec des cadres photo",
       "En français ou en anglais",
       "Disponible sur Amazon"
