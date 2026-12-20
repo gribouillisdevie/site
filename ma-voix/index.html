@@ -52,6 +52,9 @@
   .idees p{margin-bottom:6px}
   .safe{font-size:.88rem;color:var(--soft);border-top:1px dashed var(--sable);padding-top:16px;margin-top:28px}
   footer{border-top:1px solid var(--line);padding:22px 0;font-size:.85rem;color:#8a857f;text-align:center}
+  .aide{text-align:left;max-width:540px;margin:0 auto 10px;background:var(--beige);border-radius:16px;padding:12px 18px}
+  .aide summary{cursor:pointer;font-weight:600;color:var(--brun)}
+  .aide ol{margin-top:10px}
   [hidden]{display:none!important}
 </style>
 </head>
@@ -67,6 +70,15 @@
   <p class="lead" data-fr="Un jour, ton enfant lira son livre. Et s'il pouvait aussi entendre ta voix d'aujourd'hui, tes rires, tes mots doux ? Prends une minute pour lui laisser un message, rien qu'à lui."
      data-en="One day, your child will read their book. What if they could also hear your voice today, your laugh, your gentle words? Take a minute to leave them a message, just for them.">Un jour, ton enfant lira son livre. Et s'il pouvait aussi entendre ta voix d'aujourd'hui, tes rires, tes mots doux ? Prends une minute pour lui laisser un message, rien qu'à lui.</p>
 
+  <div class="idees" style="background:#fff;border:1.3px solid var(--sable);border-radius:18px;padding:16px 20px;margin-bottom:26px">
+    <p style="font-weight:600;color:var(--brun)" data-fr="comment ça marche, en 4 étapes" data-en="how it works, in 4 steps">comment ça marche, en 4 étapes</p>
+    <p data-fr="1. tu enregistres ton message ici, avec ton téléphone" data-en="1. record your message here, with your phone">1. tu enregistres ton message ici, avec ton téléphone</p>
+    <p data-fr="2. tu le télécharges : il arrive dans ton téléphone" data-en="2. download it: it is saved on your phone">2. tu le télécharges : il arrive dans ton téléphone</p>
+    <p data-fr="3. tu le mets dans ton iCloud ou ton Google Drive, et tu copies son lien" data-en="3. put it in your iCloud or Google Drive, and copy its link">3. tu le mets dans ton iCloud ou ton Google Drive, et tu copies son lien</p>
+    <p data-fr="4. tu colles ce lien ici : la page fabrique ton QR code, tu l'imprimes et tu le colles dans le livre" data-en="4. paste the link here: the page makes your QR code, you print it and stick it in the book">4. tu colles ce lien ici : la page fabrique ton QR code, tu l'imprimes et tu le colles dans le livre</p>
+  </div>
+
+  <h2 data-fr="étapes 1 et 2 : enregistre et télécharge" data-en="steps 1 and 2: record and download">étapes 1 et 2 : enregistre et télécharge</h2>
   <div class="box">
     <label for="prenom" data-fr="le prénom de ton enfant (pour le nom du fichier)" data-en="your child's name (for the file name)">le prénom de ton enfant (pour le nom du fichier)</label>
     <input id="prenom" type="text" maxlength="30" autocomplete="off">
@@ -95,12 +107,25 @@
     <p data-fr="· ou simplement un « je t'aime », chuchoté" data-en="· or simply an “I love you”, whispered">· ou simplement un « je t'aime », chuchoté</p>
   </div>
 
-  <h2 data-fr="ton QR code à coller dans le livre" data-en="your QR code to stick in the book">ton QR code à coller dans le livre</h2>
-  <ol>
-    <li data-fr="Télécharge ton message : il s'enregistre sur ton téléphone ou ton ordinateur." data-en="Download your message: it is saved on your phone or computer.">Télécharge ton message : il s'enregistre sur ton téléphone ou ton ordinateur.</li>
-    <li data-fr="Range-le dans ton espace en ligne (Google Drive, iCloud, Google Photos…), ou dans l'album de la page « tes vidéos et ta petite voix », puis copie le lien de partage." data-en="Put it in your online storage (Google Drive, iCloud, Google Photos…), or in the album from the “your videos and little voice” page, then copy the share link.">Range-le dans ton espace en ligne (Google Drive, iCloud, Google Photos…), ou dans l'album de la page « tes vidéos et ta petite voix », puis copie le lien de partage.</li>
-    <li data-fr="Colle ce lien ci-dessous : ton QR code apparaît. Imprime-le, découpe-le et colle-le dans ton livre." data-en="Paste the link below: your QR code appears. Print it, cut it out and stick it in your book.">Colle ce lien ci-dessous : ton QR code apparaît. Imprime-le, découpe-le et colle-le dans ton livre.</li>
-  </ol>
+  <h2 data-fr="étape 3 : mets ton message en ligne et copie son lien" data-en="step 3: put your message online and copy its link">étape 3 : mets ton message en ligne et copie son lien</h2>
+  <p class="hint" style="margin-bottom:12px" data-fr="Comme ça, ton message est gardé à l'abri, même si tu changes de téléphone. Choisis ton téléphone :" data-en="This way your message stays safe, even if you change phones. Choose your phone:">Comme ça, ton message est gardé à l'abri, même si tu changes de téléphone. Choisis ton téléphone :</p>
+  <details class="aide"><summary data-fr="j'ai un iPhone (iCloud)" data-en="I have an iPhone (iCloud)">j'ai un iPhone (iCloud)</summary>
+    <ol>
+      <li data-fr="Ouvre l'application « Fichiers », puis « Téléchargements » : ton message est là." data-en="Open the “Files” app, then “Downloads”: your message is there.">Ouvre l'application « Fichiers », puis « Téléchargements » : ton message est là.</li>
+      <li data-fr="Appuie longtemps sur le message, choisis « Déplacer » et range-le dans « iCloud Drive »." data-en="Press and hold the message, choose “Move” and put it in “iCloud Drive”.">Appuie longtemps sur le message, choisis « Déplacer » et range-le dans « iCloud Drive ».</li>
+      <li data-fr="Appuie encore longtemps dessus, puis « Partager » et « Copier le lien »." data-en="Press and hold it again, then “Share” and “Copy link”.">Appuie encore longtemps dessus, puis « Partager » et « Copier le lien ».</li>
+    </ol>
+  </details>
+  <details class="aide"><summary data-fr="j'ai un Android (Google Drive)" data-en="I have an Android (Google Drive)">j'ai un Android (Google Drive)</summary>
+    <ol>
+      <li data-fr="Ouvre l'application « Google Drive » et appuie sur le « + », puis « Importer ». Choisis ton message dans « Téléchargements »." data-en="Open the “Google Drive” app and tap “+”, then “Upload”. Pick your message in “Downloads”.">Ouvre l'application « Google Drive » et appuie sur le « + », puis « Importer ». Choisis ton message dans « Téléchargements ».</li>
+      <li data-fr="Appuie sur les 3 petits points à côté du message, puis « Partager » et « Gérer l'accès »." data-en="Tap the 3 little dots next to the message, then “Share” and “Manage access”.">Appuie sur les 3 petits points à côté du message, puis « Partager » et « Gérer l'accès ».</li>
+      <li data-fr="Choisis « Tous les utilisateurs disposant du lien », puis « Copier le lien »." data-en="Choose “Anyone with the link”, then “Copy link”.">Choisis « Tous les utilisateurs disposant du lien », puis « Copier le lien ».</li>
+    </ol>
+  </details>
+
+  <h2 data-fr="étape 4 : ton QR code à coller dans le livre" data-en="step 4: your QR code to stick in the book">étape 4 : ton QR code à coller dans le livre</h2>
+  <p class="hint" data-fr="Colle le lien dans la case : ton QR code apparaît. Imprime-le, découpe-le et colle-le dans le cadre de ton livre." data-en="Paste the link in the box: your QR code appears. Print it, cut it out and stick it in the frame in your book.">Colle le lien dans la case : ton QR code apparaît. Imprime-le, découpe-le et colle-le dans le cadre de ton livre.</p>
   <div class="box" style="margin-top:20px">
     <label for="lien" data-fr="le lien de partage de ton message" data-en="the share link of your message">le lien de partage de ton message</label>
     <input id="lien" type="url" inputmode="url" placeholder="https://…" style="max-width:100%">
