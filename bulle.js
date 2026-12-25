@@ -18,8 +18,8 @@
   var d=document.createElement('div');
   d.className='gdv-bulle'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Énigme offerte');
   function fill(en){ d.setAttribute('aria-label',en?'Free mystery':'Énigme offerte'); d.innerHTML=en?
-    '<button aria-label="Close">×</button><b>A free Christmas mystery</b><p>A printable Inspector Gribouille mystery, and <span class="pct">15% off</span> the shop.</p><a class="go" href="/free-mystery.html">Send it to me →</a>':
-    '<button aria-label="Fermer">×</button><b>Une enquête de Noël offerte</b><p>Une énigme d\'Inspecteur Gribouille à imprimer, et <span class="pct">-15 %</span> sur la boutique.</p><a class="go" href="/enigme-offerte.html">Je la reçois →</a>';
+    '<button aria-label="Close">×</button><b>A free mystery to solve</b><p>A printable Inspector Gribouille mystery, and <span class="pct">15% off</span> the shop.</p><a class="go" href="/free-mystery.html">Send it to me →</a>':
+    '<button aria-label="Fermer">×</button><b>Une enquête offerte</b><p>Une énigme d\'Inspecteur Gribouille à imprimer, et <span class="pct">-15 %</span> sur la boutique.</p><a class="go" href="/enigme-offerte.html">Je la reçois →</a>';
     d.querySelector('button').onclick=close; d.querySelector('a.go').onclick=function(){ try{sessionStorage.setItem(KEY,1)}catch(e){} }; }
   function close(){ d.classList.remove('on'); try{sessionStorage.setItem(KEY,1)}catch(e){} setTimeout(function(){d.remove()},400); }
   function isEn(){ if(document.documentElement.lang==='en') return true; try{ if(new URLSearchParams(location.search).get('lang')==='en') return true; if(localStorage.getItem('gdv-lang')==='en') return true; }catch(e){} return false; }
