@@ -325,10 +325,10 @@
     <div class="wrap">
       <div class="title reveal" style="margin-bottom:34px"><h2 data-fr="les nouveautés" data-en="what's new">les nouveautés</h2></div>
       <div class="news">
-        <a href="couple.html"><img src="img/cards/fr/couple.jpg?v=1" data-card="couple" alt="" loading="lazy"><div><small data-fr="affiches premières fois" data-en="first times posters">affiches premières fois</small><b data-fr="nos premières fois · affiche couple" data-en="our firsts · couple poster">nos premières fois · affiche couple</b><span data-fr="24 € · imprimée ou 10 € · PDF" data-en="€24 · printed or €10 · PDF">24 € · imprimée ou 10 € · PDF</span></div></a>
-        <a href="lettres-ouvrir-maman.html"><img src="img/cards/fr/lettres-ouvrir-maman.jpg?v=1" data-card="lettres-ouvrir-maman" alt="" loading="lazy"><div><small data-fr="lettres à écrire" data-en="letters to write">lettres à écrire</small><b data-fr="lettres à ouvrir quand… pour maman" data-en="open when letters for mom">lettres à ouvrir quand… pour maman</b><span data-fr="7,90 € · PDF" data-en="€7.90 · PDF">7,90 € · PDF</span></div></a>
-        <a href="jeu-toi-et-moi.html"><img src="img/cards/fr/jeu-toi-et-moi.jpg?v=1" data-card="jeu-toi-et-moi" alt="" loading="lazy"><div><small data-fr="jeux de questions" data-en="question games">jeux de questions</small><b data-fr="toi et moi · jeu pour couple" data-en="you and me · couples game">toi et moi · jeu pour couple</b><span data-fr="24,90 € · jeu imprimé" data-en="€24.90 · printed game">24,90 € · jeu imprimé</span></div></a>
-        <a href="enigmes-3-6-ans.html"><img src="img/cards/fr/enigmes-3-6-ans.jpg?v=1" data-card="enigmes-3-6-ans" alt="" loading="lazy"><div><small data-fr="livres d'énigmes" data-en="puzzle books">livres d'énigmes</small><b data-fr="51 enquêtes · 3-6 ans" data-en="51 mysteries · ages 3-6">51 enquêtes · 3-6 ans</b><span data-fr="6,00 € · PDF" data-en="€6.00 · PDF">6,00 € · PDF</span></div></a>
+        <a href="couple.html"><img src="img/cards/fr/couple.jpg?v=2" data-card="couple" alt="" loading="lazy"><div><small data-fr="affiches premières fois" data-en="first times posters">affiches premières fois</small><b data-fr="nos premières fois · affiche couple" data-en="our firsts · couple poster">nos premières fois · affiche couple</b><span data-fr="24 € · imprimée ou 10 € · PDF" data-en="€24 · printed or €10 · PDF">24 € · imprimée ou 10 € · PDF</span></div></a>
+        <a href="lettres-ouvrir-maman.html"><img src="img/cards/fr/lettres-ouvrir-maman.jpg?v=2" data-card="lettres-ouvrir-maman" alt="" loading="lazy"><div><small data-fr="lettres à écrire" data-en="letters to write">lettres à écrire</small><b data-fr="lettres à ouvrir quand… pour maman" data-en="open when letters for mom">lettres à ouvrir quand… pour maman</b><span data-fr="7,90 € · PDF" data-en="€7.90 · PDF">7,90 € · PDF</span></div></a>
+        <a href="jeu-toi-et-moi.html"><img src="img/cards/fr/jeu-toi-et-moi.jpg?v=2" data-card="jeu-toi-et-moi" alt="" loading="lazy"><div><small data-fr="jeux de questions" data-en="question games">jeux de questions</small><b data-fr="toi et moi · jeu pour couple" data-en="you and me · couples game">toi et moi · jeu pour couple</b><span data-fr="24,90 € · jeu imprimé" data-en="€24.90 · printed game">24,90 € · jeu imprimé</span></div></a>
+        <a href="enigmes-3-6-ans.html"><img src="img/cards/fr/enigmes-3-6-ans.jpg?v=2" data-card="enigmes-3-6-ans" alt="" loading="lazy"><div><small data-fr="livres d'énigmes" data-en="puzzle books">livres d'énigmes</small><b data-fr="51 enquêtes · 3-6 ans" data-en="51 mysteries · ages 3-6">51 enquêtes · 3-6 ans</b><span data-fr="6,00 € · PDF" data-en="€6.00 · PDF">6,00 € · PDF</span></div></a>
       </div>
     </div>
   </section>
@@ -495,7 +495,7 @@
     document.getElementById('catalog').innerHTML=list.map(p=>{
       const fv=!W&&curCat==='fetes', c=fv?CATS.find(x=>x.id==='fetes'):CATS.find(x=>x.id===p.cat), s=fv?FS.find(f=>f.id===fk(p)):c.subs&&c.subs.find(x=>x.id===p.sub);
       const lettre=(p.cat==='lettres'||p.lettre), d=window.ETSY&&ETSY[(en&&p.pen)?p.pen:p.papier];
-      const ph=`<div class="ph"><img src="img/cards/${en?'en':'fr'}/${p.slug}.jpg?v=1" alt="${t(p)}" loading="lazy"></div>`;
+      const ph=`<div class="ph"><img src="img/cards/${en?"en":"fr"}/${p.slug}.jpg?v=2" alt="${t(p)}" loading="lazy"></div>`;
       return `<a class="prod in" href="${p.slug}.html">${ph}
         <p class="tag">${t(c)}${s?' · '+t(s):''}</p><h3>${t(p)}</h3><p>${en?p.den:p.dfr}</p>
         <div class="price">${p.amz?(p.amzfr&&!en?`<b>${p.prix} €</b> livre relié · sur Amazon`:en?`<b>€${p.prix}</b> hardcover book · soon on Amazon`:`<b>${p.prix} €</b> livre relié · bientôt sur Amazon`):p.pl?(en?`<b>€${p.prix}</b> shipped to you`:`<b>${p.prix} €</b> envoyé chez vous`):p.q?(en?`<b>€${p.prix}</b> shipped to you`:`<b>${p.prix} €</b> envoyé chez vous`):p.imp?(en?`<b>€${p.pimp}</b> shipped to you · <b>€${p.prix}</b> PDF to print`:`<b>${p.pimp} €</b> envoyées chez vous · <b>${p.prix} €</b> PDF à imprimer`):p.livre?(en?`<b>€${p.prix}</b> PDF to print`:`<b>${p.prix} €</b> PDF à imprimer`):lettre?(en?`<b>€${p.pp}</b> shipped to you · <b>€${p.pd}</b> PDF to print`:`<b>${p.pp} €</b> envoyées chez vous · <b>${p.pd} €</b> PDF à imprimer`):(en?'<b>€24</b> shipped to you · <b>€10</b> PDF to print':'<b>24 €</b> envoyée chez vous · <b>10 €</b> PDF à imprimer')}</div>
@@ -553,7 +553,7 @@
   function setLang(l){
     document.documentElement.lang=l;
     document.querySelectorAll('[data-fr]').forEach(el=>{const t=el.getAttribute('data-'+l); if(t!==null) el.innerHTML=t;});
-    document.querySelectorAll('img[data-card]').forEach(i=>i.src='img/cards/'+l+'/'+i.dataset.card+'.jpg?v=1');document.querySelectorAll('img[data-card-hero]').forEach(i=>i.src='img/accueil-'+l+'.jpg?v=1');
+    document.querySelectorAll('img[data-card]').forEach(i=>i.src='img/cards/'+l+'/'+i.dataset.card+'.jpg?v=2');document.querySelectorAll('img[data-card-hero]').forEach(i=>i.src='img/accueil-'+l+'.jpg?v=2');
     document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
     try{localStorage.setItem('gdv-lang',l)}catch(e){}
     renderWho();renderCatalog();
