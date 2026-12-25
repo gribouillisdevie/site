@@ -199,6 +199,7 @@
   .collage .g img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;box-shadow:0 12px 26px rgba(80,60,40,.16)}
   .collage .g img:first-child{grid-row:span 2;height:100%;aspect-ratio:auto}
   .collage .d{position:absolute;width:80px}
+  .collage.solo{background:none;padding:0}.collage .hero-photo{display:block;width:100%;max-width:560px;margin:0 auto;border-radius:14px;box-shadow:0 16px 34px rgba(80,60,40,.18)}
   .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
   .tile{position:relative;display:block;border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:#efe6db;text-decoration:none;cursor:pointer;border:0;padding:0;font:inherit;text-align:left;width:100%}
   .tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
@@ -271,7 +272,7 @@
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-<div class="noel" style="background:#6e5442;color:#fff;text-align:center;font-size:14px;line-height:1.45;padding:9px 16px"><span data-fr="Noël : il est encore temps ! Les PDF à imprimer arrivent tout de suite après l'achat, même le 24 décembre." data-en="Christmas: there's still time! Printable PDFs arrive right after purchase, even on December 24.">Noël : il est encore temps ! Les PDF à imprimer arrivent tout de suite après l'achat, même le 24 décembre.</span> <a href="index.html#creations" style="color:#f4d9a8;font-weight:600;white-space:nowrap" data-fr="Voir les idées cadeaux →" data-en="See gift ideas →">Voir les idées cadeaux →</a></div>
+<div class="noel" style="background:#6e5442;color:#fff;text-align:center;font-size:14px;line-height:1.45;padding:9px 16px"><span data-fr="Vacances : les PDF à imprimer arrivent tout de suite après l'achat, parfait pour occuper les enfants." data-en="Holidays: printable PDFs arrive right after purchase, perfect to keep the kids busy.">Vacances : les PDF à imprimer arrivent tout de suite après l'achat, parfait pour occuper les enfants.</span> <a href="index.html#creations" style="color:#f4d9a8;font-weight:600;white-space:nowrap" data-fr="Voir les créations →" data-en="See the creations →">Voir les créations →</a></div>
 
 <header>
   <div class="wrap nav" style="position:relative">
@@ -301,17 +302,8 @@
         <a class="btn" href="#creations" data-fr="voir les créations" data-en="see the creations">voir les créations</a>
       </div>
     </div>
-    <div class="collage">
-      <div class="g">
-        <img src="https://i.etsystatic.com/55991679/r/il/ec241b/9098709307/il_794xN.9098709307_atoq.jpg" alt="Affiche les premières fois de bébé">
-        <img src="https://i.etsystatic.com/55991679/r/il/a03f22/8992780672/il_794xN.8992780672_14aa.jpg" alt="Lettres à ouvrir quand… pour maman">
-        <img src="img/cartes/fr/grossesse_1.jpg" alt="Cartes étapes ma grossesse">
-        <img src="https://i.etsystatic.com/55991679/r/il/b239b6/9044747147/il_794xN.9044747147_l519.jpg" alt="Jeu de questions Toi et moi">
-        <img src="img/livres/3-6ans_1.jpg" alt="Livre d'énigmes 3-6 ans">
-      </div>
-      <img class="d" src="img/petit-coeur-couple.png" alt="" style="left:-14px;top:-18px">
-      <img class="d" src="img/i-ballons-coeurs.png" alt="" style="right:-12px;top:-26px;width:64px">
-      <img class="d" src="img/i-coeurs-bocal.png" alt="" style="right:-12px;bottom:-18px;width:66px">
+    <div class="collage solo">
+      <img class="hero-photo" data-card-hero src="img/accueil-fr.jpg" alt="Affiche des premières fois, livre Tes premières fois, cartes étapes et lettres à ouvrir quand">
     </div>
   </div>
 
@@ -333,10 +325,10 @@
     <div class="wrap">
       <div class="title reveal" style="margin-bottom:34px"><h2 data-fr="les nouveautés" data-en="what's new">les nouveautés</h2></div>
       <div class="news">
-        <a href="couple.html"><img src="img/affiches/couple/fr-04-prenoms.jpg" alt="" loading="lazy" style="object-position:center"><div><small data-fr="affiches premières fois" data-en="first times posters">affiches premières fois</small><b data-fr="nos premières fois · affiche couple" data-en="our firsts · couple poster">nos premières fois · affiche couple</b><span data-fr="24 € · imprimée ou 10 € · PDF" data-en="€24 · printed or €10 · PDF">24 € · imprimée ou 10 € · PDF</span></div></a>
-        <a href="lettres-ouvrir-maman.html"><img src="https://i.etsystatic.com/55991679/r/il/a03f22/8992780672/il_794xN.8992780672_14aa.jpg" alt="" loading="lazy"><div><small data-fr="lettres à écrire" data-en="letters to write">lettres à écrire</small><b data-fr="lettres à ouvrir quand… pour maman" data-en="open when letters for mom">lettres à ouvrir quand… pour maman</b><span data-fr="7,90 € · PDF" data-en="€7.90 · PDF">7,90 € · PDF</span></div></a>
-        <a href="jeu-toi-et-moi.html"><img src="https://i.etsystatic.com/55991679/r/il/b239b6/9044747147/il_794xN.9044747147_l519.jpg" alt="" loading="lazy"><div><small data-fr="jeux de questions" data-en="question games">jeux de questions</small><b data-fr="toi et moi · jeu pour couple" data-en="you and me · couples game">toi et moi · jeu pour couple</b><span data-fr="24,90 € · jeu imprimé" data-en="€24.90 · printed game">24,90 € · jeu imprimé</span></div></a>
-        <a href="enigmes-3-6-ans.html"><img src="img/livres/3-6ans_1.jpg" alt="" loading="lazy"><div><small data-fr="livres d'énigmes" data-en="puzzle books">livres d'énigmes</small><b data-fr="51 enquêtes · 3-6 ans" data-en="51 mysteries · ages 3-6">51 enquêtes · 3-6 ans</b><span data-fr="6,00 € · PDF" data-en="€6.00 · PDF">6,00 € · PDF</span></div></a>
+        <a href="couple.html"><img src="img/cards/fr/couple.jpg?v=1" data-card="couple" alt="" loading="lazy"><div><small data-fr="affiches premières fois" data-en="first times posters">affiches premières fois</small><b data-fr="nos premières fois · affiche couple" data-en="our firsts · couple poster">nos premières fois · affiche couple</b><span data-fr="24 € · imprimée ou 10 € · PDF" data-en="€24 · printed or €10 · PDF">24 € · imprimée ou 10 € · PDF</span></div></a>
+        <a href="lettres-ouvrir-maman.html"><img src="img/cards/fr/lettres-ouvrir-maman.jpg?v=1" data-card="lettres-ouvrir-maman" alt="" loading="lazy"><div><small data-fr="lettres à écrire" data-en="letters to write">lettres à écrire</small><b data-fr="lettres à ouvrir quand… pour maman" data-en="open when letters for mom">lettres à ouvrir quand… pour maman</b><span data-fr="7,90 € · PDF" data-en="€7.90 · PDF">7,90 € · PDF</span></div></a>
+        <a href="jeu-toi-et-moi.html"><img src="img/cards/fr/jeu-toi-et-moi.jpg?v=1" data-card="jeu-toi-et-moi" alt="" loading="lazy"><div><small data-fr="jeux de questions" data-en="question games">jeux de questions</small><b data-fr="toi et moi · jeu pour couple" data-en="you and me · couples game">toi et moi · jeu pour couple</b><span data-fr="24,90 € · jeu imprimé" data-en="€24.90 · printed game">24,90 € · jeu imprimé</span></div></a>
+        <a href="enigmes-3-6-ans.html"><img src="img/cards/fr/enigmes-3-6-ans.jpg?v=1" data-card="enigmes-3-6-ans" alt="" loading="lazy"><div><small data-fr="livres d'énigmes" data-en="puzzle books">livres d'énigmes</small><b data-fr="51 enquêtes · 3-6 ans" data-en="51 mysteries · ages 3-6">51 enquêtes · 3-6 ans</b><span data-fr="6,00 € · PDF" data-en="€6.00 · PDF">6,00 € · PDF</span></div></a>
       </div>
     </div>
   </section>
@@ -503,7 +495,7 @@
     document.getElementById('catalog').innerHTML=list.map(p=>{
       const fv=!W&&curCat==='fetes', c=fv?CATS.find(x=>x.id==='fetes'):CATS.find(x=>x.id===p.cat), s=fv?FS.find(f=>f.id===fk(p)):c.subs&&c.subs.find(x=>x.id===p.sub);
       const lettre=(p.cat==='lettres'||p.lettre), d=window.ETSY&&ETSY[(en&&p.pen)?p.pen:p.papier];
-      const ph=d?`<div class="ph"><img src="${etsyImg(d[1][0],'570xN')}" alt="${t(p)}" loading="lazy"></div>`:`<div class="ph art"><div class="wash w-${p.w}"></div><img src="img/${p.ic}.png" alt=""></div>`;
+      const ph=`<div class="ph"><img src="img/cards/${en?'en':'fr'}/${p.slug}.jpg?v=1" alt="${t(p)}" loading="lazy"></div>`;
       return `<a class="prod in" href="${p.slug}.html">${ph}
         <p class="tag">${t(c)}${s?' · '+t(s):''}</p><h3>${t(p)}</h3><p>${en?p.den:p.dfr}</p>
         <div class="price">${p.amz?(p.amzfr&&!en?`<b>${p.prix} €</b> livre relié · sur Amazon`:en?`<b>€${p.prix}</b> hardcover book · soon on Amazon`:`<b>${p.prix} €</b> livre relié · bientôt sur Amazon`):p.pl?(en?`<b>€${p.prix}</b> shipped to you`:`<b>${p.prix} €</b> envoyé chez vous`):p.q?(en?`<b>€${p.prix}</b> shipped to you`:`<b>${p.prix} €</b> envoyé chez vous`):p.imp?(en?`<b>€${p.pimp}</b> shipped to you · <b>€${p.prix}</b> PDF to print`:`<b>${p.pimp} €</b> envoyées chez vous · <b>${p.prix} €</b> PDF à imprimer`):p.livre?(en?`<b>€${p.prix}</b> PDF to print`:`<b>${p.prix} €</b> PDF à imprimer`):lettre?(en?`<b>€${p.pp}</b> shipped to you · <b>€${p.pd}</b> PDF to print`:`<b>${p.pp} €</b> envoyées chez vous · <b>${p.pd} €</b> PDF à imprimer`):(en?'<b>€24</b> shipped to you · <b>€10</b> PDF to print':'<b>24 €</b> envoyée chez vous · <b>10 €</b> PDF à imprimer')}</div>
@@ -561,6 +553,7 @@
   function setLang(l){
     document.documentElement.lang=l;
     document.querySelectorAll('[data-fr]').forEach(el=>{const t=el.getAttribute('data-'+l); if(t!==null) el.innerHTML=t;});
+    document.querySelectorAll('img[data-card]').forEach(i=>i.src='img/cards/'+l+'/'+i.dataset.card+'.jpg?v=1');document.querySelectorAll('img[data-card-hero]').forEach(i=>i.src='img/accueil-'+l+'.jpg?v=1');
     document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
     try{localStorage.setItem('gdv-lang',l)}catch(e){}
     renderWho();renderCatalog();
