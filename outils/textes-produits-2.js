@@ -28,13 +28,13 @@ const usageCartes = [
   "Notez la date au dos : les cartes et les photos racontent ensuite toute l'histoire."
 ];
 
-const jeu = (lst) => [
-  "105 cartes : 100 questions et 5 cartes spéciales",
+const jeu = (lst, n = 200, prix = '26,90') => [
+  `${n + 5} cartes : ${n} questions et 5 cartes spéciales`,
   "Une couleur au dos pour savoir si la question est légère, moyenne ou profonde",
   "Format carte à jouer 6,3 × 8,8 cm, coins arrondis, papier mat 300 g",
   ...lst,
   "En français ou en anglais, au choix",
-  "Imprimé et assemblé en France, livraison offerte en France (24,90 €)"
+  `Imprimé et assemblé en France, livraison offerte en France (${prix} €)`
 ];
 const usageJeu = [
   "Installez-vous au calme, sans écran.",
@@ -381,7 +381,7 @@ module.exports = {
     titre: "Jeu de questions grossesse « En t'attendant »",
     intro: [
       "En t'attendant, c'est le jeu pour vivre la grossesse à deux, et pas chacun dans sa tête.",
-      "100 questions pour partager ce que vous ressentez, rêver au bébé qui arrive et parler du parent que chacun veut être. Un cadeau d'annonce ou de baby shower qui crée de vrais moments."
+      "200 questions pour partager ce que vous ressentez, rêver au bébé qui arrive et parler du parent que chacun veut être. Un cadeau d'annonce ou de baby shower qui crée de vrais moments."
     ],
     contenu: jeu([]),
     usage: usageJeu,
@@ -392,7 +392,7 @@ module.exports = {
     titre: "Jeu de questions jeunes parents « Nous, jeunes parents »",
     intro: [
       "Nous, jeunes parents, c'est le jeu pour rester un couple quand bébé prend toute la place.",
-      "100 questions pour se raconter la fatigue, les fiertés, les envies, et se retrouver tous les deux quelques minutes par soir."
+      "200 questions pour se raconter la fatigue, les fiertés, les envies, et se retrouver tous les deux quelques minutes par soir."
     ],
     contenu: jeu([]),
     usage: usageJeu,
@@ -416,7 +416,7 @@ module.exports = {
       "Dis-moi tout, grand, c'est le jeu pour garder le lien avec votre enfant quand il grandit.",
       "Des questions pour les 7-14 ans, sur les amis, l'école, les envies et ce qui compte pour lui. Un bon moyen de parler sans que ça ressemble à un interrogatoire."
     ],
-    contenu: jeu([]),
+    contenu: jeu([], 100, '24,90'),
     usage: usageJeu,
     faq: [["Ça marche avec un pré-ado ?", "Oui, c'est fait pour : il choisit aussi des questions à vous poser."], ["Existe-t-il une version pour les petits ?", "Oui, « Dis-moi tout, petit » pour les 3-6 ans."]]
   },
@@ -427,7 +427,7 @@ module.exports = {
       "Raconte-moi, c'est le jeu pour que les souvenirs de famille ne se perdent pas.",
       "100 questions à poser à ses grands-parents sur leur enfance, leur rencontre, leur métier, leurs souvenirs. Un cadeau de Noël ou de fête des grands-mères qui réunit toutes les générations."
     ],
-    contenu: jeu([]),
+    contenu: jeu([], 100, '24,90'),
     usage: usageJeu,
     faq: [["Qui pose les questions ?", "Les petits-enfants, les enfants, ou toute la famille autour de la table."], ["Une idée pour garder les réponses ?", "Beaucoup de familles enregistrent les réponses avec leur téléphone : un trésor pour plus tard."]]
   },

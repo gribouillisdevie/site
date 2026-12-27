@@ -153,15 +153,15 @@ module.exports = {
   'jeu-toi-et-moi': {
     titre: "Jeu de questions couple « Toi et moi »",
     intro: [
-      "« Toi et moi », c'est un jeu de 100 questions pour couple, pour se parler vraiment, loin des écrans. On rit, on se souvient, et on ose se dire ce qu'on garde d'habitude pour soi.",
+      "« Toi et moi », c'est un jeu de 200 questions pour couple, pour se parler vraiment, loin des écrans. On rit, on se souvient, et on ose se dire ce qu'on garde d'habitude pour soi.",
       "Que vous soyez ensemble depuis un an ou vingt ans, vous apprendrez quelque chose de nouveau sur l'autre. C'est une idée de cadeau pour la Saint-Valentin, un anniversaire de rencontre ou une simple soirée à deux."
     ],
     contenu: [
-      "105 cartes : 100 questions et 5 cartes spéciales (joker, règle du jeu…)",
+      "205 cartes : 200 questions et 5 cartes spéciales (joker, règle du jeu…)",
       "4 thèmes : léger, souvenirs, nous aujourd'hui, vérités",
       "Une couleur au dos pour savoir si la question est légère, moyenne ou profonde",
       "Format carte à jouer 6,3 × 8,8 cm, coins arrondis, papier mat 300 g",
-      "Imprimé et assemblé en France à la commande, 24,90 €, livraison offerte en France"
+      "Imprimé et assemblé en France à la commande, 26,90 €, livraison offerte en France"
     ],
     usage: [
       "Installez-vous à deux, sans téléphone.",
