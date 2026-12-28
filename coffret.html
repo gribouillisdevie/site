@@ -347,8 +347,8 @@
   </div>
 </footer>
 
-<script src="etsy-data.js?v=16"></script>
-<script src="catalog.js?v=31"></script>
+<script src="etsy-data.js?v=17"></script>
+<script src="catalog.js?v=32"></script>
 <script>
   const RATE=0.10, MIN=2;
   const GROUPS=[
@@ -368,13 +368,13 @@
   const eur=n=>en()?'€'+n.toFixed(2):n.toFixed(2).replace('.',',')+' €';
   function fmts(p){
     const E=en(),L={papier:E?'paper poster':'affiche papier',pdf:E?'PDF to print':'PDF à imprimer',lp:E?'printed letters':'lettres imprimées',en_:E?'PDF in English':'PDF en anglais',livre:E?'PDF book':'livre PDF',cartes:E?'PDF cards':'cartes PDF',imp:E?'printed cards':'cartes imprimées',jeu:E?'printed game':'jeu imprimé',lotp:E?'printed set':'lot imprimé'};
-    if(p.q)return [['papier',L.jeu,p.prix]];
+    if(p.q)return [['papier',L.jeu,p.prix],...(p.pq?[['pdf',L.pdf,p.pq]]:[])];
     if(p.pl)return [['papier',L.lotp,p.prix]];
     if(p.livre)return [...(p.imp?[['imp',L.imp,p.pimp]]:[]),['papier',p.flab?tt(p.flab):p.cartes?L.cartes:L.livre,p.prix]];
     if((p.cat==='lettres'||p.lettre))return [['papier',L.lp,p.pp],['pdf',L.pdf,p.pd],['en_',L.en_,p.pd]];
     return [['papier',L.papier,'24,00'],['pdf',L.pdf,'10,00']];
   }
-  function link(p,f){const id=(en()&&p.pen&&f!=='imp')?p.pen:p[f];return L(id)}
+  function link(p,f){const id=(en()&&p.pden&&f==='pdf')?p.pden:(en()&&p.pen&&f!=='imp')?p.pen:p[f];return L(id)}
   function img(p){const d=window.ETSY&&ETSY[p.papier];const m=d&&d[1].find(x=>!/\.mp4$/.test(x));return m?etsyImg(m,'340x270'):'img/'+p.ic+'.png'}
   function cur(p){const F=fmts(p);const f=SEL[p.slug]||F[0][0];return F.find(x=>x[0]===f)||F[0]}
   const fmtPick={};
