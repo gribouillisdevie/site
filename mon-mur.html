@@ -331,7 +331,7 @@ function wall(){const h=$('mu').clientHeight,n=S.sel.length,w=Math.round(h*(n>3?
  $('cd').innerHTML=S.sel.map(k=>cadre(k,w)).join('')||`<p style="margin:auto;font-size:1.1rem;color:#4d3b2f">${T('Choisissez une affiche ci-dessous','Choose a poster below')}</p>`;
  const l=S.sel[S.sel.length-1];$('gp').hidden=!l;$('gp').innerHTML=l?cadre(l):'';
  const f=CH.includes((M.find(m=>m.k===l)||M[0]).de)?'chambre':'salon';$('mu').classList.toggle('chb',f==='chambre');
- $('de').style.backgroundImage=`url(img/decor/${f}${n>1?'-vide':''}.jpg)`}
+ $('de').style.backgroundImage=`url(img/decor/aq-${f}${n>1?'-vide':''}.jpg)`}
 function thumbs(){$('th').innerHTML=M.map(m=>`<button data-k="${m.k}" class="${S.sel.includes(m.k)?'on':''}" aria-pressed="${S.sel.includes(m.k)}"><img src="img/mur/${m.k}_${en()?'en':'fr'}.jpg" alt="" loading="lazy" draggable="false">${T(m.fr,m.en)}</button>`).join('')}
 function form(){const c=S.sel.map(k=>M.find(m=>m.k===k)),h=x=>c.some(m=>m.ch===x),i=(k,l,mx=14)=>`<label>${l}<input id="i-${k}" data-i="${k}" maxlength="${mx}" value="${esc(S[k])}" autocomplete="off"></label>`;
  $('fo').innerHTML=(h('duo')?`<div class="du">${i('a',T('Prénom 1','Name 1'),12)}${i('b',T('Prénom 2','Name 2'),12)}</div>`:'')+(h('enf')?i('enf',T('Prénom de l’enfant','Child’s name'),18):'')+(h('ani')?i('ani',T('Nom de votre compagnon','Your pet’s name'),18):'')
