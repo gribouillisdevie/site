@@ -20,7 +20,7 @@ document.head.append(st);
 const d=document.createElement('dialog');d.className='pdl';d.setAttribute('aria-labelledby','pdt');document.body.append(d);
 let c='1',tx='',nom='';
 const lien=()=>{const q=new URLSearchParams({p:slug});if(c==='3'){q.set('t',tx.trim())}else q.set('m',c);if(nom.trim())q.set('s',nom.trim());return new URL('pour-toi.html'+(en()?'?lang=en':'')+'#'+q,location.href).href.replace(/\+/g,'%20')};
-const msg=()=>T('Une petite surprise pour toi, ouvre l’enveloppe :','A little surprise for you, open the envelope:');
+const msg=()=>T('Un petit mot pour toi, ouvre l’enveloppe :','A little note for you, open the envelope:');
 function maj(){const v=d.querySelector('.vo');v.href=lien();d.querySelector('.ch').hidden=true;d.querySelector('textarea').hidden=c!=='3';d.querySelector('.ch button').textContent=T('copier le lien','copy the link')}
 function ouvre(){d.innerHTML=`<button class="fx" type="button" aria-label="${T('fermer','close')}">×</button><img class="co" src="img/frise/coeurs.png" alt=""><h2 id="pdt">${T('partager','share')}</h2><p>${T('Une enveloppe s’ouvre, avec votre mot et cette création à l’intérieur.','An envelope opens, with your note and this creation inside.')}</p>
 <label class="r"><input type="radio" name="pm" value="1">${T('J’ai pensé à toi','I thought of you')}</label><label class="r"><input type="radio" name="pm" value="2">${T('Je fais passer le message…','Just dropping a hint…')}</label><label class="r"><input type="radio" name="pm" value="3">${T('Écrire mon message','Write my own message')}</label>
@@ -31,7 +31,7 @@ d.addEventListener('input',e=>{const x=e.target;if(x.type==='radio'){c=x.value;m
 d.addEventListener('click',async e=>{const x=e.target;if(x===d||x.closest('.fx'))return d.close();
 if(x.closest('.go')||x.closest('.vo')){if(c==='3'&&!tx.trim()){e.preventDefault();d.querySelector('textarea').focus();return}}
 if(x.closest('.go')){const u=lien();if(navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({text:msg(),url:u})}catch(_){}return}
-const h=d.querySelector('.ch');h.hidden=false;h.querySelector('.wa').href='https://wa.me/?text='+encodeURIComponent(msg()+' '+u);h.querySelector('.ma').href='mailto:?subject='+encodeURIComponent(T('Une petite surprise pour toi','A little surprise for you'))+'&body='+encodeURIComponent(msg()+'\n\n'+u);h.scrollIntoView({block:'nearest'})}
+const h=d.querySelector('.ch');h.hidden=false;h.querySelector('.wa').href='https://wa.me/?text='+encodeURIComponent(msg()+' '+u);h.querySelector('.ma').href='mailto:?subject='+encodeURIComponent(T('Un petit mot pour toi','A little note for you'))+'&body='+encodeURIComponent(msg()+'\n\n'+u);h.scrollIntoView({block:'nearest'})}
 const b=x.closest('.ch button');if(b){const u=lien();try{await navigator.clipboard.writeText(u)}catch(_){const t=document.createElement('textarea');t.value=u;d.append(t);t.select();document.execCommand('copy');t.remove()}b.textContent=T('lien copié','link copied')}});
 function pose(){const i=pg.querySelector('.info');if(!i||i.querySelector('.ptg'))return;const a=i.querySelector('.voirmur')||i.querySelector('.cta-note')||i.querySelector('.cta');if(!a)return;if(a.classList.contains('cta-note'))a.style.marginBottom='6px';const b=document.createElement('button');b.type='button';b.className='ptg';b.innerHTML=`<span>${T('partager','share')}</span><img src="img/frise/coeurs.png" alt="">`;b.onclick=ouvre;a.after(b)}
 new MutationObserver(pose).observe(pg,{childList:true});pose();

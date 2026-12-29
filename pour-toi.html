@@ -4,12 +4,12 @@
 <meta name="p:domain_verify" content="4f2738c95150c0bace252824027265f5"/>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex"><title>Une surprise pour toi · Gribouillis de vie</title>
+<meta name="robots" content="noindex"><title>Un petit mot pour toi · Gribouillis de vie</title>
 <meta name="description" content="Touchez l’enveloppe pour l’ouvrir.">
 <link rel="canonical" href="https://gribouillisdevie.fr/pour-toi.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Gribouillis de vie">
-<meta property="og:title" content="Une surprise pour toi">
+<meta property="og:title" content="Un petit mot pour toi">
 <meta property="og:url" content="https://gribouillisdevie.fr/pour-toi.html">
 <style>
 @font-face{font-family:'Playwrite FR Trad';font-weight:200;font-display:swap;src:url(fonts/playwrite-fr-trad-latin-200-normal.woff2) format('woff2')}
@@ -240,7 +240,7 @@
   }
   body{background:#fbf8f4}header{background:rgba(251,248,244,.96)!important}
 </style>
-<meta property="og:image" content="https://gribouillisdevie.fr/img/partage-surprise.jpg">
+<meta property="og:image" content="https://gribouillisdevie.fr/img/partage-mot.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -304,7 +304,7 @@ window.redraw=()=>{if(!p)return;const ids=en()?[p.pen,p.pden,p.papier,p.pdf,p.im
  $('ph').className='ptp'+(a||p.vis?'':' ic');$('ph').innerHTML=`<img src="${a?etsyImg(a,'794xN'):p.vis||'img/'+p.ic+'.png'}" alt="${e_(en()?p.en:p.fr)}">`;
  $('mo').innerHTML=`<img src="img/frise/coeurs.png" alt=""><p>${t?e_(t):q.get('m')==='2'?T('Je fais passer le message…','Just dropping a hint…'):T('J’ai pensé à toi.','I thought of you.')}</p>${s?`<p>${e_(s)}</p>`:''}`;
  $('pi').innerHTML=`<h1>${e_(en()?p.en:p.fr)}</h1><p>${q.get('m')==='2'&&!t?T('Si jamais vous cherchez une idée cadeau, en voici une qui fera plaisir.','If you are looking for a gift idea, here is one that will be loved.'):T('Une création à garder longtemps, à découvrir tout doucement.','A creation to keep for a long time, to discover gently.')}</p><a href="${p.slug}.html">${T('la découvrir','discover it')}</a><a class="p" href="index.html">${T('toutes les créations','all creations')}</a>`;
- $('ev1').textContent=s?T('une surprise de la part '+de(s),'a surprise from '+s):T('une surprise pour toi','a surprise for you');$('ev2').textContent=T('touchez l’enveloppe pour l’ouvrir','tap the envelope to open it')};
+ $('ev1').textContent=s?T('un petit mot '+de(s),'a little note from '+s):T('un petit mot pour toi','a little note for you');$('ev2').textContent=T('touchez l’enveloppe pour l’ouvrir','tap the envelope to open it')};
 $('env').hidden=false;document.documentElement.style.overflow='hidden';$('env').addEventListener('click',()=>{$('env').classList.add('o');document.documentElement.style.overflow='';scrollTo(0,0)},{once:true});
 }
 </script>
