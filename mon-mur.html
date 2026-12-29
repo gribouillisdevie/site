@@ -288,11 +288,28 @@
 .fo ul{list-style:none}.fo li{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed #d8c8b4;font-size:.92rem;line-height:1.3}
 .fo li span{display:flex;gap:6px;flex:none}.fo li a{display:inline-flex;align-items:center;min-height:42px;padding:0 12px;border-radius:999px;background:#5c4638;color:#fff;text-decoration:none;font-weight:600;font-size:.84rem;white-space:nowrap}.fo li a.p{background:#eadcc8;color:#4d3b2f}
 @media(max-width:900px){.ct{grid-template-columns:minmax(0,1fr);gap:20px}.gp{padding:18px}.mu{height:450px}.cd{top:2%;height:52%;justify-content:safe center;overflow-x:auto;scroll-snap-type:x proximity;gap:16px}.ca{scroll-snap-align:center}.pg-h p{font-size:.95rem}}
+.ca::after{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 110'%3E%3Ctext x='85' y='59' text-anchor='middle' font-family='Verdana,sans-serif' font-size='14' font-weight='700' transform='rotate(-28 85 55)' fill='%23fff' fill-opacity='.62'%3Egribouillis de vie%3C/text%3E%3C/svg%3E") 50% 51%/40cqw 26cqw;pointer-events:none}
+.en{background:#f6efe5;border-radius:12px;padding:14px 16px}.en p{font-size:.88rem;line-height:1.5;color:#5b4a3e;margin-bottom:10px}
+.en button,.en a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid #5c4638;background:none;color:#5c4638;font:600 .92rem 'Quicksand';cursor:pointer;text-decoration:none}
+.en button.g{background:#5c4638;color:#fff;width:100%}.en div{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.en div[hidden]{display:none}
+.sur .fo,.sur .al{display:none}.sur .ct{grid-template-columns:minmax(0,1fr);justify-items:center;padding-top:26px}.sur .gp{width:100%;max-width:460px}
+.mot{display:none}.sur .mot{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;max-width:34em}.mot p{color:#4d3b2f;line-height:1.65}.mot a{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;background:#5c4638;color:#fff;text-decoration:none;font-weight:600}.mot a.p{background:none;color:#5c4638;border:1.5px solid #5c4638}.mot div{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.env{position:fixed;inset:0;z-index:90;background:#f1e7da;border:0;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;cursor:pointer;transition:opacity .7s .95s,visibility 0s 1.7s;padding:20px;color:#2b2420}
+.env[hidden]{display:none}.env b{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.35rem,5.4vw,2.2rem);line-height:1.8;text-align:center}.env small{font:500 1rem 'Quicksand';color:#5b4a3e}
+.pli{position:relative;display:block;width:min(78vw,380px);aspect-ratio:3/2;perspective:900px;filter:drop-shadow(0 14px 22px rgba(80,50,25,.2))}.pli i{position:absolute;display:block}
+.pli .dos{inset:0;background:#d9c4a6;border-radius:8px}.pli .let{z-index:1;left:6%;right:6%;top:8%;bottom:8%;background:#fffdf9;border-radius:5px;transition:transform .7s .4s;display:flex;align-items:flex-start;justify-content:center;padding-top:5%}.pli .let img{width:20%}
+.pli .dev{z-index:2;inset:0;border-radius:8px;background:#ead8be;clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}
+.pli .bas{z-index:2;inset:0;border-radius:8px;background:#f0e1ca;clip-path:polygon(0 100%,50% 46%,100% 100%)}
+.pli .rab{inset:0 0 40% 0;background:#e2cdac;clip-path:polygon(0 0,100% 0,50% 100%);border-radius:8px 8px 0 0;transform-origin:top;transition:transform .5s,z-index 0s .25s;z-index:3}.pli .sc{z-index:4;left:50%;top:58%;width:19%;transform:translate(-50%,-50%);transition:opacity .25s}.pli .sc img{width:100%;display:block}
+.env.o{opacity:0;visibility:hidden}.env.o .rab{transform:rotateX(178deg);z-index:0}.env.o .sc{opacity:0}.env.o .let{transform:translateY(-46%)}
+.env:focus-visible .pli{outline:3px solid #d9742f;outline-offset:8px}
+@media(prefers-reduced-motion:reduce){.env,.env *{transition:none!important}}
 </style>
-<main id="top"><div class="pg-h"><h1 data-fr="mon affiche, avec vos prénoms" data-en="my poster, with your names">mon affiche, avec vos prénoms</h1>
-<p data-fr="Choisissez une affiche, écrivez le prénom, et regardez ce que cela donne au mur. Vous pouvez en accrocher jusqu'à 4." data-en="Choose a poster, type the name, and see how it looks on the wall. You can hang up to 4.">Choisissez une affiche, écrivez le prénom, et regardez ce que cela donne au mur. Vous pouvez en accrocher jusqu'à 4.</p></div>
+<button class="env" id="env" hidden><span class="pli"><i class="dos"></i><i class="let"><img src="img/frise/coeurs.png" alt=""></i><i class="dev"></i><i class="bas"></i><i class="rab"></i><i class="sc"><img src="img/frise/coeur.png" alt=""></i></span><b id="ev1"></b><small id="ev2"></small></button>
+<main id="top"><div class="pg-h"><h1 id="h1" data-fr="mon affiche, avec vos prénoms" data-en="my poster, with your names">mon affiche, avec vos prénoms</h1>
+<p id="h2" data-fr="Choisissez une affiche, écrivez le prénom, et regardez ce que cela donne au mur. Vous pouvez en accrocher jusqu'à 4." data-en="Choose a poster, type the name, and see how it looks on the wall. You can hang up to 4.">Choisissez une affiche, écrivez le prénom, et regardez ce que cela donne au mur. Vous pouvez en accrocher jusqu'à 4.</p></div>
 <div class="mu" id="mu"><div class="pi" id="de"></div><div class="cd" id="cd"></div></div>
-<div class="wrap ct"><div class="gp" id="gp"></div><div class="fo" id="fo"></div><div class="al"><h2 data-fr="Toutes les affiches" data-en="All the posters">Toutes les affiches</h2><div class="th" id="th"></div></div></div></main>
+<div class="wrap ct"><div class="gp" id="gp"></div><div class="mot" id="mot"></div><div class="fo" id="fo"></div><div class="al"><h2 data-fr="Toutes les affiches" data-en="All the posters">Toutes les affiches</h2><div class="th" id="th"></div></div></div></main>
 <footer>
   <div class="wrap">
     <span class="logo">gribouillis de vie</span>
@@ -320,6 +337,9 @@ const C=[['bois clair','light wood','#b98a59'],['noyer','walnut','#5f3f2b'],['no
 let S={sel:['couple'],a:'Léa',b:'Julien',enf:'Alma',ani:'Gribouille',c:2,co:'#b98a59'};
 try{const o=JSON.parse(localStorage.getItem('gdv-mur'));if(o&&o.sel)S={...S,...o,sel:o.sel.filter(k=>M.some(m=>m.k===k))}}catch(e){}
 const qa=new URLSearchParams(location.search).get('a');if(qa&&M.some(m=>m.k===qa||m.s===qa))S.sel=[M.find(m=>m.k===qa||m.s===qa).k];
+// lien surprise : tout est dans l'adresse, après le #, rien n'est enregistré
+const hs=new URLSearchParams(location.hash.slice(1)),SUR=M.some(m=>m.k===hs.get('k'));
+if(SUR){const v=(k,n)=>(hs.get(k)||'').slice(0,n);const c='#'+v('c',6);S={sel:[hs.get('k')],a:v('a',12),b:v('b',12),enf:v('n',18),ani:v('n',18),c:2,co:C.some(x=>x[2]===c)?c:'#b98a59'}}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const de=n=>(/^[aeiouyhàâäéèêëîïôöûü]/i.test(n)?'d’':'de ')+n;
 function txt(m){if(!m.tx)return'';let L,x=50,y,z;const n=(m.ch==='ani'?S.ani:S.enf).trim()||'…';
@@ -333,17 +353,29 @@ function wall(){const h=$('mu').clientHeight,n=S.sel.length,w=Math.round(h*(n>3?
  const f=CH.includes((M.find(m=>m.k===l)||M[0]).de)?'chambre':'salon';$('mu').classList.toggle('chb',f==='chambre');
  $('de').style.backgroundImage=`url(img/decor/aq-${f}${n>1?'-vide':''}.jpg)`}
 function thumbs(){$('th').innerHTML=M.map(m=>`<button data-k="${m.k}" class="${S.sel.includes(m.k)?'on':''}" aria-pressed="${S.sel.includes(m.k)}"><img src="img/mur/${m.k}_${en()?'en':'fr'}.jpg" alt="" loading="lazy" draggable="false">${T(m.fr,m.en)}</button>`).join('')}
-function form(){const c=S.sel.map(k=>M.find(m=>m.k===k)),h=x=>c.some(m=>m.ch===x),i=(k,l,mx=14)=>`<label>${l}<input id="i-${k}" data-i="${k}" maxlength="${mx}" value="${esc(S[k])}" autocomplete="off"></label>`;
+function form(){const der=M.find(m=>m.k===S.sel[S.sel.length-1]),duo=der&&der.ch==='duo',c=S.sel.map(k=>M.find(m=>m.k===k)),h=x=>c.some(m=>m.ch===x),i=(k,l,mx=14)=>`<label>${l}<input id="i-${k}" data-i="${k}" maxlength="${mx}" value="${esc(S[k])}" autocomplete="off"></label>`;
  $('fo').innerHTML=(h('duo')?`<div class="du">${i('a',T('Prénom 1','Name 1'),12)}${i('b',T('Prénom 2','Name 2'),12)}</div>`:'')+(h('enf')?i('enf',T('Prénom de l’enfant','Child’s name'),18):'')+(h('ani')?i('ani',T('Nom de votre compagnon','Your pet’s name'),18):'')
- +`<div><h2>${T('Couleur du cadre','Frame colour')}</h2><div class="co">${C.map(x=>`<button data-c="${x[2]}" class="${S.co===x[2]?'on':''}" style="background:${x[2]}" aria-label="${T(x[0],x[1])}"></button>`).join('')}</div></div>
+ +`${c.length?`<div class="en"><p>${duo?T('Envoyez-lui un lien : une enveloppe s’ouvre, et votre affiche apparaît avec vos deux prénoms.','Send a link: an envelope opens and your poster appears with both your names.'):T('Envoyez un lien : une enveloppe s’ouvre, et l’affiche apparaît au mur.','Send a link: an envelope opens and the poster appears on the wall.')}</p><button class="g" data-e="go">${duo?T('envoyer à ma moitié','send to my other half'):T('envoyer la surprise','send the surprise')}</button><div id="ev" hidden><a data-e="wa" target="_blank" rel="noopener">WhatsApp</a><a data-e="ma">${T('e-mail','email')}</a><button data-e="co">${T('copier le lien','copy the link')}</button></div></div>`:''}
+ <div><h2>${T('Couleur du cadre','Frame colour')}</h2><div class="co">${C.map(x=>`<button data-c="${x[2]}" class="${S.co===x[2]?'on':''}" style="background:${x[2]}" aria-label="${T(x[0],x[1])}"></button>`).join('')}</div></div>
  <p class="nt">${T('Ceci est un aperçu. Sur votre affiche, les prénoms sont écrits dans l’écriture de la collection, la police <b>Bimbo</b>, sans filigrane. Le cadre n’est pas fourni.','This is a preview. On your poster, names are written in the collection’s handwriting, the <b>Bimbo</b> font, with no watermark. Frame not included.')}</p>`
  +(c.length?`<div><h2>${T('Commander sur Etsy','Order on Etsy')}</h2><ul>${c.map(m=>{const p=P.find(p=>p.slug===m.s);return `<li>${T(m.fr,m.en)}<span><a href="${L(p.papier)}" target="_blank" rel="noopener">${T('papier 24 €','paper €24')}</a><a class="p" href="${L(p.pdf)}" target="_blank" rel="noopener">${T('PDF 10 €','PDF €10')}</a></span></li>`}).join('')}</ul><p style="font-size:.86rem;color:#5b4a3e;margin-top:10px;line-height:1.5">${T('Indiquez le prénom dans la case « personnalisation » sur Etsy. Dès 2 articles, -10 % sur la commande.','Enter the name in the “personalisation” box on Etsy. From 2 items, 10% off your order.')}</p></div>`:'')}
-const keep=()=>{try{localStorage.setItem('gdv-mur',JSON.stringify(S))}catch(e){}};
+const lien=()=>{const m=M.find(m=>m.k===S.sel[S.sel.length-1]),q=new URLSearchParams({k:m.k});if(m.ch==='duo'){q.set('a',S.a.trim());q.set('b',S.b.trim())}else if(m.ch)q.set('n',S[m.ch].trim());q.set('c',S.co.slice(1));return new URL('surprise.html'+(en()?'?lang=en':'')+'#'+q,location.href).href.replace(/\+/g,'%20')};
+const mots=()=>T('J’ai une petite surprise pour toi, ouvre l’enveloppe :','I have a little surprise for you, open the envelope:');
+const copie=async t=>{try{await navigator.clipboard.writeText(t)}catch(e){const x=document.createElement('textarea');x.value=t;document.body.append(x);x.select();document.execCommand('copy');x.remove()}};
+$('fo').addEventListener('click',async e=>{const b=e.target.closest('[data-e]');if(!b)return;const u=lien(),t=b.dataset.e;
+ if(t==='go'){if(navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({text:mots(),url:u})}catch(x){}return}$('ev').hidden=false;$('ev').children[0].href='https://wa.me/?text='+encodeURIComponent(mots()+' '+u);$('ev').children[1].href='mailto:?subject='+encodeURIComponent(T('Une surprise pour toi','A surprise for you'))+'&body='+encodeURIComponent(mots()+'\n\n'+u)}
+ if(t==='co'){await copie(u);b.textContent=T('lien copié','link copied')}});
+function sur(){if(!SUR)return;document.body.classList.add('sur');const m=M.find(m=>m.k===S.sel[0]),d=m.ch==='duo',n=d?S.a+' & '+S.b:m.ch?S.enf:'';
+ $('h1').textContent=n||T(m.fr,m.en);$('h2').textContent=d?T('Quelqu’un a pensé à vous deux.','Someone was thinking of you two.'):T('Quelqu’un a pensé à vous.','Someone was thinking of you.');
+ $('ev1').textContent=n?T('une surprise pour ','a surprise for ')+n:T('une surprise pour vous','a surprise for you');$('ev2').textContent=T('touchez l’enveloppe pour l’ouvrir','tap the envelope to open it');
+ $('mot').innerHTML=`<p>${d?T('Votre rencontre, votre premier baiser, votre premier chez-vous. Sous chaque dessin, il y a la place d’écrire la date. Combien en avez-vous déjà vécu ensemble ?','How you met, your first kiss, your first home. Under each picture there is room to write the date. How many have you already shared?'):T('Une affiche à remplir au fil des jours : sous chaque dessin, on écrit la date de la première fois.','A poster to fill in over time: under each picture, you write the date of the first time.')}</p><div><a href="${m.s}.html">${T('découvrir cette affiche','discover this poster')}</a><a class="p" href="mon-mur.html">${T('créer la mienne','make my own')}</a></div><p style="font-size:.86rem">${T('Ceci est un aperçu avec filigrane. Sur la vraie affiche, il n’y en a pas, et les prénoms sont écrits en Bimbo. Cadre non fourni.','This is a watermarked preview. The real poster has no watermark and names are written in the Bimbo font. Frame not included.')}</p>`}
+if(SUR){$('env').hidden=false;document.documentElement.style.overflow='hidden';$('env').addEventListener('click',()=>{$('env').classList.add('o');document.documentElement.style.overflow='';scrollTo(0,0)},{once:true})}
+const keep=()=>{if(!SUR)try{localStorage.setItem('gdv-mur',JSON.stringify(S))}catch(e){}};
 $('th').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k;if(S.sel.includes(k))S.sel=S.sel.filter(x=>x!==k);else{S.sel.push(k);if(S.sel.length>4)S.sel.shift()}wall();thumbs();form();keep();$('cd').scrollLeft=1e5});
 $('fo').addEventListener('input',e=>{const k=e.target.dataset.i;if(k){const x=$('cd').scrollLeft;S[k]=e.target.value;wall();$('cd').scrollLeft=x;keep()}});
 $('fo').addEventListener('click',e=>{const c=e.target.dataset.c;if(c){S.co=c;wall();form();keep()}});
 for(const i of['mu','gp','th'])for(const v of['contextmenu','dragstart'])$(i).addEventListener(v,e=>e.preventDefault());
-addEventListener('resize',wall);window.redraw=()=>{wall();thumbs();form()};
+addEventListener('resize',wall);window.redraw=()=>{wall();thumbs();form();sur()};
 }
 </script>
 <script>
