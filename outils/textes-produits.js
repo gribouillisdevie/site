@@ -200,7 +200,7 @@ module.exports = {
   },
 
   'enigmes-3-6-ans': {
-    titre: "Livre d'énigmes 3-6 ans à imprimer, 51 enquêtes et 12 pages de jeux",
+    titre: "Livre d'énigmes 3-6 ans à imprimer, 51 enquêtes et 11 pages de jeux",
     intro: [
       "Qui a renversé la peinture ? Le pirate, la fée, le dragon et toute la bande des petits héros sont très gentils… mais parfois un peu farceurs. Dans ce livre d'énigmes à imprimer, votre enfant mène 51 enquêtes pour trouver le coupable.",
       "Chaque indice a sa petite image (lunettes, cape, couronne, ballon) : même sans savoir lire, il barre les suspects un par un et entoure le coupable, fier comme un vrai détective. Un jeu de logique et d'observation, sans écran, pour les 3 à 6 ans."
@@ -209,7 +209,7 @@ module.exports = {
       "Un livre PDF de 74 pages au format A4, en français (6 €)",
       "51 enquêtes, 3 niveaux : facile, moyen et expert",
       "8 petits héros : pirate, fée, dragon, chevalier, sorcière, astronaute, magicien, sirène",
-      "12 pages de jeux en bonus : 7 différences, labyrinthes, cherche et trouve, relie les points, coloriages",
+      "11 pages de jeux en bonus : 7 différences, labyrinthes, cherche et trouve, relie les points, coloriages",
       "Les solutions expliquées et un diplôme de super détective"
     ],
     usage: [
