@@ -4,12 +4,12 @@
 <meta name="p:domain_verify" content="4f2738c95150c0bace252824027265f5"/>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ma boîte à souvenirs · Gribouillis de vie</title>
-<meta name="description" content="Composez votre boîte à souvenirs : affiches, jeux, lettres et livrets à offrir. Dès 2 articles, 10 % de réduction sur Etsy.">
+<title>Composer mon coffret · Gribouillis de vie</title>
+<meta name="description" content="Composez votre coffret : affiches, jeux, lettres et livrets à offrir. Dès 2 articles, 10 % de réduction sur Etsy.">
 <link rel="canonical" href="https://gribouillisdevie.fr/ma-boite.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Gribouillis de vie">
-<meta property="og:title" content="Ma boîte à souvenirs">
+<meta property="og:title" content="Composer mon coffret">
 <meta property="og:url" content="https://gribouillisdevie.fr/ma-boite.html">
 <style>
 @font-face{font-family:'Playwrite FR Trad';font-weight:200;font-display:swap;src:url(fonts/playwrite-fr-trad-latin-200-normal.woff2) format('woff2')}
@@ -254,7 +254,7 @@
     <nav class="menu" id="menu">
       <a href="index.html#pourqui" data-fr="pour qui ?" data-en="who for?">pour qui ?</a>
       <a href="index.html#creations" data-fr="nos créations" data-en="our creations">nos créations</a>
-      <a href="ma-boite.html" data-fr="ma boîte à souvenirs -10 %" data-en="my memory box -10%" style="font-weight:600">ma boîte à souvenirs -10 %</a>
+      <a href="ma-boite.html" data-fr="composer mon coffret -10 %" data-en="build my gift set -10%" style="font-weight:600">composer mon coffret -10 %</a>
       <a href="index.html#moi" data-fr="qui suis-je ?" data-en="about me">qui suis-je ?</a>
       <a href="index.html#faq" data-fr="questions" data-en="questions">questions</a>
       <span class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button></span>
@@ -317,8 +317,8 @@
 @media(max-width:900px){.liste .bx{grid-template-columns:minmax(0,1fr);grid-template-areas:'s' 't'}}
 @media(prefers-reduced-motion:reduce){.its .n img{animation:none}.gh.f{transition:none}}
 </style>
-<main id="top"><div class="pg-h"><h1 id="h1" data-fr="ma boîte à souvenirs" data-en="my memory box">ma boîte à souvenirs</h1>
-<p id="h2" data-fr="Glissez dans la boîte tout ce que vous voulez garder pour toujours. Dès 2 articles, 10 % de réduction sur toute la commande." data-en="Drop into the box everything you want to keep forever. From 2 items, 10% off your whole order.">Glissez dans la boîte tout ce que vous voulez garder pour toujours. Dès 2 articles, 10 % de réduction sur toute la commande.</p></div>
+<main id="top"><div class="pg-h"><h1 id="h1" data-fr="composer mon coffret" data-en="build my gift set">composer mon coffret</h1>
+<p id="h2" data-fr="Choisissez vos créations et glissez-les dans la boîte. Dès 2 articles, 10 % de réduction sur toute la commande." data-en="Choose your creations and drop them in the box. From 2 items, 10% off your whole order.">Choisissez vos créations et glissez-les dans la boîte. Dès 2 articles, 10 % de réduction sur toute la commande.</p></div>
 <div class="wrap"><div class="bx">
 <div class="sc" id="sc"><div class="its" id="its"></div><img class="dv" src="img/boite/devant.webp" alt=""><img class="fe" src="img/boite/fermee.jpg" alt=""><div class="mot" id="mot"></div><div class="ph" id="ph" aria-live="polite"></div></div>
 <aside class="tk" id="tk"></aside><div class="ry"><div class="ch" id="ch"></div><div class="et-r" id="et"></div></div></div></div>
@@ -378,8 +378,8 @@ function draw(neu){
  $('ph').textContent=shut?'':last&&SEL[last]?ph(A.find(p=>p.slug===last)):n?'':T('La boîte attend son premier souvenir.','The box is waiting for its first memory.');
  if(LI)return vue(l);
  const so=`<div class="so"><span>${T('sous-total','subtotal')}</span><span>${eur(sub)}</span></div>${d?`<div class="so"><span>${T('réduction -10 %','10% off')}</span><span>-${eur(d)}</span></div>`:''}<div class="so t"><span>total</span><span>${eur(sub-d)}</span></div>`;
- $('tk').innerHTML=shut?`<h2>${T('votre boîte est prête','your box is ready')}</h2><textarea id="tm" maxlength="42" aria-label="${T('le mot sur l’étiquette','the words on the tag')}">${motTxt().replace(/[&<]/g,c=>c==='&'?'&amp;':'&lt;')}</textarea><div class="sg">${MOTS.map((m,i)=>`<button data-m="${i}">${T(...m)}</button>`).join('')}</div><p style="margin:14px 0 4px">${T('Ajoutez chaque article à votre panier Etsy. Les 10 % s’enlèvent tout seuls au moment de payer.','Add each item to your Etsy cart. The 10% comes off by itself at checkout.')}</p><ul class="cm">${l.map(p=>`<li><span><b>${t(p)}</b><br><small>${cur(p)[1]} · ${eur(num(cur(p)[2]))}</small></span><a class="et${ok.includes(p.slug)?' ok':''}" data-k="${p.slug}" href="${link(p,cur(p)[0])}" target="_blank" rel="noopener">${ok.includes(p.slug)?T('ouvert ✓','opened ✓'):T('voir sur Etsy','view on Etsy')}</a></li>`).join('')}</ul>${so}${envoi()}<button class="go l" id="ro">${T('rouvrir la boîte','reopen the box')}</button>`
- :`<h2>${T('dans ma boîte','in my box')}</h2>${n?`<ul>${l.map(p=>{const F=fm(p),c=cur(p);return `<li><b>${t(p)}</b><span>${eur(num(c[2]))}</span><button class="x" data-r="${p.slug}" aria-label="${T('retirer','remove')} ${t(p)}">×</button>${F.length>1?`<select data-f="${p.slug}" aria-label="format">${F.map(f=>`<option value="${f[0]}"${f[0]===c[0]?' selected':''}>${f[1]}</option>`).join('')}</select>`:`<small>${c[1]}</small>`}</li>`}).join('')}</ul>${so}`:`<p>${T('Attrapez une création et glissez-la dans la boîte, ou touchez-la simplement.','Pick a creation and drop it in the box, or simply tap it.')}</p>`}${n===1?`<p style="margin-top:8px">${T('Encore 1 article et vous avez 10 % de réduction.','1 more item and you get 10% off.')}</p>`:''}<button class="go" id="fe"${n?'':' disabled'}>${T('nouer le ruban','tie the ribbon')}</button>${n?envoi():''}`}
+ $('tk').innerHTML=shut?`<h2>${T('votre coffret est prêt','your gift set is ready')}</h2><textarea id="tm" maxlength="42" aria-label="${T('le mot sur l’étiquette','the words on the tag')}">${motTxt().replace(/[&<]/g,c=>c==='&'?'&amp;':'&lt;')}</textarea><div class="sg">${MOTS.map((m,i)=>`<button data-m="${i}">${T(...m)}</button>`).join('')}</div><p style="margin:14px 0 4px">${T('Ajoutez chaque article à votre panier Etsy. Les 10 % s’enlèvent tout seuls au moment de payer.','Add each item to your Etsy cart. The 10% comes off by itself at checkout.')}</p><ul class="cm">${l.map(p=>`<li><span><b>${t(p)}</b><br><small>${cur(p)[1]} · ${eur(num(cur(p)[2]))}</small></span><a class="et${ok.includes(p.slug)?' ok':''}" data-k="${p.slug}" href="${link(p,cur(p)[0])}" target="_blank" rel="noopener">${ok.includes(p.slug)?T('ouvert ✓','opened ✓'):T('voir sur Etsy','view on Etsy')}</a></li>`).join('')}</ul>${so}${envoi()}<button class="go l" id="ro">${T('rouvrir mon coffret','reopen my gift set')}</button>`
+ :`<h2>${T('dans mon coffret','in my gift set')}</h2>${n?`<ul>${l.map(p=>{const F=fm(p),c=cur(p);return `<li><b>${t(p)}</b><span>${eur(num(c[2]))}</span><button class="x" data-r="${p.slug}" aria-label="${T('retirer','remove')} ${t(p)}">×</button>${F.length>1?`<select data-f="${p.slug}" aria-label="format">${F.map(f=>`<option value="${f[0]}"${f[0]===c[0]?' selected':''}>${f[1]}</option>`).join('')}</select>`:`<small>${c[1]}</small>`}</li>`}).join('')}</ul>${so}`:`<p>${T('Attrapez une création et glissez-la dans la boîte, ou touchez-la simplement.','Pick a creation and drop it in the box, or simply tap it.')}</p>`}${n===1?`<p style="margin-top:8px">${T('Encore 1 article et vous avez 10 % de réduction.','1 more item and you get 10% off.')}</p>`:''}<button class="go" id="fe"${n?'':' disabled'}>${T('nouer le ruban','tie the ribbon')}</button>${n?envoi():''}`}
 function add(s){if(SEL[s])return;SEL[s]=fm(A.find(p=>p.slug===s))[0][0];last=s;shut=false;save();draw(s)}
 function rem(s){if(LI)return;delete SEL[s];ok=ok.filter(x=>x!==s);if(last===s)last='';save();draw()}
 const inB=(x,y)=>{const r=$('sc').getBoundingClientRect();return x>r.left&&x<r.right&&y>r.top&&y<r.bottom};
