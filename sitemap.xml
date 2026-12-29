@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gribouillisdevie.fr/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://gribouillisdevie.fr/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://gribouillisdevie.fr/bebe.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://gribouillisdevie.fr/bebe-chretien.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://gribouillisdevie.fr/bebe-juif.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -62,4 +62,7 @@
   <url><loc>https://gribouillisdevie.fr/chasse-paques.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://gribouillisdevie.fr/tout-sur-maman.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://gribouillisdevie.fr/tout-sur-papa.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://gribouillisdevie.fr/ma-boite.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://gribouillisdevie.fr/mon-mur.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://gribouillisdevie.fr/jeu.html</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>

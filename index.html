@@ -265,6 +265,53 @@
   .avis-note b{color:#b8894f;letter-spacing:2px}
   .avis-note a{color:#6e5240;font-weight:600}
   @media(max-width:900px){.avis-grid{grid-template-columns:1fr;max-width:560px}}
+
+  /* ===== la frise de la vie ===== */
+  .fz{overflow-x:auto;scrollbar-width:none;margin-top:-10px}
+  .fz::-webkit-scrollbar{display:none}
+  .fz-in{position:relative;width:1120px;height:266px;margin:0 auto}
+  .fz-in svg.l{position:absolute;inset:0;width:1120px;height:230px}
+  .fz-in button{position:absolute;width:140px;border:0;background:none;padding:0;cursor:pointer;font:500 1rem/1.3 'Quicksand';color:#2b2420;display:flex;flex-direction:column;align-items:center;gap:8px}
+  .fz-in button i{display:flex;align-items:center;justify-content:center;width:112px;height:112px;border-radius:50%;border:4px solid #dcc8ab;background:#efe5d8;transition:transform .25s,background .25s,border-color .25s}
+  .fz-in button i img{width:66px;height:66px;object-fit:contain}
+  .fz-in button i img{filter:drop-shadow(0 1px 1.5px rgba(80,50,25,.28))}
+  .fz-in button:hover i{transform:translateY(-4px)}
+  .fz-in button.on{font-weight:600}
+  .fz-in button.on i{background:#fff;border-color:#5c4638}
+  .fz-in button:focus-visible{outline:none}
+  .fz-in button:focus-visible i{outline:3px solid #2b2420;outline-offset:-9px}
+  .fz-pan button:focus-visible,.fz-pan a:focus-visible,.fz-all a:focus-visible{outline:3px solid #2b2420;outline-offset:3px}
+  .fz-pan{background:#5c4638;color:#fff;margin-top:18px;padding:38px 0 34px}
+  .fz-h{max-width:1080px;margin:0 auto;padding:0 24px;display:flex;align-items:end;justify-content:space-between;gap:24px}
+  .fz-h h3{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.3rem,2.8vw,1.75rem);line-height:1.7;padding-bottom:.6em}
+  #pourqui,#creations{scroll-margin-top:64px}
+  #pourqui h2{text-wrap:balance}
+  .fz-h p{color:#f1e4d2;max-width:36em;line-height:1.55}
+  .fz-n{display:flex;gap:10px;flex:none}
+  .fz-n button{width:46px;height:46px;border-radius:50%;border:1.5px solid #cdb596;background:none;color:#fff;font-size:1.3rem;line-height:1;cursor:pointer}
+  .fz-n button:hover{background:#6f5747}
+  .fz-r{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#a3876c transparent;padding:26px max(24px,calc((100vw - 1032px)/2)) 18px;scroll-padding-left:max(24px,calc((100vw - 1032px)/2))}
+  .fz-r a{flex:none;width:190px;scroll-snap-align:start;text-decoration:none;color:#fff;font-size:.95rem;line-height:1.35}
+  .fz-r img{width:190px;height:285px;object-fit:cover;border-radius:12px;background:#d6c4ae}
+  .fz-r b{display:block;font-weight:600;margin-top:10px}
+  .fz-r span{color:#ead2b0}
+  .fz-s{text-align:center;padding:6px 24px 0}
+  .fz-s button{min-height:46px;padding:0 24px;border-radius:999px;border:0;background:#ead2b0;color:#3b2a20;font:600 .95rem 'Quicksand';cursor:pointer}
+  .fz-all{text-align:center;padding:34px 24px 6px}
+  .fz-all a{display:inline-block;padding:13px 30px;border:1.4px solid #5c4638;border-radius:999px;text-decoration:none;color:#2b2420;font-weight:600;transition:.2s}
+  .fz-all a:hover{background:#5c4638;color:#fff}
+  .grid .gt{grid-column:1/-1;font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:1.35rem;line-height:1.8;padding:14px 0 .75em;border-bottom:1px solid #e0d2bf;color:#2b2420}
+  @media(max-width:700px){
+    #pourqui h2{font-size:1.45rem}
+    .fz-in{width:900px;height:222px}.fz-in svg.l{width:900px;height:200px}
+    .fz-in button{width:112px;font-size:.92rem}.fz-in button i{width:90px;height:90px}.fz-in button i img{width:52px;height:52px}
+    .fz-pan{padding:26px 0}.fz-n{display:none}.fz-r{gap:12px;padding-top:18px}.fz-r a{width:148px;font-size:.88rem}.fz-r img{width:148px;height:222px}
+    .grid.tout{grid-template-columns:1fr 1fr;gap:22px 14px}.grid.tout .prod>p:not(.tag),.grid.tout .see{display:none}.grid.tout h3{font-size:.95rem}.grid.tout .price{font-size:.8rem;line-height:1.4}
+  }
+  @media(min-width:900px){.grid.tout{grid-template-columns:repeat(4,1fr);gap:30px 20px}.grid.tout .prod>p:not(.tag){display:none}.grid.tout .gt{font-size:1.5rem}}
+  .murb{display:flex;align-items:center;gap:22px;background:#efe4d6;border-radius:14px;padding:16px 24px;margin:0 0 30px;text-decoration:none;color:#4d3b2f}.murb[hidden]{display:none}.murb>img{width:76px;border:5px solid #b58a5b}.murb>span:nth-child(2){flex:1}.murb b{display:block;font-weight:300;font-size:1.15rem;padding-bottom:.3em;color:#2b2420}
+  @media(max-width:700px){.murb{flex-wrap:wrap;gap:14px;padding:16px}.murb>span:nth-child(2){flex:1 1 180px}}
+  @media(prefers-reduced-motion:reduce){.fz-in button i{transition:none}}
 </style>
 <meta property="og:image" content="https://gribouillisdevie.fr/img/partage-gribouillis.jpg">
 <meta property="og:image:width" content="1200">
@@ -282,7 +329,7 @@
       <button data-drop="qui"><span data-fr="pour qui ?" data-en="who for?">pour qui ?</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <button data-drop="type"><span data-fr="nos créations" data-en="our creations">nos créations</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <a href="#creations" data-cat="coffrets" data-fr="lots" data-en="bundles">lots</a>
-      <a href="coffret.html" data-fr="créer mon coffret -10 %" data-en="build my box -10%" style="font-weight:600">créer mon coffret -10 %</a>
+      <a href="ma-boite.html" data-fr="ma boîte à souvenirs -10 %" data-en="my memory box -10%" style="font-weight:600">ma boîte à souvenirs -10 %</a>
       <a href="#moi" data-fr="qui suis-je ?" data-en="about me">qui suis-je ?</a>
       <a href="#faq" data-fr="questions" data-en="questions">questions</a>
       <span class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button></span>
@@ -312,11 +359,15 @@
     <div class="wrap">
       <div class="title reveal">
         <div class="wash w-beige"></div>
-        <h2 data-fr="je cherche un cadeau pour…" data-en="I'm looking for a gift for…">je cherche un cadeau pour…</h2>
-        <p data-fr="Chaque moment de la vie a sa collection." data-en="Every moment of life has its collection.">Chaque moment de la vie a sa collection.</p>
+        <h2 data-fr="où en est votre histoire&nbsp;?" data-en="where are you in your story?">où en est votre histoire&nbsp;?</h2>
+        <p data-fr="Choisissez un moment de la vie, je vous montre ce qui va avec." data-en="Choose a moment of life, I'll show you what goes with it.">Choisissez un moment de la vie, je vous montre ce qui va avec.</p>
       </div>
-      <div class="tiles" id="tiles"></div>
-      <a href="coffret.html" class="cofban" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;background:#f2ebe2;border-radius:14px;padding:18px 22px;text-decoration:none;color:#4d3b2f"><span><b class="hand" style="font-size:1.1rem" data-fr="je compose mon coffret" data-en="build my gift box">je compose mon coffret</b><br><span style="font-size:.9rem" data-fr="Dès 2 articles, 10 % de réduction sur toute la commande." data-en="From 2 items, 10% off the whole order.">Dès 2 articles, 10 % de réduction sur toute la commande.</span></span><span class="btn full" data-fr="composer mon coffret" data-en="build my box">composer mon coffret</span></a>
+    </div>
+    <div class="fz" id="fz"><div class="fz-in" id="fz-in"></div></div>
+    <div class="fz-pan" id="fz-pan" aria-live="polite"></div>
+    <div class="fz-all"><a href="#creations" id="fz-all"></a></div>
+    <div class="wrap">
+      <a href="ma-boite.html" class="cofban" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;background:#f2ebe2;border-radius:14px;padding:18px 22px;text-decoration:none;color:#4d3b2f"><span><b class="hand" style="font-size:1.1rem" data-fr="ma boîte à souvenirs" data-en="my memory box">ma boîte à souvenirs</b><br><span style="font-size:.9rem" data-fr="Dès 2 articles, 10 % de réduction sur toute la commande." data-en="From 2 items, 10% off the whole order.">Dès 2 articles, 10 % de réduction sur toute la commande.</span></span><span class="btn full" data-fr="remplir ma boîte" data-en="fill my box">remplir ma boîte</span></a>
     </div>
   </section>
 
@@ -347,6 +398,8 @@
       <div class="cats" id="cats"></div>
       <div class="subs" id="subs"></div>
       <div class="lots-note" id="lots-note" style="text-align:center;margin:0 auto 18px;max-width:640px;color:#6b5a4c;font-size:.95rem"></div>
+      <a href="mon-mur.html" class="murb" id="mur-home" hidden><img src="img/mur/couple_fr.jpg" alt=""><span><b class="hand" data-fr="voir l'affiche avec vos prénoms" data-en="see the poster with your names">voir l'affiche avec vos prénoms</b><span data-fr="Écrivez les prénoms et regardez l'affiche au mur, avant de choisir." data-en="Type the names and see the poster on the wall before you choose.">Écrivez les prénoms et regardez l'affiche au mur, avant de choisir.</span></span><span class="btn full" data-fr="essayer" data-en="try it">essayer</span></a>
+      <a href="jeu.html" class="murb" id="jeu-home" hidden><img src="img/frise/dino.png" alt="" style="border:0;width:70px"><span><b class="hand" data-fr="mène l'enquête, c'est offert" data-en="solve a mystery, it's free">mène l'enquête, c'est offert</b><span data-fr="Trois niveaux, de 3 à 12 ans, et un code cadeau à gagner." data-en="Three levels, ages 3 to 12, and a gift code to win.">Trois niveaux, de 3 à 12 ans, et un code cadeau à gagner.</span></span><span class="btn full" data-fr="jouer" data-en="play">jouer</span></a>
       <div id="enq-home"></div>
       <div class="grid" id="catalog"></div>
     </div>
@@ -481,22 +534,25 @@
   function renderCatalog(){
     const en=document.documentElement.lang==='en', t=o=>en?o.en:o.fr;
     const W0=typeof curWho!=='undefined'&&curWho;
-    document.getElementById('cats').innerHTML=CATS.map(c=>`<button data-c="${c.id}" class="${!W0&&c.id===curCat?'on':''}">${t(c)}</button>`).join('');
-    const cat=CATS.find(c=>c.id===curCat);
+    document.getElementById('cats').innerHTML=[{id:'all',fr:'tout',en:'all'},...CATS].map(c=>`<button data-c="${c.id}" class="${!W0&&c.id===curCat?'on':''}">${t(c)}</button>`).join('');
+    const cat=CATS.find(c=>c.id===curCat)||{};
     document.getElementById('subs').innerHTML=(!W0&&cat.subs)?[{id:null,fr:'tout',en:'all'},...cat.subs].map(s=>`<button data-s="${s.id}" class="${s.id===curSub?'on':''}">${t(s)}</button>`).join(''):'';
     const W=typeof curWho!=='undefined'&&curWho?WHO.find(w=>w.id===curWho):null;
     const showEnq=(!W&&curCat==='enigmes')||(W&&W.id==='enigmes');
-    document.getElementById('enq-home').innerHTML=showEnq?`<section class="enq"><span class="badge">${en?'mini mystery to solve':'mini-enquête à résoudre'}</span><h2>${en?'who ate the last cookie?':'qui a mangé le dernier biscuit ?'}</h2><p class="clue">${en?"Inspector Gribouille's clue: the culprit has crumbs on <b>all of its arms</b>… and it has lots of them! Tap the suspect.":"Indice d'Inspecteur Gribouille : le coupable a des miettes sur <b>tous ses bras</b>… et il en a beaucoup ! Clique sur le suspect."}</p><div class="sus"><button data-s="ok" style="background:#dfe0cb"><img src="img/i-poulpe.png" alt=""><span>${en?'the octopus':'le poulpe'}</span></button><button data-s="no" style="background:#efe2cc"><img src="img/i-lune.png" alt=""><span>${en?'the moon':'la lune'}</span></button><button data-s="no" style="background:#f3e4d6"><img src="img/i-soleil.png" alt=""><span>${en?'the sun':'le soleil'}</span></button></div><p class="ans" id="enq-ans">${en?'So, inspector? Who is the culprit?':'Alors, inspecteur ? Qui est le coupable ?'}</p></section>`:'';
+    document.getElementById('mur-home').hidden=!(!W&&curCat==='affiches');document.getElementById('jeu-home').hidden=!showEnq;
+    document.getElementById('enq-home').innerHTML=false?`<section class="enq"><span class="badge">${en?'mini mystery to solve':'mini-enquête à résoudre'}</span><h2>${en?'who ate the last cookie?':'qui a mangé le dernier biscuit ?'}</h2><p class="clue">${en?"Inspector Gribouille's clue: the culprit has crumbs on <b>all of its arms</b>… and it has lots of them! Tap the suspect.":"Indice d'Inspecteur Gribouille : le coupable a des miettes sur <b>tous ses bras</b>… et il en a beaucoup ! Clique sur le suspect."}</p><div class="sus"><button data-s="ok" style="background:#dfe0cb"><img src="img/i-poulpe.png" alt=""><span>${en?'the octopus':'le poulpe'}</span></button><button data-s="no" style="background:#efe2cc"><img src="img/i-lune.png" alt=""><span>${en?'the moon':'la lune'}</span></button><button data-s="no" style="background:#f3e4d6"><img src="img/i-soleil.png" alt=""><span>${en?'the sun':'le soleil'}</span></button></div><p class="ans" id="enq-ans">${en?'So, inspector? Who is the culprit?':'Alors, inspecteur ? Qui est le coupable ?'}</p></section>`:'';
     const inCat=p=>curCat==='fetes'?(p.cat==='fetes'||!!p.fete)&&(!curSub||p.sub===curSub||p.fete===curSub):p.cat===curCat&&(!curSub||p.sub===curSub);
     const fk=p=>p.cat==='fetes'?p.sub:p.fete, FS=CATS.find(c=>c.id==='fetes').subs;
-    let list=W?P.filter(p=>W.s.includes(p.slug)):P.filter(inCat);
+    const tout=!W&&curCat==='all';
+    let list=W?P.filter(p=>W.s.includes(p.slug)):tout?CATS.flatMap(c=>P.filter(p=>p.cat===c.id)):P.filter(inCat);
+    document.getElementById('catalog').classList.toggle('tout',tout);
     if(!W&&curCat==='fetes')list=list.slice().sort((x,y)=>FS.findIndex(f=>f.id===fk(x))-FS.findIndex(f=>f.id===fk(y)));
-    document.getElementById('lots-note').innerHTML=(!W&&curCat==='lots')?(en?`<p>These bundles are ready-made on Etsy. Want to choose for yourself? <a href="coffret.html">Build your own gift box</a>: 10% off from 2 items.</p>`:`<p>Ces lots sont déjà prêts sur Etsy. Vous préférez choisir vous-même ? <a href="coffret.html">Composez votre coffret</a> : -10 % dès 2 articles.</p>`):'';
-    document.getElementById('catalog').innerHTML=list.map(p=>{
+    document.getElementById('lots-note').innerHTML=(!W&&curCat==='lots')?(en?`<p>These bundles are ready-made on Etsy. Want to choose for yourself? <a href="ma-boite.html">Fill your own memory box</a>: 10% off from 2 items.</p>`:`<p>Ces lots sont déjà prêts sur Etsy. Vous préférez choisir vous-même ? <a href="ma-boite.html">Remplissez votre boîte à souvenirs</a> : -10 % dès 2 articles.</p>`):'';
+    document.getElementById('catalog').innerHTML=list.map((p,k)=>{
       const fv=!W&&curCat==='fetes', c=fv?CATS.find(x=>x.id==='fetes'):CATS.find(x=>x.id===p.cat), s=fv?FS.find(f=>f.id===fk(p)):c.subs&&c.subs.find(x=>x.id===p.sub);
       const lettre=(p.cat==='lettres'||p.lettre), d=window.ETSY&&ETSY[(en&&p.pen)?p.pen:p.papier];
       const ph=`<div class="ph"><img src="img/cards/${en?"en":"fr"}/${p.slug}.jpg?v=3" alt="${t(p)}" loading="lazy"></div>`;
-      return `<a class="prod in" href="${p.slug}.html">${ph}
+      return `${tout&&(!k||list[k-1].cat!==p.cat)?`<h3 class="gt">${t(c)}</h3>`:''}<a class="prod in" href="${p.slug}.html">${ph}
         <p class="tag">${t(c)}${s?' · '+t(s):''}</p><h3>${t(p)}</h3><p>${en?p.den:p.dfr}</p>
         <div class="price">${p.amz?(p.amzfr&&!en?`<b>${p.prix} €</b> livre relié · sur Amazon`:en?(p.amzus?`<b>$${p.paus}</b> hardcover book · on Amazon`:`<b>€${p.prix}</b> hardcover book · soon on Amazon`):`<b>${p.prix} €</b> livre relié · bientôt sur Amazon`):p.pl?(en?`<b>€${p.prix}</b> shipped to you`:`<b>${p.prix} €</b> envoyé chez vous`):p.q?(en?`<b>€${p.prix}</b> shipped to you${p.pq?` · <b>€${p.pq}</b> PDF to print`:''}`:`<b>${p.prix} €</b> envoyé chez vous${p.pq?` · <b>${p.pq} €</b> PDF à imprimer`:''}`):p.imp?(en?`<b>€${p.pimp}</b> shipped to you · <b>€${p.prix}</b> PDF to print`:`<b>${p.pimp} €</b> envoyées chez vous · <b>${p.prix} €</b> PDF à imprimer`):p.livre?(en?`<b>€${p.prix}</b> PDF to print`:`<b>${p.prix} €</b> PDF à imprimer`):lettre?(en?`<b>€${p.pp}</b> shipped to you · <b>€${p.pd}</b> PDF to print`:`<b>${p.pp} €</b> envoyées chez vous · <b>${p.pd} €</b> PDF à imprimer`):(en?'<b>€24</b> shipped to you · <b>€10</b> PDF to print':'<b>24 €</b> envoyée chez vous · <b>10 €</b> PDF à imprimer')}</div>
         <span class="see">${en?'see the product':'voir le produit'} →</span></a>`}).join('');
@@ -507,15 +563,35 @@
 
   // ===== pour qui ? =====
   const WHO=[
-    {id:'grossesse',fr:'grossesse',en:'pregnancy',dfr:'affiche à dater, cartes étapes, annonce à la famille',den:'poster to date, milestone cards, family announcement',img:'img/scenes/scene-grossesse-femme-enceinte.jpg',s:['grossesse','cartes-grossesse','cartes-annonce','kit-baby-shower','lot-grossesse-complete','jeu-en-attendant-toi','livre-premieres-fois','lot-future-maman']},
-    {id:'bebe',fr:'bébé',en:'baby',dfr:'affiches premières fois, cartes étapes, coffrets naissance',den:'first times posters, milestone cards, baby sets',img:'img/scenes/scene-bebe-papa-et-fille-accrochent.jpg',s:['bebe','bebe-chretien','bebe-juif','bebe-musulman','fruits-legumes','cartes-bebe','cartes-grandit','lot-naissance','livre-premieres-fois']},
-    {id:'parents',fr:'maman & papa',en:'mum & dad',dfr:'affiches, cartes, lettres à ouvrir quand…',den:'posters, cards, open when letters',img:'img/scenes/scene-papa-et-son-fils-devant-le-cadre.jpg',s:['maman','papa','cartes-maman','cartes-papa','lot-jeunes-parents','jeu-nous-jeunes-parents','lettres-ouvrir-maman','lettres-ouvrir-papa','lettres-plus-tard','lettres-souvenirs','lot-lettres-maman-papa','tout-sur-maman','tout-sur-papa']},
-    {id:'enfants',fr:'enfants',en:'children',dfr:'premières fois de grand, premières bêtises, jeux Dis-moi tout',den:'big kid firsts, first mischief, Tell me all games',img:'img/scenes/scene-grand-garcon-et-maman.jpg',s:['grand','betises','cartes-betises','cartes-grand','lot-enfance','coffret-enfance','jeu-dis-moi-tout-petit','jeu-dis-moi-tout-grand','interview-anniversaire','calendrier-ramadan','chasse-paques']},
-    {id:'enigmes',fr:'énigmes & chasses au trésor',en:'mysteries & scavenger hunts',dfr:'Inspecteur Gribouille, de 3 à 12 ans, et les chasses au trésor',den:'Inspector Gribouille, ages 3 to 12, and scavenger hunts',img:'img/livres/3-6ans_1.jpg',s:P.filter(p=>p.cat==='livres').map(p=>p.slug)},
-    {id:'couple',fr:'couple',en:'couple',dfr:'affiche nos premières fois, jeu Toi et moi, lettres',den:'our firsts poster, You and me game, letters',img:'img/affiches/couple/fr-02-salon.jpg',s:['couple','jeu-toi-et-moi','lettres-couple','lot-saint-valentin']},
-    {id:'mamie',fr:'mamie & papi',en:'grandma & grandpa',dfr:'affiche premières fois, jeu Raconte-moi',den:'first times poster, Tell me your story game',img:'img/scenes/scene-mamie-noel-grands-parents-cadeau.jpg',s:['mamie-papi','jeu-raconte-moi']},
-    {id:'aussi',fr:'et aussi…',en:'and also…',dfr:'voyages, chien & chat, lettres pour vos proches',den:'travel, dogs & cats, letters for loved ones',img:'img/scenes/decor-city-trip-bureau.jpg',s:['chien-chat','city-world-trip','lettres-proches','lettres-reconfort','coffret-lettres','cartes-collection-complete']}
+    {id:'couple',ic:'img/frise/coeur.png',fr:'le couple',en:'the couple',tfr:'tout commence à deux',ten:'it all starts with two',dfr:'La rencontre, le premier baiser, les fous rires. Avant bébé, il y a vous.',den:'The meeting, the first kiss, the giggles. Before baby, there is you.',img:'img/affiches/couple/fr-02-salon.jpg',s:['couple','jeu-toi-et-moi','lettres-couple','lot-saint-valentin','city-world-trip']},
+    {id:'grossesse',ic:'img/frise/echo.png',fr:'la grossesse',en:'pregnancy',tfr:'neuf mois à deux cœurs',ten:'nine months, two hearts',dfr:'Le test, l’annonce à la famille, les petits coups dans le ventre.',den:'The test, telling the family, the little kicks.',img:'img/scenes/scene-grossesse-femme-enceinte.jpg',s:['grossesse','cartes-grossesse','jeu-en-attendant-toi','cartes-annonce','livre-premieres-fois','kit-baby-shower','lot-grossesse-complete','lot-future-maman']},
+    {id:'bebe',ic:'img/frise/body.png',fr:'bébé',en:'baby',tfr:'te voilà enfin',ten:'here you are at last',dfr:'Le premier bain, le premier sourire. Tout va si vite, alors on note tout.',den:'The first bath, the first smile. It all goes so fast, so we write it all down.',img:'img/scenes/scene-bebe-papa-et-fille-accrochent.jpg',s:['bebe','cartes-bebe','livre-premieres-fois','cartes-grandit','bebe-chretien','bebe-juif','bebe-musulman','fruits-legumes','lot-naissance']},
+    {id:'parents',ic:'img/frise/coeurs.png',fr:'maman & papa',en:'mum & dad',tfr:'on devient parents aussi',ten:'we become parents too',dfr:'Les nuits courtes, les doutes et tout cet amour. Votre histoire compte autant que la sienne.',den:'The short nights, the doubts and all that love. Your story matters as much as theirs.',img:'img/scenes/scene-papa-et-son-fils-devant-le-cadre.jpg',s:['maman','papa','jeu-nous-jeunes-parents','cartes-maman','cartes-papa','lettres-ouvrir-maman','lettres-ouvrir-papa','tout-sur-maman','tout-sur-papa','lot-lettres-maman-papa','lot-jeunes-parents']},
+    {id:'enfants',ic:'img/frise/toise.png',fr:'il grandit',en:'growing up',tfr:'déjà si grand',ten:'already so big',dfr:'L’école, les bêtises, les bougies soufflées. Et des réponses qu’on voudrait garder toute la vie.',den:'School, mischief, candles blown out. And answers you want to keep for life.',img:'img/scenes/scene-grand-garcon-et-maman.jpg',s:['grand','interview-anniversaire','jeu-dis-moi-tout-petit','jeu-dis-moi-tout-grand','betises','cartes-grand','cartes-betises','lettres-plus-tard','lettres-souvenirs','coffret-enfance','lot-enfance','cartes-collection-complete','calendrier-ramadan']},
+    {id:'enigmes',ic:'img/frise/dino.png',fr:'jouer ensemble',en:'playing together',tfr:'à toi de mener l’enquête',ten:'your turn to investigate',dfr:'Les enquêtes d’Inspecteur Gribouille et les chasses au trésor, de 3 à 12 ans.',den:'Inspector Gribouille’s mysteries and scavenger hunts, ages 3 to 12.',img:'img/livres/3-6ans_1.jpg',s:['enigmes-3-6-ans','enigmes-7-10-ans','enigmes-mystere-au-parc','chasse-tresor-dinosaures','chasse-tresor-pirates','chasse-tresor-princesses-fees','chasse-tresor-safari','chasse-tresor-sirenes-ocean','chasse-paques','chasses-au-tresor-lot']},
+    {id:'mamie',ic:'img/frise/fauteuil.png',fr:'mamie & papi',en:'grandma & grandpa',tfr:'et l’histoire continue',ten:'and the story goes on',dfr:'Les gâteaux du mercredi, les bras grands ouverts et tout ce qu’ils ont à raconter.',den:'The home-made cakes, the open arms and all the stories they have to tell.',img:'img/scenes/scene-mamie-noel-grands-parents-cadeau.jpg',s:['mamie-papi','jeu-raconte-moi','lettres-souvenirs','lettres-proches']},
+    {id:'aussi',ic:'img/frise/patte.png',fr:'ceux qu’on aime',en:'those we love',tfr:'la famille, c’est tout ça',ten:'family is all of this',dfr:'Le chien, le chat, les amis, les voyages. Tous ceux et tout ce qui compte.',den:'The dog, the cat, friends, travels. Everyone and everything that matters.',img:'img/scenes/decor-city-trip-bureau.jpg',s:['chien-chat','lettres-proches','lettres-reconfort','coffret-lettres','city-world-trip']}
   ];
+  // un nouveau produit pas encore rangé apparaît quand même, dans « ceux qu'on aime »
+  P.forEach(p=>{if(!WHO.some(w=>w.s.includes(p.slug)))WHO[WHO.length-1].s.push(p.slug)});
+  let pas='couple';
+  const nb=x=>parseFloat(String(x).replace(',','.'));
+  function des(p){const en=lang(),l=(p.cat==='lettres'||p.lettre);
+    if(p.amz)return en?(p.paus?'$'+p.paus+' · Amazon':'€'+nb(p.prix).toFixed(2)):p.prix+' € · Amazon';
+    const v=[p.prix,p.pimp,p.pq,...(l?[p.pp,p.pd]:[])].filter(Boolean),a=v.length?v:['24,00','10,00'],m=a.reduce((x,y)=>nb(y)<nb(x)?y:x);
+    const u=new Set(a).size>1;return en?(u?'from ':'')+'€'+nb(m).toFixed(2):(u?'dès ':'')+m+' €'}
+  function renderFrise(){
+    const en=lang(),t=o=>en?o.en:o.fr,m=innerWidth<=700,W=m?900:1120,c=W/WHO.length,h=m?45:56,lo=m?50:62;
+    let d='M0 '+(lo+30),px=0,py=lo+30;WHO.forEach((w,i)=>{const x=c*(i+.5),y=(i%2?lo:0)+h+6;d+=`C${(px+x)/2} ${py} ${(px+x)/2} ${y} ${x} ${y}`;px=x;py=y});d+=`C${(px+W)/2} ${py} ${(px+W)/2} ${h} ${W} ${h}`;
+    document.getElementById('fz-in').innerHTML=`<svg class="l" viewBox="0 0 ${W} ${m?200:230}" aria-hidden="true"><path d="${d}" fill="none" stroke="#a87a4c" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 13"/></svg>`+WHO.map((w,i)=>`<button data-p="${w.id}" class="${w.id===pas?'on':''}" aria-pressed="${w.id===pas}" style="left:${c*i}px;width:${c}px;top:${(i%2?lo:0)+6}px"><i><img src="${w.ic}" alt=""></i>${t(w)}</button>`).join('');
+    const i=WHO.findIndex(w=>w.id===pas),w=WHO[i],L=w.s.map(x=>P.find(p=>p.slug===x)).filter(Boolean),sv=WHO[(i+1)%WHO.length];
+    document.getElementById('fz-pan').innerHTML=`<div class="fz-h"><div><h3>${en?w.ten:w.tfr}</h3><p>${en?w.den:w.dfr}</p></div><div class="fz-n"><button data-d="-1" aria-label="${en?'previous products':'produits précédents'}">‹</button><button data-d="1" aria-label="${en?'next products':'produits suivants'}">›</button></div></div>
+      <div class="fz-r" id="fz-r">${L.map(p=>`<a href="${p.slug}.html"><img src="img/cards/${en?'en':'fr'}/${p.slug}.jpg?v=3" alt="" loading="lazy"><b>${t(p)}</b><span>${des(p)}</span></a>`).join('')}</div>
+      <div class="fz-s"><button data-p="${sv.id}">${en?'and then?':'et après ?'} ${t(sv)} →</button></div>`;
+    document.getElementById('fz-all').textContent=en?`see all ${P.length} products at once`:`voir les ${P.length} produits d'un coup`;
+    const r=document.getElementById('fz-r');document.querySelector('.fz-n').style.visibility=r.scrollWidth>r.clientWidth+4?'':'hidden';
+  }
+  function pickPas(id,go){pas=id;renderFrise();const f=document.getElementById('fz'),b=f.querySelector('.on');f.scrollTo({left:b.offsetLeft-(f.clientWidth-b.offsetWidth)/2,behavior:'smooth'});if(go)document.getElementById('pourqui').scrollIntoView({behavior:'smooth'});else if(document.activeElement===document.body)b.focus({preventScroll:true})}
   WHO.forEach(w=>{if(w.img.indexOf('ETSY:')===0){const p=w.img.slice(5).split('/');w.img='https://i.etsystatic.com/55991679/r/il/'+p[0]+'/'+p[1]+'/il_794xN.'+p[1]+'_'+p[2]+'.jpg'}});
   const TYPES=[
     {cat:'affiches',img:'https://i.etsystatic.com/55991679/r/il/ec241b/9098709307/il_794xN.9098709307_atoq.jpg',dfr:'premières fois, à dater, voyage',den:'first times, to date, travel'},
@@ -530,8 +606,8 @@
   function lang(){return document.documentElement.lang==='en'}
   function renderWho(){
     const en=lang(),t=o=>en?o.en:o.fr;
-    document.getElementById('tiles').innerHTML=WHO.map(w=>`<button class="tile${w.id===curWho?' on':''}" data-w="${w.id}"><img src="${w.img}" alt="" loading="lazy"><span class="lab"><b>${t(w)}</b><small>${en?w.den:w.dfr}</small></span></button>`).join('');
-    document.getElementById('drop-qui-in').innerHTML=WHO.map(w=>`<a href="#creations" data-w="${w.id}"><img src="${w.img}" alt="" loading="lazy"><span>${t(w)}</span></a>`).join('');
+    renderFrise();
+    document.getElementById('drop-qui-in').innerHTML=WHO.map(w=>`<a href="#pourqui" data-w="${w.id}"><img src="${w.img}" alt="" loading="lazy"><span>${t(w)}</span></a>`).join('');
     document.getElementById('drop-type-in').innerHTML=TYPES.map(x=>{const c=CATS.find(c=>c.id===x.cat);return `<button data-c="${x.cat}"><img src="${x.img}" alt="" loading="lazy"><span><b>${t(c)}</b><small>${en?x.den:x.dfr}</small></span></button>`}).join('');
     const w=WHO.find(w=>w.id===curWho);
     document.getElementById('who').innerHTML=w?`<span>${en?'for':'pour'} : ${t(w)}</span><button data-clear="1">${en?'clear':'retirer ce filtre'}</button>`:'';
@@ -539,8 +615,11 @@
   function pickWho(id){curWho=id;curSub=null;renderWho();renderCatalog();closeDrops();document.getElementById('creations').scrollIntoView({behavior:'smooth'})}
   function pickCat(id){curWho=null;curCat=id;curSub=null;renderWho();renderCatalog();closeDrops();document.getElementById('creations').scrollIntoView({behavior:'smooth'})}
   function closeDrops(){document.querySelectorAll('.drop').forEach(d=>d.classList.remove('open'));document.getElementById('menu').classList.remove('open')}
-  document.getElementById('tiles').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(b)pickWho(b.dataset.w)});
-  document.getElementById('drop-qui').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(b){e.preventDefault();pickWho(b.dataset.w)}});
+  document.getElementById('fz-in').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)pickPas(b.dataset.p)});
+  document.getElementById('fz-pan').addEventListener('click',e=>{const b=e.target.closest('[data-p]'),d=e.target.closest('[data-d]');if(b)pickPas(b.dataset.p);else if(d)document.getElementById('fz-r').scrollBy({left:d.dataset.d*innerWidth*.6,behavior:'smooth'})});
+  document.getElementById('fz-all').addEventListener('click',e=>{e.preventDefault();pickCat('all')});
+  addEventListener('resize',(()=>{let m=innerWidth<=700;return()=>{if(m!==(innerWidth<=700)){m=!m;renderFrise()}}})());
+  document.getElementById('drop-qui').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(b){e.preventDefault();closeDrops();pickPas(b.dataset.w,1)}});
   document.getElementById('drop-type').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pickCat(b.dataset.c)});
   document.getElementById('who').addEventListener('click',e=>{if(e.target.closest('[data-clear]')){curWho=null;renderWho();renderCatalog()}});
   document.querySelectorAll('[data-drop]').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById('drop-'+b.dataset.drop),o=d.classList.contains('open');closeDrops();if(!o)d.classList.add('open')}));

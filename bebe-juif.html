@@ -342,6 +342,7 @@
       ${fmt==='amz'?`<a class="cta" id="buy" href="https://www.amazon.${en?'com':'fr'}/dp/${az}" target="_blank" rel="noopener">${en?'order on Amazon':'commander sur Amazon'}</a>
       <p class="cta-note">${en?'Paperback, shipped by Amazon.':'Livre broché, livré par Amazon.'}</p>`:`<a class="cta" id="buy" href="${L(id)}" target="_blank" rel="noopener">${az&&p.livre?(en?'order on Etsy':'commander sur Etsy'):t.cta}</a>
       <p class="cta-note">${t.note}</p>`}
+      <a class="voirmur" href="mon-mur.html?a=bebe-juif" style="display:block;text-align:center;margin:14px 0 0;padding:13px 18px;border:1.5px solid #5c4638;border-radius:999px;color:#5c4638;text-decoration:none;font-weight:600">${en?"see it with their name":"voir l’affiche avec son prénom"}</a>
       <div class="det"><h2>${t.what}</h2><ul>${list.map(x=>`<li>${x}</li>`).join('')}</ul>
       <h2>${t.how}</h2><ul>${how.map(x=>`<li>${x}</li>`).join('')}</ul>${(lettre||p.livre||p.q||p.pl)?'':`<p style="margin-top:18px;font-size:.85rem">${t.lt}</p>`}</div></div>`;
   }
