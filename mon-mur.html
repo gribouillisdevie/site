@@ -389,6 +389,7 @@ function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
 {let l='fr';try{const q=new URLSearchParams(location.search).get('lang');l=q==='en'||q==='fr'?q:localStorage.getItem('gdv-lang')==='en'?'en':'fr'}catch(e){}setLang(l)}
 </script>
+<script src="/visites.js?v=1" defer></script>
 </body>
 </html>
 
