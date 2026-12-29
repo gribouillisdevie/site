@@ -342,9 +342,14 @@ const hs=new URLSearchParams(location.hash.slice(1)),SUR=M.some(m=>m.k===hs.get(
 if(SUR){const v=(k,n)=>(hs.get(k)||'').slice(0,n);const c='#'+v('c',6);S={sel:[hs.get('k')],a:v('a',12),b:v('b',12),enf:v('n',18),ani:v('n',18),c:2,co:C.some(x=>x[2]===c)?c:'#b98a59'}}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const de=n=>(/^[aeiouyhàâäéèêëîïôöûü]/i.test(n)?'d’':'de ')+n;
+// largeur réelle du texte, en « em », dans l'écriture affichée
+const cx=document.createElement('canvas').getContext('2d'),la=t=>{cx.font="300 100px 'Playwrite FR Trad'";return cx.measureText(t).width/100};
+if(document.fonts)document.fonts.load("300 20px 'Playwrite FR Trad'").then(()=>{wall()});
 function txt(m){if(!m.tx)return'';let L,x=50,y,z;const n=(m.ch==='ani'?S.ani:S.enf).trim()||'…';
- if(m.ch==='duo'){[x,y,z]=m.tx;L=[(S.a.trim()||'…')+' & '+(S.b.trim()||'…')];z=Math.min(z,34/(L[0].length*.52))}
- else{const k=m.tx[0];y=m.tx[1];z=m.tx[2];L=en()?{t:[n+'’s first moments'],f:[n+'’s first','fruits & veggies'],g:[n+'’s big kid','first moments'],s:[n+'’s first','little mischief']}[k]:{t:['les premières fois '+de(n)],f:['les premiers fruits & légumes',de(n)],g:['les premières fois','de grand '+de(n)],s:['les premières petites','bêtises '+de(n)]}[k];const w={t:88,f:37,g:36,s:32}[k];z=Math.min(z,...L.map(l=>w/(l.length*.52)))}
+ if(m.ch==='duo'){[x,y,z]=m.tx;const a=S.a.trim()||'…',b=S.b.trim()||'…',k2=m.k==='couple2';L=[a+' & '+b];
+  // trop long pour le cœur : un prénom au-dessus, l'autre en dessous
+  if(la(L[0])*z<=(k2?33:44))z=Math.min(z,(k2?29:41)/la(L[0]));else{L=[a+' &',b];if(k2)x=40.5;else y=50.4;z=Math.min(z,...L.map(l=>(k2?26:36)/la(l)))}}
+ else{const k=m.tx[0];y=m.tx[1];z=m.tx[2];L=en()?{t:[n+'’s first moments'],f:[n+'’s first','fruits & veggies'],g:[n+'’s big kid','first moments'],s:[n+'’s first','little mischief']}[k]:{t:['les premières fois '+de(n)],f:['les premiers fruits & légumes',de(n)],g:['les premières fois','de grand '+de(n)],s:['les premières petites','bêtises '+de(n)]}[k];const w={t:88,f:37,g:36,s:32}[k];z=Math.min(z,...L.map(l=>w/la(l)))}
  return `<div class="tx" style="top:${y}%;font-size:${z}cqw;${x!==50?`left:${x-50}%;right:${50-x}%`:''}"><span>${L.map(esc).join('<br>')}</span></div>`}
 const cadre=(k,w)=>{const p=M.find(m=>m.k===k);return `<div class="ca" style="${w?`width:${w}px`:''}"><img src="img/mur/${k}_${en()?'en':'fr'}.jpg" alt="${T('aperçu de l’affiche','poster preview')} ${T(p.fr,p.en)}" draggable="false">${txt(p)}</div>`};
 function wall(){const h=$('mu').clientHeight,n=S.sel.length,w=Math.round(h*(n>3?.245:n>2?.26:n>1?.275:.29));for(const i of['mu','gp'])$(i).style.setProperty('--c',S.co);
