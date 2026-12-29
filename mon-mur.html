@@ -266,16 +266,17 @@
 .pg-h{text-align:center;padding:14px 24px 20px}
 .pg-h h1{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.5rem,4vw,2.5rem);line-height:1.7;padding-bottom:.75em;color:#2b2420;text-wrap:balance}
 .pg-h p{color:#5b4a3e;max-width:38em;margin:auto}
-.mu{position:relative;height:640px;background:#dccab2;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-.mu .so{position:absolute;left:0;right:0;bottom:0;height:104px;background:#a27c5a}.mu .pl{position:absolute;left:0;right:0;bottom:104px;height:14px;background:#f3e9da}
-.cd{position:absolute;left:0;right:0;top:26px;height:372px;display:flex;align-items:center;justify-content:center;gap:30px;padding:0 30px;scrollbar-width:none}
-.ca{flex:none;position:relative;border:10px solid var(--c);background:#fff;box-shadow:0 10px 22px rgba(70,45,25,.28);container-type:inline-size;pointer-events:none}
+.mu{position:relative;height:clamp(440px,50vw,700px);background:#f3e6d3;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.pi{position:absolute;bottom:0;left:50%;height:max(100%,50vw);aspect-ratio:2/1;transform:translateX(-50%);background:center/100% 100%;container-type:inline-size}
+.cd{position:absolute;left:0;right:0;top:3.5%;height:48%;display:flex;align-items:center;justify-content:center;gap:clamp(16px,2.2vw,34px);padding:0 24px;scrollbar-width:none}
+.chb .cd{top:1%;height:45%}
+.cd::-webkit-scrollbar{display:none}
+.ca{flex:none;position:relative;border:clamp(6px,.62vw,10px) solid var(--c);background:#fff;box-shadow:0 10px 22px rgba(70,45,25,.28);container-type:inline-size;pointer-events:none}
 .ca img{display:block;width:100%}
 .ca .tx{position:absolute;left:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Playwrite FR Trad',cursive;font-weight:300;color:#1c1714;transform:translateY(-50%);line-height:1.75;white-space:nowrap}
 .de img{position:absolute;pointer-events:none;-webkit-user-drag:none}
-.me{position:absolute;left:50%;bottom:52px;width:360px;height:132px;transform:translateX(-50%);background:#c59b6c;border-radius:6px}
-.me::before,.me::after{content:"";position:absolute;top:12px;bottom:12px;width:162px;background:radial-gradient(circle at 50% 50%,#7a5540 8px,#0000 9px),#d3ac80;border-radius:4px}.me::before{left:12px}.me::after{right:12px}
-.ct{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:30px;padding-top:28px;padding-bottom:70px;align-items:start}.ct>*{min-width:0}
+.pi img{position:absolute;pointer-events:none;-webkit-user-drag:none;filter:drop-shadow(0 2px 2px rgba(80,50,25,.22))}
+.ct{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:26px 40px;padding-top:34px;padding-bottom:70px;align-items:start}.ct>.al{grid-column:1/-1}.gp{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;display:flex;justify-content:center;background:#efe5d8;border-radius:16px;padding:26px}.gp .ca{width:100%;max-width:360px;border-width:14px}.ct>*{min-width:0}
 .ct h2{font-size:1.05rem;font-weight:600;color:#2b2420;margin-bottom:10px}
 .th{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px}
 .th button{border:2px solid #e4d8c8;background:#fff;border-radius:10px;padding:7px 7px 9px;cursor:pointer;font:500 .82rem/1.3 'Quicksand';color:#4d3b2f}
@@ -288,12 +289,12 @@
 .fo .nt{font-size:.86rem;line-height:1.5;color:#5b4a3e;background:#f6efe5;border-radius:10px;padding:10px 12px}
 .fo ul{list-style:none}.fo li{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed #d8c8b4;font-size:.92rem;line-height:1.3}
 .fo li span{display:flex;gap:6px;flex:none}.fo li a{display:inline-flex;align-items:center;min-height:42px;padding:0 12px;border-radius:999px;background:#5c4638;color:#fff;text-decoration:none;font-weight:600;font-size:.84rem;white-space:nowrap}.fo li a.p{background:#eadcc8;color:#4d3b2f}
-@media(max-width:900px){.ct{grid-template-columns:minmax(0,1fr);gap:22px}.fo{order:-1}.mu{height:470px}.cd{top:14px;height:268px;justify-content:flex-start;overflow-x:auto;gap:18px;scroll-snap-type:x proximity;padding:0 calc(50vw - 92px)}.ca{scroll-snap-align:center;border-width:8px}.me{width:220px;height:92px;bottom:32px}.me::before,.me::after{width:94px}.mu .so{height:66px}.mu .pl{bottom:66px;height:10px}.pg-h p{font-size:.95rem}}
+@media(max-width:900px){.ct{grid-template-columns:minmax(0,1fr);gap:20px}.gp{padding:18px}.mu{height:450px}.cd{top:2%;height:52%;justify-content:safe center;overflow-x:auto;scroll-snap-type:x proximity;gap:16px}.ca{scroll-snap-align:center}.pg-h p{font-size:.95rem}}
 </style>
 <main id="top"><div class="pg-h"><h1 data-fr="mon affiche, avec vos prénoms" data-en="my poster, with your names">mon affiche, avec vos prénoms</h1>
 <p data-fr="Choisissez une affiche, écrivez le prénom, et regardez ce que cela donne au mur. Vous pouvez en accrocher jusqu'à 4." data-en="Choose a poster, type the name, and see how it looks on the wall. You can hang up to 4.">Choisissez une affiche, écrivez le prénom, et regardez ce que cela donne au mur. Vous pouvez en accrocher jusqu'à 4.</p></div>
-<div class="mu" id="mu"><div class="so"></div><div class="pl"></div><div class="cd" id="cd"></div><div class="me"></div><div class="de" id="de"></div></div>
-<div class="wrap ct"><div><h2 data-fr="Toutes les affiches" data-en="All the posters">Toutes les affiches</h2><div class="th" id="th"></div></div><div class="fo" id="fo"></div></div></main>
+<div class="mu" id="mu"><div class="pi" id="de"></div><div class="cd" id="cd"></div></div>
+<div class="wrap ct"><div class="gp" id="gp"></div><div class="fo" id="fo"></div><div class="al"><h2 data-fr="Toutes les affiches" data-en="All the posters">Toutes les affiches</h2><div class="th" id="th"></div></div></div></main>
 <footer>
   <div class="wrap">
     <span class="logo">gribouillis de vie</span>
@@ -315,8 +316,8 @@ const M=[
 ['fruits-legumes','fruits-legumes','fruits et légumes','fruits and veggies','enf',['f',47.5,3.7],'b'],['maman','maman','maman','mum','',0,'m'],['papa','papa','papa','dad','',0,'p'],['grand','grand','premières fois de grand','big kid','enf',['g',38,4.2],'g'],['betises','betises','les bêtises','little mischief','enf',['s',36.2,3.4],'g'],
 ['mamie','mamie-papi','mamie','grandma','',0,'v'],['papi','mamie-papi','papi','grandpa','',0,'v'],['chat','chien-chat','le chat','the cat','ani',['t',5,5.6],'a'],['chien','chien-chat','le chien','the dog','ani',['t',5,5.6],'a'],['city','city-world-trip','city trip','city trip','',0,'w'],['world','city-world-trip','world trip','world trip','',0,'w']
 ].map(([k,s,fr,e,ch,tx,de])=>({k,s,fr,en:e,ch,tx,de}));
-// décor : les objets dessinés sur les affiches. [image, gauche %, bas px, hauteur px]
-const D={c:[['fauteuil',9,44,250],['gramophone',42,180,120],['roses',54,182,104],['chat',80,36,140]],n:[['fauteuil',9,44,250],['sac',42,182,84],['livres',53,182,66],['poussette',78,38,200]],b:[['couffin',7,40,200],['cubes',41,182,78],['anneaux',49.5,182,92],['dino',55.5,182,80],['manege',78,44,240]],m:[['fauteuil',9,44,250],['livres',42,182,72],['roses',55,182,100],['poussette',78,38,200]],p:[['fauteuil',9,44,250],['photo',42,182,72],['cubes',54,182,72],['trotteur',80,40,190]],g:[['trotteur',10,40,200],['avion',41,184,84],['livres',53,182,70],['chaise',81,40,240]],v:[['fauteuil',9,44,250],['tele',42,182,108],['roses',55.5,182,100],['chat',80,36,140]],a:[['canape',5,42,190],['herisson',43,182,76],['livres',53,182,70],['chat',80,36,150]],w:[['fauteuil',9,44,250],['avion',41,184,92],['photo',54,182,72],['valise',79,38,170]]};
+// décor : une pièce aquarelle, et sur le meuble les objets dessinés sur les affiches. [image, centre %, bas %, hauteur en % de la largeur]
+const S1=43.3,C1=46.9,D={c:['salon',['gramophone',39,S1,8],['roses',61.5,S1,6.6]],m:['salon',['livres',38.5,S1,4.4],['roses',61.5,S1,6.6]],p:['salon',['photo',38.5,S1,3.9],['livres',61.5,S1,4.4]],v:['salon',['tele',39.5,S1,7.6],['roses',61.5,S1,6.6]],a:['salon',['livres',38.5,S1,4.4],['chat',62,S1,6.6]],w:['salon',['valise',39,S1,6.4],['photo',61.5,S1,3.9]],n:['chambre',['sac',38.5,C1,5],['livres',58.5,C1,4.4]],b:['chambre',['cubes',37,C1,4.6],['dino',59.5,C1,5.4]],g:['chambre',['avion',38,C1,5.2],['livres',59,C1,4.4]]};
 const C=[['bois clair','light wood','#b98a59'],['noyer','walnut','#5f3f2b'],['noir','black','#221d1a'],['blanc','white','#f7f2ea']];
 let S={sel:['couple'],a:'Léa',b:'Julien',enf:'Alma',ani:'Gribouille',c:2,co:'#b98a59'};
 try{const o=JSON.parse(localStorage.getItem('gdv-mur'));if(o&&o.sel)S={...S,...o,sel:o.sel.filter(k=>M.some(m=>m.k===k))}}catch(e){}
@@ -327,9 +328,11 @@ function txt(m){if(!m.tx)return'';let L,x=50,y,z;const n=(m.ch==='ani'?S.ani:S.e
  if(m.ch==='duo'){[x,y,z]=m.tx;L=[(S.a.trim()||'…')+' & '+(S.b.trim()||'…')];z=Math.min(z,34/(L[0].length*.52))}
  else{const k=m.tx[0];y=m.tx[1];z=m.tx[2];L=en()?{t:[n+'’s first moments'],f:[n+'’s first','fruits & veggies'],g:[n+'’s big kid','first moments'],s:[n+'’s first','little mischief']}[k]:{t:['les premières fois '+de(n)],f:['les premiers fruits & légumes',de(n)],g:['les premières fois','de grand '+de(n)],s:['les premières petites','bêtises '+de(n)]}[k];const w={t:88,f:37,g:36,s:32}[k];z=Math.min(z,...L.map(l=>w/(l.length*.52)))}
  return `<div class="tx" style="top:${y}%;font-size:${z}cqw;${x!==50?`left:${x-50}%;right:${50-x}%`:''}"><span>${L.map(esc).join('<br>')}</span></div>`}
-function wall(){const m=innerWidth<=900,n=S.sel.length,w=m?168:n>3?208:n>2?232:240;document.getElementById('mu').style.setProperty('--c',S.co);
- $('cd').innerHTML=S.sel.map(k=>{const p=M.find(m=>m.k===k);return `<div class="ca" style="width:${w}px"><img src="img/mur/${k}_${en()?'en':'fr'}.jpg" alt="${T('aperçu de l’affiche','poster preview')} ${T(p.fr,p.en)}" draggable="false">${txt(p)}</div>`}).join('')||`<p style="margin:auto;font-size:1.1rem;color:#4d3b2f">${T('Choisissez une affiche ci-dessous','Choose a poster below')}</p>`;
- const d=D[(M.find(m=>m.k===S.sel[S.sel.length-1])||M[0]).de],f=m?.62:1;$('de').innerHTML=d.map(([i,x,b,h],j)=>{const t=j>0&&j<d.length-1;if(m&&t){const c=d.length-2,o=(j-(c+1)/2)*(190/c);return `<img src="img/decor/${i}.png" alt="" style="left:calc(50% + ${o}px);transform:translateX(-50%);bottom:122px;height:${h*.6}px">`}if(t){const c=d.length-2,o=(j-(c+1)/2)*(330/c);return `<img src="img/decor/${i}.png" alt="" style="left:calc(50% + ${o}px);transform:translateX(-50%);bottom:${b}px;height:${h}px">`}return `<img src="img/decor/${i}.png" alt="" style="${j?`right:calc(50% - min(47vw,560px))`:`left:calc(50% - min(47vw,560px))`};bottom:${m?22:b}px;height:${h*(m?.42:1)}px">`}).join('')}
+const cadre=(k,w)=>{const p=M.find(m=>m.k===k);return `<div class="ca" style="${w?`width:${w}px`:''}"><img src="img/mur/${k}_${en()?'en':'fr'}.jpg" alt="${T('aperçu de l’affiche','poster preview')} ${T(p.fr,p.en)}" draggable="false">${txt(p)}</div>`};
+function wall(){const h=$('mu').clientHeight,n=S.sel.length,w=Math.round(h*(n>3?.245:n>2?.26:n>1?.275:.29));for(const i of['mu','gp'])$(i).style.setProperty('--c',S.co);
+ $('cd').innerHTML=S.sel.map(k=>cadre(k,w)).join('')||`<p style="margin:auto;font-size:1.1rem;color:#4d3b2f">${T('Choisissez une affiche ci-dessous','Choose a poster below')}</p>`;
+ const l=S.sel[S.sel.length-1];$('gp').hidden=!l;$('gp').innerHTML=l?cadre(l):'';
+ const[f,...o]=D[(M.find(m=>m.k===l)||M[0]).de];$('mu').classList.toggle('chb',f==='chambre');$('de').style.backgroundImage=`url(img/decor/${f}.jpg)`;$('de').innerHTML=o.map(([i,x,b,t])=>`<img src="img/decor/${i}.png" alt="" style="left:${x}%;bottom:${b}%;height:${t}cqw;transform:translateX(-50%)">`).join('')}
 function thumbs(){$('th').innerHTML=M.map(m=>`<button data-k="${m.k}" class="${S.sel.includes(m.k)?'on':''}" aria-pressed="${S.sel.includes(m.k)}"><img src="img/mur/${m.k}_${en()?'en':'fr'}.jpg" alt="" loading="lazy" draggable="false">${T(m.fr,m.en)}</button>`).join('')}
 function form(){const c=S.sel.map(k=>M.find(m=>m.k===k)),h=x=>c.some(m=>m.ch===x),i=(k,l,mx=14)=>`<label>${l}<input id="i-${k}" data-i="${k}" maxlength="${mx}" value="${esc(S[k])}" autocomplete="off"></label>`;
  $('fo').innerHTML=(h('duo')?`<div class="du">${i('a',T('Prénom 1','Name 1'),12)}${i('b',T('Prénom 2','Name 2'),12)}</div>`:'')+(h('enf')?i('enf',T('Prénom de l’enfant','Child’s name'),18):'')+(h('ani')?i('ani',T('Nom de votre compagnon','Your pet’s name'),18):'')
@@ -340,7 +343,7 @@ const keep=()=>{try{localStorage.setItem('gdv-mur',JSON.stringify(S))}catch(e){}
 $('th').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k;if(S.sel.includes(k))S.sel=S.sel.filter(x=>x!==k);else{S.sel.push(k);if(S.sel.length>4)S.sel.shift()}wall();thumbs();form();keep();$('cd').scrollLeft=1e5});
 $('fo').addEventListener('input',e=>{const k=e.target.dataset.i;if(k){const x=$('cd').scrollLeft;S[k]=e.target.value;wall();$('cd').scrollLeft=x;keep()}});
 $('fo').addEventListener('click',e=>{const c=e.target.dataset.c;if(c){S.co=c;wall();form();keep()}});
-for(const i of['mu','th'])for(const v of['contextmenu','dragstart'])$(i).addEventListener(v,e=>e.preventDefault());
+for(const i of['mu','gp','th'])for(const v of['contextmenu','dragstart'])$(i).addEventListener(v,e=>e.preventDefault());
 addEventListener('resize',wall);window.redraw=()=>{wall();thumbs();form()};
 }
 </script>
