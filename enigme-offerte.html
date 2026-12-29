@@ -103,7 +103,7 @@
     <div><img src="img/livres/3-6ans_1.jpg" alt="Livre d'énigmes Inspecteur Gribouille"></div>
     <div>
       <h1 style="text-align:inherit">Une enquête offerte</h1>
-      <p style="color:var(--soft)">Qui a renversé la peinture ? Le pirate, la fée, le dragon et les petits héros mènent l'enquête avec ton enfant. Un PDF à imprimer, pour jouer en famille dès ce soir.</p>
+      <p style="color:var(--soft)">Qui a renversé la peinture ? Le pirate, la fée, le dragon et les petits héros mènent l'enquête avec votre enfant. Un PDF à imprimer, pour jouer en famille dès ce soir.</p>
       <ul class="pts">
         <li>L'enquête n°1 du livre 3-6 ans, avec sa solution</li>
         <li>Les suspects et les indices en images</li>
@@ -112,21 +112,21 @@
     </div>
   </div>
   <form class="nl" id="nl" method="POST" action="https://f6365c12.sibforms.com/serve/MUIFAHUemDbi8HdXNrGDi9Cmckegp8yES55bNBRTrse1LS2VtuGu-ZXHRcco9z5YtHwk0R8r3ENN4k608cC-r2BNgMUd_EbqBCCbNwe0q0WxwvJ2aNocfJEnz0TVb3Tc8YhbOoAkiiM8LSMFd3G4QuJ0woc8F-vnpfAAhp_R5pLj-j7lYZHCFhvAXeU0IZ5o3Q1Wke9mnLajGsTl8g==" novalidate>
-    <p class="nl-t">Reçois ton énigme</p>
-    <p class="nl-s">et ton code <span class="pct">-15 %</span> sur toute la boutique</p>
-    <label class="nl-l" for="nl-mail">Ton adresse e-mail</label>
+    <p class="nl-t">Recevez votre énigme</p>
+    <p class="nl-s">et votre code <span class="pct">-15 %</span> sur toute la boutique</p>
+    <label class="nl-l" for="nl-mail">Votre adresse e-mail</label>
     <input class="nl-i" id="nl-mail" type="email" name="EMAIL" required autocomplete="email" placeholder="prenom@exemple.fr">
     <label class="nl-c"><input type="checkbox" name="OPT_IN" value="1" required> <span>J'accepte de recevoir l'énigme et la newsletter Gribouillis de vie. Je peux me désinscrire en un clic depuis chaque e-mail. <a href="confidentialite.html" target="_blank">En savoir plus</a></span></label>
     <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
     <input type="hidden" name="locale" value="fr"><input type="hidden" name="html_type" value="simple">
     <button class="nl-b" type="submit">Je reçois mon énigme</button>
     <p class="nl-e" id="nl-e" hidden></p>
-    <p class="nl-small">Pas de spam : une newsletter de temps en temps. Ton adresse n'est jamais revendue.</p>
+    <p class="nl-small">Une newsletter de temps en temps, sans excès. Votre adresse n'est jamais revendue.</p>
   </form>
   <div class="nl nl-ok" id="nl-ok" hidden>
     <p class="nl-t">Merci, détective !</p>
-    <p class="nl-s" style="margin-bottom:6px">Regarde ta boîte mail et clique sur le lien de confirmation pour recevoir ton énigme.</p>
-    <p class="nl-small">Rien reçu d'ici quelques minutes ? Pense à regarder dans les spams ou les promotions.</p>
+    <p class="nl-s" style="margin-bottom:6px">Consultez votre boîte mail et cliquez sur le lien de confirmation pour recevoir votre énigme.</p>
+    <p class="nl-small">Rien reçu d'ici quelques minutes ? Pensez à vérifier vos courriers indésirables ou les promotions.</p>
   </div>
 <script>
 (function(){
@@ -134,12 +134,12 @@
   f.addEventListener('submit',function(ev){
     ev.preventDefault(); e.hidden=true;
     var m=f.EMAIL.value.trim();
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)){e.textContent="Vérifie ton adresse e-mail.";e.hidden=false;return;}
-    if(!f.OPT_IN.checked){e.textContent="Coche la case pour recevoir ton énigme.";e.hidden=false;return;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)){e.textContent="Merci de vérifier votre adresse e-mail.";e.hidden=false;return;}
+    if(!f.OPT_IN.checked){e.textContent="Merci de cocher la case pour recevoir votre énigme.";e.hidden=false;return;}
     var b=f.querySelector('button'); b.disabled=true; b.textContent='Envoi…';
     fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).then(function(){
       f.hidden=true; document.getElementById('nl-ok').hidden=false;
-    }).catch(function(){ b.disabled=false; b.textContent='Je reçois mon énigme'; e.textContent="Oups, ça n'a pas marché. Réessaie dans un instant.";e.hidden=false; });
+    }).catch(function(){ b.disabled=false; b.textContent='Je reçois mon énigme'; e.textContent="L'inscription n'a pas pu aboutir. Merci de réessayer dans un instant.";e.hidden=false; });
   });
 })();
 </script>
