@@ -180,7 +180,9 @@
   .drop .in{max-width:1080px;margin:0 auto;padding:24px;display:grid;gap:18px}
   .drop.qui .in{grid-template-columns:repeat(8,1fr)}
   .drop.qui a{text-align:center;text-decoration:none}
-  .drop.qui img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;margin-bottom:8px}
+  .drop.qui i{display:flex;align-items:center;justify-content:center;width:100%;max-width:112px;aspect-ratio:1;margin:0 auto 8px;border-radius:50%;background:#f0e6da;border:3px solid #dcc8a8;transition:border-color .2s,background .2s}
+  .drop.qui a:hover i,.drop.qui a:focus-visible i{border-color:#5c4638;background:#fff}
+  .drop.qui img{width:64%;height:64%;object-fit:contain}
   .drop.qui span{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:.8rem;line-height:1.6}
   .drop.type .in{grid-template-columns:repeat(3,1fr)}
   .drop.type button{display:flex;gap:14px;align-items:center;text-align:left;border:0;background:none;cursor:pointer;font:inherit;padding:6px;border-radius:10px}
@@ -607,7 +609,7 @@
   function renderWho(){
     const en=lang(),t=o=>en?o.en:o.fr;
     renderFrise();
-    document.getElementById('drop-qui-in').innerHTML=WHO.map(w=>`<a href="#pourqui" data-w="${w.id}"><img src="${w.img}" alt="" loading="lazy"><span>${t(w)}</span></a>`).join('');
+    document.getElementById('drop-qui-in').innerHTML=WHO.map(w=>`<a href="#pourqui" data-w="${w.id}"><i><img src="${w.ic}" alt=""></i><span>${t(w)}</span></a>`).join('');
     document.getElementById('drop-type-in').innerHTML=TYPES.map(x=>{const c=CATS.find(c=>c.id===x.cat);return `<button data-c="${x.cat}"><img src="${x.img}" alt="" loading="lazy"><span><b>${t(c)}</b><small>${en?x.den:x.dfr}</small></span></button>`}).join('');
     const w=WHO.find(w=>w.id===curWho);
     document.getElementById('who').innerHTML=w?`<span>${en?'for':'pour'} : ${t(w)}</span><button data-clear="1">${en?'clear':'retirer ce filtre'}</button>`:'';
