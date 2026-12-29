@@ -270,7 +270,7 @@
     <p>Qui a volé la cloche de l'école ? Au village des Noisetiers, la cloche a disparu, le vélo du facteur est devenu vert pomme… 58 enquêtes de détective avec jusqu'à 8 suspects et des indices pièges. Votre enfant lit, observe et déduit qui est le coupable.</p>
     <p>Les solutions sont expliquées pas à pas, pour comprendre le raisonnement. Idéal pour les vacances, les trajets ou un temps calme.</p>
     <h2>ce que vous recevez</h2>
-    <ul><li>58 enquêtes sur 4 niveaux, jusqu'à 8 suspects</li><li>Les solutions expliquées pas à pas</li><li>Un diplôme d'inspecteur</li><li>PDF à imprimer (6 €), disponible tout de suite après l'achat</li><li>Aussi en anglais</li></ul>
+    <ul><li>58 enquêtes sur 4 niveaux, jusqu'à 8 suspects</li><li>Les solutions expliquées pas à pas</li><li>Un diplôme d'inspecteur</li><li>PDF à imprimer (6 €), disponible tout de suite après l'achat</li><li>Ou en livre broché, imprimé et livré par Amazon</li><li>Aussi en anglais</li></ul>
     <h2>comment ça marche</h2>
     <ol><li>Téléchargez le PDF juste après l'achat.</li><li>Imprimez une enquête, ou lisez-la sur une tablette.</li><li>L'enfant observe les indices, élimine les suspects et trouve le coupable. La solution est à la fin.</li></ol>
     <h2>vos questions</h2>
@@ -288,7 +288,7 @@
 </footer>
 
 <script src="etsy-data.js?v=19"></script>
-<script src="catalog.js?v=34"></script>
+<script src="catalog.js?v=35"></script>
 <script>
   const slug='enigmes-7-10-ans';
   const p=P.find(x=>x.slug===slug)||P[0];
@@ -350,7 +350,7 @@
     document.getElementById('pg').innerHTML=gal+`<div class="info">
       <p class="tag">${tt(c)}${s?' · '+tt(s):''}</p><h1>${tt(p)}</h1><p class="lead">${lead}</p>
       <p class="fmt-l">${t.format}</p>
-      <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${f[0]==='amz'&&en?'$'+f[2]:en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
+      <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${!f[2]?(en?'see price':'voir le prix'):f[0]==='amz'&&en?'$'+f[2]:en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
       ${fmt==='amz'?`<a class="cta" id="buy" href="https://www.amazon.${en?'com':'fr'}/dp/${az}" target="_blank" rel="noopener">${en?'order on Amazon':'commander sur Amazon'}</a>
       <p class="cta-note">${en?'Paperback, shipped by Amazon.':'Livre broché, livré par Amazon.'}</p>`:`<a class="cta" id="buy" href="${L(id)}" target="_blank" rel="noopener">${az&&p.livre?(en?'order on Etsy':'commander sur Etsy'):t.cta}</a>
       <p class="cta-note">${t.note}</p>`}

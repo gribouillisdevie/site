@@ -270,7 +270,7 @@
     <p>Qui a renversé la peinture ? Le pirate, la fée, le dragon et toute la bande des petits héros sont très gentils… mais parfois un peu farceurs. Dans ce livre d'énigmes à imprimer, votre enfant mène 51 enquêtes pour trouver le coupable.</p>
     <p>Chaque indice a sa petite image (lunettes, cape, couronne, ballon) : même sans savoir lire, il barre les suspects un par un et entoure le coupable, fier comme un vrai détective. Un jeu de logique et d'observation, sans écran, pour les 3 à 6 ans.</p>
     <h2>ce que vous recevez</h2>
-    <ul><li>Un livre PDF de 74 pages au format A4, en français (6 €)</li><li>51 enquêtes, 3 niveaux : facile, moyen et expert</li><li>8 petits héros : pirate, fée, dragon, chevalier, sorcière, astronaute, magicien, sirène</li><li>11 pages de jeux en bonus : 7 différences, labyrinthes, cherche et trouve, relie les points, coloriages</li><li>Les solutions expliquées et un diplôme de super détective</li></ul>
+    <ul><li>Un livre PDF de 74 pages au format A4, en français (6 €)</li><li>Ou un livre broché de 76 pages, imprimé et livré par Amazon</li><li>51 enquêtes, 3 niveaux : facile, moyen et expert</li><li>8 petits héros : pirate, fée, dragon, chevalier, sorcière, astronaute, magicien, sirène</li><li>11 pages de jeux en bonus : 7 différences, labyrinthes, cherche et trouve, relie les points, coloriages</li><li>Les solutions expliquées et un diplôme de super détective</li></ul>
     <h2>comment ça marche</h2>
     <ol><li>Téléchargez le PDF juste après l'achat.</li><li>Imprimez-le en couleur ou en noir et blanc, autant de fois que vous voulez pour votre famille.</li><li>Astuce : glissez une page dans une pochette transparente et jouez avec un feutre effaçable.</li></ol>
     <h2>vos questions</h2>
@@ -288,7 +288,7 @@
 </footer>
 
 <script src="etsy-data.js?v=19"></script>
-<script src="catalog.js?v=34"></script>
+<script src="catalog.js?v=35"></script>
 <script>
   const slug='enigmes-3-6-ans';
   const p=P.find(x=>x.slug===slug)||P[0];
@@ -350,7 +350,7 @@
     document.getElementById('pg').innerHTML=gal+`<div class="info">
       <p class="tag">${tt(c)}${s?' · '+tt(s):''}</p><h1>${tt(p)}</h1><p class="lead">${lead}</p>
       <p class="fmt-l">${t.format}</p>
-      <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${f[0]==='amz'&&en?'$'+f[2]:en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
+      <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${!f[2]?(en?'see price':'voir le prix'):f[0]==='amz'&&en?'$'+f[2]:en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
       ${fmt==='amz'?`<a class="cta" id="buy" href="https://www.amazon.${en?'com':'fr'}/dp/${az}" target="_blank" rel="noopener">${en?'order on Amazon':'commander sur Amazon'}</a>
       <p class="cta-note">${en?'Paperback, shipped by Amazon.':'Livre broché, livré par Amazon.'}</p>`:`<a class="cta" id="buy" href="${L(id)}" target="_blank" rel="noopener">${az&&p.livre?(en?'order on Etsy':'commander sur Etsy'):t.cta}</a>
       <p class="cta-note">${t.note}</p>`}

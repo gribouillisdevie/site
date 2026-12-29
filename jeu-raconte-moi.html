@@ -276,7 +276,7 @@
 </footer>
 
 <script src="etsy-data.js?v=19"></script>
-<script src="catalog.js?v=34"></script>
+<script src="catalog.js?v=35"></script>
 <script>
   const slug='jeu-raconte-moi';
   const p=P.find(x=>x.slug===slug)||P[0];
@@ -338,7 +338,7 @@
     document.getElementById('pg').innerHTML=gal+`<div class="info">
       <p class="tag">${tt(c)}${s?' · '+tt(s):''}</p><h1>${tt(p)}</h1><p class="lead">${lead}</p>
       <p class="fmt-l">${t.format}</p>
-      <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${f[0]==='amz'&&en?'$'+f[2]:en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
+      <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${!f[2]?(en?'see price':'voir le prix'):f[0]==='amz'&&en?'$'+f[2]:en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
       ${fmt==='amz'?`<a class="cta" id="buy" href="https://www.amazon.${en?'com':'fr'}/dp/${az}" target="_blank" rel="noopener">${en?'order on Amazon':'commander sur Amazon'}</a>
       <p class="cta-note">${en?'Paperback, shipped by Amazon.':'Livre broché, livré par Amazon.'}</p>`:`<a class="cta" id="buy" href="${L(id)}" target="_blank" rel="noopener">${az&&p.livre?(en?'order on Etsy':'commander sur Etsy'):t.cta}</a>
       <p class="cta-note">${t.note}</p>`}
