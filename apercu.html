@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="p:domain_verify" content="4f2738c95150c0bace252824027265f5"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Gribouillis de vie · affiches, cartes, lettres et livres d'énigmes</title>
+<meta name="description" content="Affiches personnalisées des premières fois, cartes étapes à photographier, jeux de cartes à questions, lettres à écrire et livres d'énigmes pour enfants. Créations originales pensées en France, imprimées ou en PDF.">
+<link rel="canonical" href="https://gribouillisdevie.fr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gribouillis de vie">
+<meta property="og:title" content="Gribouillis de vie">
+<meta property="og:url" content="https://gribouillisdevie.fr/">
+<style>
+@font-face{font-family:'Playwrite FR Trad';font-weight:200;font-display:swap;src:url(fonts/playwrite-fr-trad-latin-200-normal.woff2) format('woff2')}
+@font-face{font-family:'Playwrite FR Trad';font-weight:300;font-display:swap;src:url(fonts/playwrite-fr-trad-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Quicksand';font-weight:400;font-display:swap;src:url(fonts/quicksand-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Quicksand';font-weight:500;font-display:swap;src:url(fonts/quicksand-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Quicksand';font-weight:600;font-display:swap;src:url(fonts/quicksand-latin-600-normal.woff2) format('woff2')}
+  :root{--ink:#1c1c1c;--soft:#5e5a56;--line:#e9e4de;--rose:#e9988c;--beige:#cdb596}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:#fff;color:var(--ink);font-family:'Quicksand',system-ui,sans-serif;font-size:17px;line-height:1.7;overflow-x:hidden}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .hand{font-family:'Playwrite FR Trad',cursive;font-weight:300;letter-spacing:.2px;line-height:1.6}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* header */
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(6px)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:120px}
+  .logo-img{height:104px;width:auto;display:block}
+  @media(max-width:700px){.logo-img{height:72px}}
+  .logo{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:1.25rem;text-decoration:none;white-space:nowrap}
+  .links{display:flex;gap:28px;align-items:center;font-size:.92rem}
+  .links a{text-decoration:none;color:var(--soft)}
+  .links a:hover{color:var(--ink)}
+  .lang{display:flex;gap:2px;font-size:.8rem}
+  .lang button{border:0;background:none;cursor:pointer;font:500 .8rem 'Quicksand';color:#aaa;padding:4px 7px}
+  .lang button.on{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+
+  /* hero = une affiche */
+  .hero{padding:30px 0 40px;text-align:center}
+  .hero h1{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.9rem,4.4vw,3rem);line-height:2;margin-bottom:40px;text-wrap:balance}
+  .poster{display:grid;grid-template-columns:repeat(6,1fr);gap:18px 14px;align-items:end;max-width:900px;margin:0 auto}
+  .it{display:flex;flex-direction:column;align-items:center;gap:6px}
+  .it img{height:78px;width:auto;object-fit:contain}
+  .it span{font-family:'Playwrite FR Trad',cursive;font-weight:200;font-size:.62rem;color:#333;line-height:1.5}
+  .center{grid-column:2 / span 4;grid-row:2 / span 2;position:relative;display:flex;align-items:center;justify-content:center;min-height:300px}
+  .center .wash{position:absolute;inset:-30px -10px;background:url(img/wash-rose.png) center/contain no-repeat;opacity:.9}
+  .center div{position:relative;max-width:380px}
+  .center p.hand{font-size:clamp(1.15rem,2.4vw,1.5rem)}
+  .center p.sub{margin-top:10px;font-size:.98rem;color:#3d3a37}
+  .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:46px}
+  .btn{display:inline-block;padding:12px 26px;border:1.3px solid var(--ink);border-radius:999px;text-decoration:none;font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:.95rem;transition:.2s}
+  .btn.full{background:var(--ink);color:#fff}
+  .btn:hover{transform:translateY(-2px)}
+
+  /* sections */
+  section{padding:70px 0}
+  .title{text-align:center;margin-bottom:46px;position:relative}
+  .title h2{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:2;position:relative}
+  .title p{color:var(--soft);max-width:34em;margin:10px auto 0;position:relative}
+  .title .wash{position:absolute;left:50%;top:-55px;width:360px;height:220px;transform:translateX(-50%);background-position:center;background-size:contain;background-repeat:no-repeat;opacity:.85}
+  .w-beige{background-image:url(img/wash-beige.png)}.w-rose{background-image:url(img/wash-rose.png)}
+  .w-vert{background-image:url(img/wash-vert.png)}.w-bleu{background-image:url(img/wash-bleu.png)}.w-jaune{background-image:url(img/wash-jaune.png)}
+
+  /* créations */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 28px}
+  .prod{text-align:center}
+  .prod .ph{aspect-ratio:375/480;overflow:hidden;border-radius:6px;background:#fff}
+  .prod .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .prod:hover .ph img{transform:scale(1.03)}
+  .prod .ph.art{display:flex;align-items:center;justify-content:center;position:relative}
+  .prod .ph.art .wash{position:absolute;inset:8%;background-position:center;background-size:contain;background-repeat:no-repeat;opacity:.8}
+  #catalog .ph.art{aspect-ratio:2/3}
+  .prod .ph.art img{position:relative;width:auto;height:46%;object-fit:contain}
+  .prod h3{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:1.12rem;margin:18px 0 8px;line-height:1.9}
+  .prod p{font-size:.93rem;color:var(--soft);max-width:26em;margin:0 auto}
+  .price{margin-top:8px;font-size:.9rem}
+  .price b{font-weight:600}
+.buy{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+  .buy a{padding:8px 16px;font-size:.82rem}
+  .soon{display:inline-block;margin-top:8px;font-family:'Playwrite FR Trad',cursive;font-weight:200;font-size:.8rem;color:#b06f62}
+
+
+  /* catalogue */
+  .cats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:-10px 0 14px}
+  .cats button,.subs button{border:1.2px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;font:500 .88rem 'Quicksand';color:var(--soft);padding:8px 18px;transition:.2s}
+  .cats button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .subs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:40px;min-height:36px}
+  .subs button{font-size:.8rem;padding:6px 14px}
+  .subs button.on{border-color:var(--ink);color:var(--ink)}
+  .prod .tag{font-size:.75rem;color:#b06f62;letter-spacing:.3px;margin-top:14px}
+  .prod .tag+h3{margin-top:4px}
+  .formats{font-size:.82rem;color:var(--soft);margin-top:6px}
+  a.prod{display:block;color:inherit;text-decoration:none}
+  a.prod .ph img{transition:transform .5s}
+  a.prod:hover .ph img{transform:scale(1.03)}
+  #catalog .ph:not(.art){aspect-ratio:2/3;overflow:hidden;background:#f3ede6}
+  #catalog .ph:not(.art) img{width:100%;height:100%;object-fit:cover;display:block}
+  .see{display:inline-block;margin-top:12px;font-size:.85rem;color:#b06f62;border-bottom:1px solid currentColor}
+  /* galerie */
+  .gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px}
+  .gallery img{width:100%;height:100%;object-fit:cover;border-radius:6px;aspect-ratio:1}
+
+  /* étapes */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;text-align:center}
+  .step img{height:96px;width:auto;margin:0 auto 14px;object-fit:contain}
+  .step h3{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:1.1rem;margin-bottom:6px}
+  .step p{font-size:.94rem;color:var(--soft);max-width:22em;margin:0 auto}
+
+  /* qui suis-je */
+  .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+  .about .pic{position:relative;display:flex;align-items:center;justify-content:center;min-height:380px}
+  .about .pic .wash{position:absolute;inset:0;background:url(img/wash-beige.png) center/contain no-repeat}
+  .about .pic img{position:relative;width:min(58%,230px)}
+  .about h2{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.7rem,3.4vw,2.3rem);margin-bottom:34px;line-height:1.9}
+  .about .hello{font-family:'Playwrite FR Trad',cursive;font-weight:200;color:#b06f62;margin-top:12px;margin-bottom:18px;line-height:2}
+  .about p{color:#3d3a37;margin-bottom:14px}
+  .about .sign{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:1.5rem;margin-top:34px;line-height:2}
+  .chips{display:flex;flex-wrap:wrap;gap:14px 18px;margin:22px 0 6px;line-height:2;font-family:'Playwrite FR Trad',cursive;font-weight:200;font-size:.82rem}
+  .chips span::before{content:'♡ ';color:var(--rose)}
+
+  /* faq */
+  .faq{max-width:740px;margin:0 auto}
+  details{border-bottom:1px solid var(--line);padding:18px 4px}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:600}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:'+';font-size:1.3rem;line-height:1;color:var(--rose)}
+  details[open] summary::after{content:'–'}
+  details p{color:var(--soft);margin-top:10px;font-size:.96rem}
+
+  /* fin */
+  .end{text-align:center;padding:60px 24px 70px;position:relative}
+  .end .deco{display:flex;justify-content:center;gap:30px;align-items:end;margin-bottom:26px}
+  .end .deco img{height:90px;width:auto}
+  .end h2{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:2}
+  .end p{color:var(--soft);margin:14px 0 28px}
+  footer{border-top:1px solid var(--line);padding:26px 0;font-size:.85rem;color:#8a857f}
+  footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+  footer .logo{font-size:1rem;color:var(--ink)}
+  footer .insta{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
+  footer .insta:hover{color:var(--ink)}
+
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .8s,transform .8s}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+  @media (max-width:860px){
+    .links a{display:none}
+    .poster{grid-template-columns:repeat(3,1fr);gap:16px 8px}
+    .center{grid-column:1 / -1;grid-row:auto;min-height:250px;order:-1;margin-bottom:10px}
+    .it img{height:62px}
+    .grid,.steps{grid-template-columns:1fr 1fr}
+    .about{grid-template-columns:1fr;gap:20px}
+    .about .pic{min-height:260px}
+    .gallery{grid-template-columns:1fr 1fr}.gallery img:first-child{grid-column:1 / -1}
+  }
+  @media (max-width:540px){
+    body{font-size:16px}
+    .grid,.steps{grid-template-columns:1fr}
+    .prod .ph{max-width:340px;margin:0 auto}
+    .poster .it:nth-child(n+11){display:none}
+    section{padding:60px 0}
+  }
+
+  /* ===== refonte 2026-12 : beige, marron, kaki ===== */
+  body{background:#fbf8f4}
+  header{background:rgba(251,248,244,.96)}
+  .btn{border-color:#6b5444;color:#6b5444}
+  .btn.full{background:#6b5444;border-color:#6b5444;color:#fff}
+  .cats button.on{background:#6b5444;border-color:#6b5444}
+  .menu{display:flex;gap:22px;align-items:center;font-size:.95rem}
+  .menu>a,.menu>button{border:0;background:none;font:inherit;color:#6b5444;text-decoration:none;cursor:pointer;padding:8px 0;display:flex;align-items:center;gap:5px;white-space:nowrap}
+  .menu>a:hover,.menu>button:hover{color:#2b2420}
+  .menu svg{width:11px;height:11px}
+  .drop{display:none;position:absolute;left:0;right:0;top:100%;background:#fbf8f4;border-top:1px solid #ece3d8;border-bottom:1px solid #ece3d8;box-shadow:0 18px 30px rgba(70,50,30,.10)}
+  .drop.open{display:block}
+  .drop .in{max-width:1080px;margin:0 auto;padding:24px;display:grid;gap:18px}
+  .drop.qui .in{grid-template-columns:repeat(8,1fr)}
+  .drop.qui a{text-align:center;text-decoration:none}
+  .drop.qui img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;margin-bottom:8px}
+  .drop.qui span{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:.8rem;line-height:1.6}
+  .drop.type .in{grid-template-columns:repeat(3,1fr)}
+  .drop.type button{display:flex;gap:14px;align-items:center;text-align:left;border:0;background:none;cursor:pointer;font:inherit;padding:6px;border-radius:10px}
+  .drop.type button:hover{background:#f2ebe2}
+  .drop.type img{width:60px;height:60px;object-fit:cover;border-radius:8px;flex:0 0 60px}
+  .drop.type b{display:block;font-weight:600;font-size:.95rem}
+  .drop.type small{display:block;font-size:.8rem;color:#6e5f54;line-height:1.4}
+  .burger{display:none;border:0;background:none;width:44px;height:44px;cursor:pointer}
+  .hero2{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:50px 0 40px;text-align:left}
+  .hero2 .txt{flex:1 1 420px;min-width:0}
+  .hero2 h1{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.8;color:#2b2420}
+  .hero2 .sub{margin:26px 0 30px;font-size:1.06rem;color:#5e5048;max-width:31em}
+  .hero2 .btns{justify-content:flex-start;margin-top:0}
+  .collage{flex:1 1 480px;min-width:0;position:relative;padding:26px 30px;background:url(img/wash-beige.png) center/contain no-repeat}
+  .collage .g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}
+  .collage .g img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;box-shadow:0 12px 26px rgba(80,60,40,.16)}
+  .collage .g img:first-child{grid-row:span 2;height:100%;aspect-ratio:auto}
+  .collage .d{position:absolute;width:80px}
+  .collage.solo{background:none;padding:0}.collage .hero-photo{display:block;width:100%;max-width:560px;margin:0 auto;border-radius:14px;box-shadow:0 16px 34px rgba(80,60,40,.18)}
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .tile{position:relative;display:block;border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:#efe6db;text-decoration:none;cursor:pointer;border:0;padding:0;font:inherit;text-align:left;width:100%}
+  .tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .tile:hover img{transform:scale(1.04)}
+  .tile .lab{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(251,248,244,.95);border-radius:10px;padding:12px 14px}
+  .tile .lab b{display:block;font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:1rem;line-height:1.7;color:#2b2420}
+  .tile .lab small{display:block;font-size:.78rem;line-height:1.45;color:#6e5f54}
+  .tile.on{outline:3px solid #6b5444;outline-offset:3px}
+  .who{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:-20px 0 30px}
+  .who span{background:#efe5d8;border-radius:999px;padding:8px 16px;font-size:.88rem;color:#4d3b2f}
+  .who button{border:0;background:none;cursor:pointer;font:inherit;font-size:.85rem;color:#a0523f;text-decoration:underline}
+  .news{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .news a{display:block;background:#fff;border-radius:12px;overflow:hidden;text-decoration:none}
+  .news img{width:100%;aspect-ratio:1;object-fit:cover}
+  .news div{padding:14px 16px 18px}
+  .news small{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#8a7462}
+  .news b{display:block;font-weight:600;font-size:.95rem;line-height:1.4;margin:6px 0 8px}
+  .news span{font-size:.9rem}
+  @media (max-width:860px){
+    .menu{display:none}.burger{display:block}
+    .menu.open{display:flex;flex-direction:column;align-items:flex-start;gap:4px;position:absolute;left:0;right:0;top:100%;background:#fbf8f4;padding:14px 24px 20px;border-bottom:1px solid #ece3d8}
+    .drop.qui .in{grid-template-columns:repeat(4,1fr)}.drop.type .in{grid-template-columns:1fr}
+    .tiles,.news{grid-template-columns:1fr 1fr}
+    .hero2{padding-top:24px;text-align:center}.hero2 .btns{justify-content:center}.hero2 .sub{margin-left:auto;margin-right:auto}
+    .collage .d{width:52px}
+  }
+  @media (max-width:540px){
+    .hero2 h1{font-size:1.75rem;line-height:1.9}
+    .hero2 .txt{flex-basis:100%}
+    .collage{flex-basis:100%;padding:18px 14px}
+    .collage .g{gap:8px}
+    .tiles{gap:12px}
+    .tile .lab{left:8px;right:8px;bottom:8px;padding:8px 10px}
+    .tile .lab b{font-size:.82rem;line-height:1.6}
+    .tile .lab small{display:none}
+    .news{gap:12px}
+    .drop.qui .in{grid-template-columns:repeat(4,1fr);gap:12px}
+    .collage .d:nth-of-type(1){left:0!important}.collage .d:nth-of-type(2),.collage .d:nth-of-type(3){right:0!important}
+  }
+  .enq{background:#ebe4d3;border-radius:18px;padding:36px 24px;margin:0 0 30px;text-align:center}
+  .enq .badge{display:inline-block;background:#7d7650;color:#fff;border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:600}
+  .enq h2{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.4rem,3vw,2rem);line-height:1.9;margin:12px 0 6px}
+  .enq .clue{max-width:34em;margin:0 auto 24px;color:#3d3a37}
+  .sus{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:720px;margin:0 auto 20px}
+  .sus button{border:0;border-radius:20px;padding:20px 10px 16px;cursor:pointer;font:600 1rem 'Quicksand';color:#2b2420}
+  .sus button img{height:100px;width:auto;margin:0 auto 10px;display:block;animation:wig 2.6s ease-in-out infinite}
+  .sus button.pick{outline:3px solid #6b5444}
+  @keyframes wig{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+  .enq .ans{max-width:720px;margin:0 auto;background:#fffdf8;border:2px dashed #b9ad8a;border-radius:16px;padding:16px 20px;font-weight:600}
+  @media (max-width:540px){.sus{gap:8px}.sus button img{height:64px}.enq{padding:26px 14px}}
+  .avis-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1040px;margin:0 auto}
+  .avis{background:#fffdf8;border:1.5px dashed #b9ad8a;border-radius:18px;padding:26px 26px 22px;position:relative}
+  .avis .st{color:#b8894f;letter-spacing:3px;font-size:1.05rem}
+  .avis blockquote{margin:12px 0 16px;font-size:1rem;line-height:1.7;color:#3d3a37}
+  .avis blockquote:before{content:"“";font-family:Georgia,serif;font-size:2.6rem;line-height:0;vertical-align:-.45em;color:#cdb596;margin-right:4px}
+  .avis,.avis *{text-align:left}
+  .avis .a-who{font-weight:600;font-size:.92rem;color:#6e5240;margin:0;padding:0}
+  .avis .a-what,.avis .tr{margin:0;padding:0}
+  .avis-grid{align-items:start}
+  .avis .a-what{font-size:.82rem;color:#8a857f;margin-top:2px}
+  .avis .tr{font-size:.75rem;color:#a8a29c;font-style:italic;margin-top:6px}
+  .avis-note{text-align:center;margin-top:26px;font-size:.95rem;color:#5e5a56}
+  .avis-note b{color:#b8894f;letter-spacing:2px}
+  .avis-note a{color:#6e5240;font-weight:600}
+  @media(max-width:900px){.avis-grid{grid-template-columns:1fr;max-width:560px}}
+
+  /* ===== la frise de la vie ===== */
+  .fz{overflow-x:auto;scrollbar-width:none;margin-top:-10px}
+  .fz::-webkit-scrollbar{display:none}
+  .fz-in{position:relative;width:1120px;height:266px;margin:0 auto}
+  .fz-in svg.l{position:absolute;inset:0;width:1120px;height:230px}
+  .fz-in button{position:absolute;width:140px;border:0;background:none;padding:0;cursor:pointer;font:500 1rem/1.3 'Quicksand';color:#2b2420;display:flex;flex-direction:column;align-items:center;gap:8px}
+  .fz-in button i{display:flex;align-items:center;justify-content:center;width:112px;height:112px;border-radius:50%;border:4px solid #dcc8ab;background:#efe5d8;transition:transform .25s,background .25s,border-color .25s}
+  .fz-in button i img{width:66px;height:66px;object-fit:contain}
+  .fz-in button:hover i{transform:translateY(-4px)}
+  .fz-in button.on{font-weight:600}
+  .fz-in button.on i{background:#fff;border-color:#5c4638}
+  .fz-in button:focus-visible{outline:none}
+  .fz-in button:focus-visible i{outline:3px solid #2b2420;outline-offset:-9px}
+  .fz-pan button:focus-visible,.fz-pan a:focus-visible,.fz-all a:focus-visible{outline:3px solid #2b2420;outline-offset:3px}
+  .fz-pan{background:#5c4638;color:#fff;margin-top:18px;padding:38px 0 34px}
+  .fz-h{max-width:1080px;margin:0 auto;padding:0 24px;display:flex;align-items:end;justify-content:space-between;gap:24px}
+  .fz-h h3{font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:clamp(1.3rem,2.8vw,1.75rem);line-height:1.7;padding-bottom:.6em}
+  #pourqui,#creations{scroll-margin-top:64px}
+  #pourqui h2{text-wrap:balance}
+  .fz-h p{color:#f1e4d2;max-width:36em;line-height:1.55}
+  .fz-n{display:flex;gap:10px;flex:none}
+  .fz-n button{width:46px;height:46px;border-radius:50%;border:1.5px solid #cdb596;background:none;color:#fff;font-size:1.3rem;line-height:1;cursor:pointer}
+  .fz-n button:hover{background:#6f5747}
+  .fz-r{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#a3876c transparent;padding:26px max(24px,calc((100vw - 1032px)/2)) 18px;scroll-padding-left:max(24px,calc((100vw - 1032px)/2))}
+  .fz-r a{flex:none;width:190px;scroll-snap-align:start;text-decoration:none;color:#fff;font-size:.95rem;line-height:1.35}
+  .fz-r img{width:190px;height:285px;object-fit:cover;border-radius:12px;background:#d6c4ae}
+  .fz-r b{display:block;font-weight:600;margin-top:10px}
+  .fz-r span{color:#ead2b0}
+  .fz-s{text-align:center;padding:6px 24px 0}
+  .fz-s button{min-height:46px;padding:0 24px;border-radius:999px;border:0;background:#ead2b0;color:#3b2a20;font:600 .95rem 'Quicksand';cursor:pointer}
+  .fz-all{text-align:center;padding:34px 24px 6px}
+  .fz-all a{display:inline-block;padding:13px 30px;border:1.4px solid #5c4638;border-radius:999px;text-decoration:none;color:#2b2420;font-weight:600;transition:.2s}
+  .fz-all a:hover{background:#5c4638;color:#fff}
+  .grid .gt{grid-column:1/-1;font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:1.35rem;line-height:1.8;padding:14px 0 .75em;border-bottom:1px solid #e0d2bf;color:#2b2420}
+  @media(max-width:700px){
+    #pourqui h2{font-size:1.45rem}
+    .fz-in{width:900px;height:222px}.fz-in svg.l{width:900px;height:200px}
+    .fz-in button{width:112px;font-size:.92rem}.fz-in button i{width:90px;height:90px}.fz-in button i img{width:52px;height:52px}
+    .fz-pan{padding:26px 0}.fz-n{display:none}.fz-r{gap:12px;padding-top:18px}.fz-r a{width:148px;font-size:.88rem}.fz-r img{width:148px;height:222px}
+    .grid.tout{grid-template-columns:1fr 1fr;gap:22px 14px}.grid.tout .prod>p:not(.tag),.grid.tout .see{display:none}.grid.tout h3{font-size:.95rem}.grid.tout .price{font-size:.8rem;line-height:1.4}
+  }
+  @media(min-width:900px){.grid.tout{grid-template-columns:repeat(4,1fr);gap:30px 20px}.grid.tout .prod>p:not(.tag){display:none}.grid.tout .gt{font-size:1.5rem}}
+  .murb{display:flex;align-items:center;gap:22px;background:#efe4d6;border-radius:14px;padding:16px 24px;margin:0 0 30px;text-decoration:none;color:#4d3b2f}.murb[hidden]{display:none}.murb>img{width:76px;border:5px solid #b58a5b}.murb>span:nth-child(2){flex:1}.murb b{display:block;font-weight:300;font-size:1.15rem;padding-bottom:.3em;color:#2b2420}
+  @media(max-width:700px){.murb{flex-wrap:wrap;gap:14px;padding:16px}.murb>span:nth-child(2){flex:1 1 180px}}
+  @media(prefers-reduced-motion:reduce){.fz-in button i{transition:none}}
+</style>
+<meta property="og:image" content="https://gribouillisdevie.fr/img/partage-gribouillis.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<div class="noel" style="background:#6e5442;color:#fff;text-align:center;font-size:14px;line-height:1.45;padding:9px 16px"><span data-fr="Vacances : les PDF à imprimer arrivent tout de suite après l'achat, parfait pour occuper les enfants." data-en="Holidays: printable PDFs arrive right after purchase, perfect to keep the kids busy.">Vacances : les PDF à imprimer arrivent tout de suite après l'achat, parfait pour occuper les enfants.</span> <a href="index.html#creations" style="color:#f4d9a8;font-weight:600;white-space:nowrap" data-fr="Voir les créations →" data-en="See the creations →">Voir les créations →</a></div>
+
+<header>
+  <div class="wrap nav" style="position:relative">
+    <button class="burger" aria-label="Menu" id="burger"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4d3b2f" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="logo" href="#top"><img src="img/logo.png?v=2" alt="gribouillis de vie" class="logo-img"></a>
+    <nav class="menu" id="menu">
+      <button data-drop="qui"><span data-fr="pour qui ?" data-en="who for?">pour qui ?</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <button data-drop="type"><span data-fr="nos créations" data-en="our creations">nos créations</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <a href="#creations" data-cat="coffrets" data-fr="lots" data-en="bundles">lots</a>
+      <a href="ma-boite.html" data-fr="ma boîte à souvenirs -10 %" data-en="my memory box -10%" style="font-weight:600">ma boîte à souvenirs -10 %</a>
+      <a href="#moi" data-fr="qui suis-je ?" data-en="about me">qui suis-je ?</a>
+      <a href="#faq" data-fr="questions" data-en="questions">questions</a>
+      <span class="lang"><button data-lang="fr" class="on">FR</button><button data-lang="en">EN</button></span>
+    </nav>
+  </div>
+  <div class="drop qui" id="drop-qui"><div class="in" id="drop-qui-in"></div></div>
+  <div class="drop type" id="drop-type"><div class="in" id="drop-type-in"></div></div>
+</header>
+
+<main id="top">
+  <div class="hero2 wrap">
+    <div class="txt">
+      <h1 data-fr="pour garder les précieux moments de la vie" data-en="to keep life's precious moments">pour garder les précieux moments de la vie</h1>
+      <p class="sub" data-fr="De la grossesse aux grands-parents : des affiches à dater, des cartes à photographier, des lettres à écrire et des jeux pour se parler. Des souvenirs qui se remplissent au fil des années." data-en="From pregnancy to grandparents: posters to date, cards to photograph, letters to write and games to really talk. Memories that fill up over the years.">De la grossesse aux grands-parents : des affiches à dater, des cartes à photographier, des lettres à écrire et des jeux pour se parler. Des souvenirs qui se remplissent au fil des années.</p>
+      <div class="btns">
+        <a class="btn full" href="#pourqui" data-fr="trouver un cadeau" data-en="find a gift">trouver un cadeau</a>
+        <a class="btn" href="#creations" data-fr="voir les créations" data-en="see the creations">voir les créations</a>
+      </div>
+    </div>
+    <div class="collage solo">
+      <img class="hero-photo" data-card-hero src="img/accueil-fr.jpg" alt="Affiche des premières fois, livre Tes premières fois, cartes étapes et lettres à ouvrir quand">
+    </div>
+  </div>
+
+  <!-- POUR QUI -->
+  <section id="pourqui" style="padding-bottom:20px">
+    <div class="wrap">
+      <div class="title reveal">
+        <div class="wash w-beige"></div>
+        <h2 data-fr="où en est votre histoire&nbsp;?" data-en="where are you in your story?">où en est votre histoire&nbsp;?</h2>
+        <p data-fr="Choisissez un moment de la vie, je vous montre ce qui va avec." data-en="Choose a moment of life, I'll show you what goes with it.">Choisissez un moment de la vie, je vous montre ce qui va avec.</p>
+      </div>
+    </div>
+    <div class="fz" id="fz"><div class="fz-in" id="fz-in"></div></div>
+    <div class="fz-pan" id="fz-pan" aria-live="polite"></div>
+    <div class="fz-all"><a href="#creations" id="fz-all"></a></div>
+    <div class="wrap">
+      <a href="ma-boite.html" class="cofban" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;background:#f2ebe2;border-radius:14px;padding:18px 22px;text-decoration:none;color:#4d3b2f"><span><b class="hand" style="font-size:1.1rem" data-fr="ma boîte à souvenirs" data-en="my memory box">ma boîte à souvenirs</b><br><span style="font-size:.9rem" data-fr="Dès 2 articles, 10 % de réduction sur toute la commande." data-en="From 2 items, 10% off the whole order.">Dès 2 articles, 10 % de réduction sur toute la commande.</span></span><span class="btn full" data-fr="remplir ma boîte" data-en="fill my box">remplir ma boîte</span></a>
+    </div>
+  </section>
+
+  <!-- NOUVEAUTÉS -->
+  <section style="background:#f2ebe2;margin-top:50px">
+    <div class="wrap">
+      <div class="title reveal" style="margin-bottom:34px"><h2 data-fr="les nouveautés" data-en="what's new">les nouveautés</h2></div>
+      <div class="news">
+        <a href="couple.html"><img src="img/cards/fr/couple.jpg?v=3" data-card="couple" alt="" loading="lazy"><div><small data-fr="affiches premières fois" data-en="first times posters">affiches premières fois</small><b data-fr="nos premières fois · affiche couple" data-en="our firsts · couple poster">nos premières fois · affiche couple</b><span data-fr="24 € · imprimée ou 10 € · PDF" data-en="€24 · printed or €10 · PDF">24 € · imprimée ou 10 € · PDF</span></div></a>
+        <a href="lettres-ouvrir-maman.html"><img src="img/cards/fr/lettres-ouvrir-maman.jpg?v=3" data-card="lettres-ouvrir-maman" alt="" loading="lazy"><div><small data-fr="lettres à écrire" data-en="letters to write">lettres à écrire</small><b data-fr="lettres à ouvrir quand… pour maman" data-en="open when letters for mom">lettres à ouvrir quand… pour maman</b><span data-fr="7,90 € · PDF" data-en="€7.90 · PDF">7,90 € · PDF</span></div></a>
+        <a href="jeu-toi-et-moi.html"><img src="img/cards/fr/jeu-toi-et-moi.jpg?v=3" data-card="jeu-toi-et-moi" alt="" loading="lazy"><div><small data-fr="jeux de questions" data-en="question games">jeux de questions</small><b data-fr="toi et moi · jeu pour couple" data-en="you and me · couples game">toi et moi · jeu pour couple</b><span data-fr="26,90 € · jeu imprimé" data-en="€26.90 · printed game">26,90 € · jeu imprimé</span></div></a>
+        <a href="enigmes-3-6-ans.html"><img src="img/cards/fr/enigmes-3-6-ans.jpg?v=3" data-card="enigmes-3-6-ans" alt="" loading="lazy"><div><small data-fr="livres d'énigmes" data-en="puzzle books">livres d'énigmes</small><b data-fr="51 enquêtes · 3-6 ans" data-en="51 mysteries · ages 3-6">51 enquêtes · 3-6 ans</b><span data-fr="6,00 € · PDF" data-en="€6.00 · PDF">6,00 € · PDF</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRÉATIONS -->
+  <section id="creations">
+    <div class="wrap">
+      <div class="title reveal">
+        <div class="wash w-beige"></div>
+        <h2 data-fr="mes créations" data-en="my creations">mes créations</h2>
+        <p data-fr="Chaque création est pensée et mise en page par moi, à partir d'illustrations douces choisies avec soin. En français ou en anglais." data-en="Every design is thought out and laid out by me, using carefully chosen soft illustrations. In French or in English.">Chaque création est pensée et mise en page par moi, à partir d'illustrations douces choisies avec soin. En français ou en anglais.</p>
+        <p class="soon" style="position:relative;display:block;margin-top:10px" data-fr="les commandes se font pour l'instant sur Etsy · bientôt directement ici" data-en="orders currently go through Etsy · soon directly here">les commandes se font pour l'instant sur Etsy · bientôt directement ici</p>
+      </div>
+
+      <div class="who" id="who"></div>
+      <div class="cats" id="cats"></div>
+      <div class="subs" id="subs"></div>
+      <div class="lots-note" id="lots-note" style="text-align:center;margin:0 auto 18px;max-width:640px;color:#6b5a4c;font-size:.95rem"></div>
+      <a href="mon-mur.html" class="murb" id="mur-home" hidden><img src="img/mur/couple_fr.jpg" alt=""><span><b class="hand" data-fr="voir l'affiche avec vos prénoms" data-en="see the poster with your names">voir l'affiche avec vos prénoms</b><span data-fr="Écrivez les prénoms et regardez l'affiche au mur, avant de choisir." data-en="Type the names and see the poster on the wall before you choose.">Écrivez les prénoms et regardez l'affiche au mur, avant de choisir.</span></span><span class="btn full" data-fr="essayer" data-en="try it">essayer</span></a>
+      <a href="jeu.html" class="murb" id="jeu-home" hidden><img src="img/frise/dino.png" alt="" style="border:0;width:70px"><span><b class="hand" data-fr="mène l'enquête, c'est offert" data-en="solve a mystery, it's free">mène l'enquête, c'est offert</b><span data-fr="Trois niveaux, de 3 à 12 ans, et un code cadeau à gagner." data-en="Three levels, ages 3 to 12, and a gift code to win.">Trois niveaux, de 3 à 12 ans, et un code cadeau à gagner.</span></span><span class="btn full" data-fr="jouer" data-en="play">jouer</span></a>
+      <div id="enq-home"></div>
+      <div class="grid" id="catalog"></div>
+    </div>
+  </section>
+
+  <!-- GALERIE -->
+  <section style="padding-top:10px">
+    <div class="wrap">
+      <div class="title reveal">
+        <div class="wash w-rose" style="opacity:.55"></div>
+        <h2 data-fr="chez vous" data-en="in your home">chez vous</h2>
+      </div>
+      <div class="gallery reveal">
+        <img src="img/mockup-3cadres.jpg" alt="Trois affiches dans une chambre d'enfant">
+        <img src="img/mockup-etagere.jpg" alt="Affiche encadrée sur une étagère">
+        <img src="img/box-irina.jpg" alt="Affiche dans son colis">
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENT ÇA MARCHE -->
+  <section id="comment">
+    <div class="wrap">
+      <div class="title reveal">
+        <div class="wash w-jaune" style="opacity:.6"></div>
+        <h2 data-fr="comment ça marche" data-en="how it works">comment ça marche</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><img src="img/i-abc.png" alt=""><h3 data-fr="1. je choisis" data-en="1. choose">1. je choisis</h3><p data-fr="La création, la langue (français ou anglais), en PDF ou en papier." data-en="The design, the language (French or English), PDF or paper.">La création, la langue (français ou anglais), en PDF ou en papier.</p></div>
+        <div class="step reveal"><img src="img/i-coeurs-bocal.png" alt=""><h3 data-fr="2. je personnalise" data-en="2. personalise">2. je personnalise</h3><p data-fr="J'indique le prénom de l'enfant au moment de la commande sur Etsy." data-en="Add the child's name when ordering on Etsy.">J'indique le prénom de l'enfant au moment de la commande sur Etsy.</p></div>
+        <div class="step reveal"><img src="img/i-poussette.png" alt=""><h3 data-fr="3. je reçois" data-en="3. receive">3. je reçois</h3><p data-fr="Le PDF à imprimer chez soi, ou la version papier livrée gratuitement en France." data-en="The PDF to print at home, or the paper version delivered free in France.">Le PDF à imprimer chez soi, ou la version papier livrée gratuitement en France.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUI SUIS-JE -->
+  <section id="moi">
+    <div class="wrap about">
+      <div class="pic reveal"><div class="wash"></div><img src="img/coeur-couple.png" alt=""></div>
+      <div class="reveal">
+        <h2 data-fr="qui suis-je ?" data-en="who am I?">qui suis-je ?</h2>
+        <p class="hello" data-fr="bonjour, moi c'est Stéphanie" data-en="hello, I'm Stéphanie">bonjour, moi c'est Stéphanie</p>
+        <p data-fr="Maman de trois enfants, j'ai toujours aimé garder une trace des moments qui comptent. Mais à chaque naissance, je cherchais en vain des créations douces et élégantes, qui me ressemblent." data-en="As a mum of three, I've always loved keeping a trace of the moments that matter. But with every birth, I searched in vain for soft, elegant designs that felt like me.">Maman de trois enfants, j'ai toujours aimé garder une trace des moments qui comptent. Mais à chaque naissance, je cherchais en vain des créations douces et élégantes, qui me ressemblent.</p>
+        <p data-fr="J'ai aussi remarqué que tout, ou presque, était pensé pour les bébés. Les plus grands, les mamans, les papas, les grands-parents étaient souvent oubliés. Pourtant, ils ont toute leur place dans l'histoire d'un enfant, et son arrivée change aussi leur vie." data-en="I also noticed that almost everything was made for babies. Older children, mums, dads and grandparents were often forgotten. Yet they all have their place in a child's story, and a new arrival changes their lives too.">J'ai aussi remarqué que tout, ou presque, était pensé pour les bébés. Les plus grands, les mamans, les papas, les grands-parents étaient souvent oubliés. Pourtant, ils ont toute leur place dans l'histoire d'un enfant, et son arrivée change aussi leur vie.</p>
+        <p data-fr="C'est de là qu'est né Gribouillis de vie : des affiches, des cartes et des lettres pensées pour toute la famille, et un livre qui accompagne toute l'enfance, de l'annonce de la grossesse jusqu'à la fin du CM2. Un livre que je n'ai jamais trouvé ailleurs." data-en="That's how Gribouillis de vie was born: posters, cards and letters designed for the whole family, and a book that follows all of childhood, from the pregnancy announcement to the end of primary school. A book I never found anywhere else.">C'est de là qu'est né Gribouillis de vie : des affiches, des cartes et des lettres pensées pour toute la famille, et un livre qui accompagne toute l'enfance, de l'annonce de la grossesse jusqu'à la fin du CM2. Un livre que je n'ai jamais trouvé ailleurs.</p>
+        <p data-fr="Chaque création est imaginée avec soin, pour que vos souvenirs soient beaux à regarder aujourd'hui, et précieux à relire demain." data-en="Every design is created with care, so your memories are lovely to look at today, and precious to read again tomorrow.">Chaque création est imaginée avec soin, pour que vos souvenirs soient beaux à regarder aujourd'hui, et précieux à relire demain.</p>
+        <p data-fr="Le nom ? Un clin d'œil à <b>Gribouille</b>, l'un de mes chats, et à mon écriture, qui ressemble un peu à des gribouillis." data-en="The name? A nod to <b>Gribouille</b>, one of my cats, and to my handwriting, which looks a bit like scribbles (“gribouillis” in French).">Le nom ? Un clin d'œil à <b>Gribouille</b>, l'un de mes chats, et à mon écriture, qui ressemble un peu à des gribouillis.</p>
+        <div class="chips">
+          <span data-fr="designs originaux" data-en="original designs">designs originaux</span>
+          <span data-fr="petite boutique française" data-en="small French shop">petite boutique française</span>
+          <span data-fr="pour toute la famille" data-en="for the whole family">pour toute la famille</span>
+          <span data-fr="français ou anglais" data-en="French or English">français ou anglais</span>
+        </div>
+        <p class="sign">Stéphanie</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="title reveal">
+        <div class="wash w-bleu" style="opacity:.55"></div>
+        <h2 data-fr="vos questions" data-en="your questions">vos questions</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary data-fr="Quelle est la différence entre le PDF et l'affiche papier ?" data-en="What's the difference between the PDF and the paper poster?">Quelle est la différence entre le PDF et l'affiche papier ?</summary><p data-fr="Le PDF (10 €) est un fichier que vous imprimez vous-même, chez vous ou chez un imprimeur. L'affiche papier (24 €) est imprimée par mes soins et vous est envoyée, livraison offerte en France." data-en="The PDF (€10) is a file you print yourself, at home or at a print shop. The paper poster (€24) is printed by me and sent to you, free delivery in France.">Le PDF (10 €) est un fichier que vous imprimez vous-même, chez vous ou chez un imprimeur. L'affiche papier (24 €) est imprimée par mes soins et vous est envoyée, livraison offerte en France.</p></details>
+        <details><summary data-fr="Existe-t-il une version en anglais ?" data-en="Is there an English version?">Existe-t-il une version en anglais ?</summary><p data-fr="Oui. Chaque création existe en français et en anglais : vous recevez uniquement la langue choisie." data-en="Yes. Every design exists in French and in English: you only receive the language you choose.">Oui. Chaque création existe en français et en anglais : vous recevez uniquement la langue choisie.</p></details>
+        <details><summary data-fr="C'est adapté pour une fille et pour un garçon ?" data-en="Is it suitable for a girl and a boy?">C'est adapté pour une fille et pour un garçon ?</summary><p data-fr="Oui, les designs conviennent à tous les enfants et se personnalisent avec le prénom." data-en="Yes, the designs suit every child and are personalised with the name.">Oui, les designs conviennent à tous les enfants et se personnalisent avec le prénom.</p></details>
+        <details><summary data-fr="Comment commander ?" data-en="How do I order?">Comment commander ?</summary><p data-fr="Toutes les commandes se font sur ma boutique Etsy, en toute sécurité. Vous choisissez le format et la langue, puis vous indiquez le prénom." data-en="All orders go through my Etsy shop, safely. Choose the format and the language, then add the name.">Toutes les commandes se font sur ma boutique Etsy, en toute sécurité. Vous choisissez le format et la langue, puis vous indiquez le prénom.</p></details>
+        <details><summary data-fr="C'est une bonne idée de cadeau de naissance ?" data-en="Is it a good birth gift?">C'est une bonne idée de cadeau de naissance ?</summary><p data-fr="C'est même l'idée de départ : un cadeau original, utile pendant des années, qui devient un vrai souvenir de famille." data-en="That's the whole idea: an original gift, useful for years, that becomes a real family keepsake.">C'est même l'idée de départ : un cadeau original, utile pendant des années, qui devient un vrai souvenir de famille.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS -->
+  <section id="avis" style="background:#f2ebe2">
+    <div class="wrap">
+      <div class="title reveal">
+        <div class="wash w-beige" style="opacity:.6"></div>
+        <h2 data-fr="ce qu'en disent mes clientes" data-en="what my customers say">ce qu'en disent mes clientes</h2>
+      </div>
+      <div class="avis-grid reveal">
+        <div class="avis">
+          <div class="st" aria-label="5 étoiles sur 5">★★★★★</div>
+          <blockquote data-fr="Très belles affiches (et j'ai reçu deux cartes en cadeau, aussi très belles). Stéphanie est très réactive, elle a tout de suite vérifier ce que j'avais commandé (si l'anglais n'était pas une erreur), a pris le temps d'écrire pour me tenir au courant. et je suis très contente de ce cadeau que je vais pouvoir faire à Noël." data-en="Very beautiful posters (and I received two cards as a gift, also very beautiful). Stéphanie is very responsive: she checked my order right away (whether the English wasn't a mistake) and took the time to write to keep me updated. I'm very happy with this gift I'll be giving for Christmas.">Très belles affiches (et j'ai reçu deux cartes en cadeau, aussi très belles). Stéphanie est très réactive, elle a tout de suite vérifier ce que j'avais commandé (si l'anglais n'était pas une erreur), a pris le temps d'écrire pour me tenir au courant. et je suis très contente de ce cadeau que je vais pouvoir faire à Noël.</blockquote>
+          <div class="a-who" data-fr="Mélanie · décembre 2026" data-en="Mélanie · December 2026">Mélanie · décembre 2026</div>
+          <div class="a-what" data-fr="affiche grossesse personnalisée" data-en="personalised pregnancy poster">affiche grossesse personnalisée</div>
+          <div class="tr" data-fr="" data-en="translated from French"></div>
+        </div>
+        <div class="avis">
+          <div class="st" aria-label="5 étoiles sur 5">★★★★★</div>
+          <blockquote data-fr="Je suis très contente de l'affiche qui correspond à mes attentes et qui est très jolie !" data-en="I'm very happy with the poster, it's just what I expected and it's very pretty!">Je suis très contente de l'affiche qui correspond à mes attentes et qui est très jolie !</blockquote>
+          <div class="a-who" data-fr="Acheteuse Etsy · juin 2026" data-en="Etsy buyer · June 2026">Acheteuse Etsy · juin 2026</div>
+          <div class="a-what" data-fr="affiche « mes premières fois » bébé musulman" data-en="“my first moments” poster, Muslim baby">affiche « mes premières fois » bébé musulman</div>
+          <div class="tr" data-fr="" data-en="translated from French"></div>
+        </div>
+        <div class="avis">
+          <div class="st" aria-label="5 étoiles sur 5">★★★★★</div>
+          <blockquote data-fr="Super produit ! Cela peut faire un cadeau parfait pour différentes occasions. Tout est de grande qualité et le contact avec le vendeur super. J'adore" data-en="Great product! It can make a perfect gift for many occasions. Everything is high quality and the contact with the seller is great. I love it">Super produit ! Cela peut faire un cadeau parfait pour différentes occasions. Tout est de grande qualité et le contact avec le vendeur super. J'adore</blockquote>
+          <div class="a-who" data-fr="Vanessa · mars 2025" data-en="Vanessa · March 2025">Vanessa · mars 2025</div>
+          <div class="a-what" data-fr="affiche « mes premières fois » bébé" data-en="“my first moments” baby poster">affiche « mes premières fois » bébé</div>
+          <div class="tr" data-fr="" data-en="translated from French"></div>
+        </div>
+      </div>
+      <p class="avis-note reveal"><b>★★★★★</b> <span data-fr="5/5 sur Etsy ·" data-en="5/5 on Etsy ·">5/5 sur Etsy ·</span> <a href="https://www.etsy.com/shop/LesGribouillisDeVie#reviews" target="_blank" rel="noopener" data-fr="voir tous les avis" data-en="see all reviews">voir tous les avis</a></p>
+    </div>
+  </section>
+
+  <!-- FIN -->
+  <div class="end wrap reveal">
+    <div class="deco"><img src="img/i-ballons-coeurs.png" alt=""><img src="img/i-maman.png" alt=""><img src="img/i-ballons.png" alt=""></div>
+    <h2 data-fr="gardez une trace des précieux moments" data-en="keep a trace of the precious moments">gardez une trace des précieux moments</h2>
+    <p data-fr="Toutes mes créations sont sur Etsy." data-en="All my creations are on Etsy.">Toutes mes créations sont sur Etsy.</p>
+    <a class="btn full" href="https://www.etsy.com/shop/LesGribouillisDeVie" target="_blank" rel="noopener" data-fr="aller sur la boutique" data-en="go to the shop">aller sur la boutique</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="logo">gribouillis de vie</span>
+    <span data-fr="Créations originales · France" data-en="Original designs · France">Créations originales · France</span>
+    <a class="insta" href="https://www.instagram.com/gribouillisdevie/" target="_blank" rel="noopener">Instagram · @gribouillisdevie</a>
+    <a class="insta" href="confidentialite.html" data-fr="Confidentialité" data-en="Privacy">Confidentialité</a>
+  </div>
+</footer>
+
+<script src="etsy-data.js?v=19"></script>
+<script src="catalog.js?v=36"></script>
+<script>
+  let curCat='affiches',curSub=null;
+  function renderCatalog(){
+    const en=document.documentElement.lang==='en', t=o=>en?o.en:o.fr;
+    const W0=typeof curWho!=='undefined'&&curWho;
+    document.getElementById('cats').innerHTML=[{id:'all',fr:'tout',en:'all'},...CATS].map(c=>`<button data-c="${c.id}" class="${!W0&&c.id===curCat?'on':''}">${t(c)}</button>`).join('');
+    const cat=CATS.find(c=>c.id===curCat)||{};
+    document.getElementById('subs').innerHTML=(!W0&&cat.subs)?[{id:null,fr:'tout',en:'all'},...cat.subs].map(s=>`<button data-s="${s.id}" class="${s.id===curSub?'on':''}">${t(s)}</button>`).join(''):'';
+    const W=typeof curWho!=='undefined'&&curWho?WHO.find(w=>w.id===curWho):null;
+    const showEnq=(!W&&curCat==='enigmes')||(W&&W.id==='enigmes');
+    document.getElementById('mur-home').hidden=!(!W&&curCat==='affiches');document.getElementById('jeu-home').hidden=!showEnq;
+    document.getElementById('enq-home').innerHTML=false?`<section class="enq"><span class="badge">${en?'mini mystery to solve':'mini-enquête à résoudre'}</span><h2>${en?'who ate the last cookie?':'qui a mangé le dernier biscuit ?'}</h2><p class="clue">${en?"Inspector Gribouille's clue: the culprit has crumbs on <b>all of its arms</b>… and it has lots of them! Tap the suspect.":"Indice d'Inspecteur Gribouille : le coupable a des miettes sur <b>tous ses bras</b>… et il en a beaucoup ! Clique sur le suspect."}</p><div class="sus"><button data-s="ok" style="background:#dfe0cb"><img src="img/i-poulpe.png" alt=""><span>${en?'the octopus':'le poulpe'}</span></button><button data-s="no" style="background:#efe2cc"><img src="img/i-lune.png" alt=""><span>${en?'the moon':'la lune'}</span></button><button data-s="no" style="background:#f3e4d6"><img src="img/i-soleil.png" alt=""><span>${en?'the sun':'le soleil'}</span></button></div><p class="ans" id="enq-ans">${en?'So, inspector? Who is the culprit?':'Alors, inspecteur ? Qui est le coupable ?'}</p></section>`:'';
+    const inCat=p=>curCat==='fetes'?(p.cat==='fetes'||!!p.fete)&&(!curSub||p.sub===curSub||p.fete===curSub):p.cat===curCat&&(!curSub||p.sub===curSub);
+    const fk=p=>p.cat==='fetes'?p.sub:p.fete, FS=CATS.find(c=>c.id==='fetes').subs;
+    const tout=!W&&curCat==='all';
+    let list=W?P.filter(p=>W.s.includes(p.slug)):tout?CATS.flatMap(c=>P.filter(p=>p.cat===c.id)):P.filter(inCat);
+    document.getElementById('catalog').classList.toggle('tout',tout);
+    if(!W&&curCat==='fetes')list=list.slice().sort((x,y)=>FS.findIndex(f=>f.id===fk(x))-FS.findIndex(f=>f.id===fk(y)));
+    document.getElementById('lots-note').innerHTML=(!W&&curCat==='lots')?(en?`<p>These bundles are ready-made on Etsy. Want to choose for yourself? <a href="ma-boite.html">Fill your own memory box</a>: 10% off from 2 items.</p>`:`<p>Ces lots sont déjà prêts sur Etsy. Vous préférez choisir vous-même ? <a href="ma-boite.html">Remplissez votre boîte à souvenirs</a> : -10 % dès 2 articles.</p>`):'';
+    document.getElementById('catalog').innerHTML=list.map((p,k)=>{
+      const fv=!W&&curCat==='fetes', c=fv?CATS.find(x=>x.id==='fetes'):CATS.find(x=>x.id===p.cat), s=fv?FS.find(f=>f.id===fk(p)):c.subs&&c.subs.find(x=>x.id===p.sub);
+      const lettre=(p.cat==='lettres'||p.lettre), d=window.ETSY&&ETSY[(en&&p.pen)?p.pen:p.papier];
+      const ph=`<div class="ph"><img src="img/cards/${en?"en":"fr"}/${p.slug}.jpg?v=3" alt="${t(p)}" loading="lazy"></div>`;
+      return `${tout&&(!k||list[k-1].cat!==p.cat)?`<h3 class="gt">${t(c)}</h3>`:''}<a class="prod in" href="${p.slug}.html">${ph}
+        <p class="tag">${t(c)}${s?' · '+t(s):''}</p><h3>${t(p)}</h3><p>${en?p.den:p.dfr}</p>
+        <div class="price">${p.amz?(p.amzfr&&!en?`<b>${p.prix} €</b> livre relié · sur Amazon`:en?(p.amzus?`<b>$${p.paus}</b> hardcover book · on Amazon`:`<b>€${p.prix}</b> hardcover book · soon on Amazon`):`<b>${p.prix} €</b> livre relié · bientôt sur Amazon`):p.pl?(en?`<b>€${p.prix}</b> shipped to you`:`<b>${p.prix} €</b> envoyé chez vous`):p.q?(en?`<b>€${p.prix}</b> shipped to you${p.pq?` · <b>€${p.pq}</b> PDF to print`:''}`:`<b>${p.prix} €</b> envoyé chez vous${p.pq?` · <b>${p.pq} €</b> PDF à imprimer`:''}`):p.imp?(en?`<b>€${p.pimp}</b> shipped to you · <b>€${p.prix}</b> PDF to print`:`<b>${p.pimp} €</b> envoyées chez vous · <b>${p.prix} €</b> PDF à imprimer`):p.livre?(en?`<b>€${p.prix}</b> PDF to print`:`<b>${p.prix} €</b> PDF à imprimer`):lettre?(en?`<b>€${p.pp}</b> shipped to you · <b>€${p.pd}</b> PDF to print`:`<b>${p.pp} €</b> envoyées chez vous · <b>${p.pd} €</b> PDF à imprimer`):(en?'<b>€24</b> shipped to you · <b>€10</b> PDF to print':'<b>24 €</b> envoyée chez vous · <b>10 €</b> PDF à imprimer')}</div>
+        <span class="see">${en?'see the product':'voir le produit'} →</span></a>`}).join('');
+  }
+  document.getElementById('enq-home').addEventListener('click',function(e){var b=e.target.closest('.sus button');if(!b)return;document.querySelectorAll('#enq-home .sus button').forEach(function(x){x.classList.toggle('pick',x===b)});var en=document.documentElement.lang==='en',a=document.getElementById('enq-ans');a.textContent=b.dataset.s==='ok'?(en?'Well done, inspector! Eight arms, eight times more crumbs. The books are full of mysteries like this one.':'Bravo, inspecteur ! Huit bras, huit fois plus de miettes. Les livres contiennent plein d\'autres enquêtes comme celle-ci.'):(en?'Not at all! Look closely: who has the most arms?':'Pas du tout ! Regarde bien : qui a le plus de bras ?')});
+  document.getElementById('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;curCat=b.dataset.c;curSub=null;if(typeof curWho!=='undefined'){curWho=null;renderWho()}renderCatalog()});
+  document.getElementById('subs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;curSub=b.dataset.s==='null'?null:b.dataset.s;renderCatalog()});
+
+  // ===== pour qui ? =====
+  const WHO=[
+    {id:'couple',ic:'img/frise/coeur.png',fr:'le couple',en:'the couple',tfr:'tout commence à deux',ten:'it all starts with two',dfr:'La rencontre, le premier baiser, les fous rires. Avant bébé, il y a vous.',den:'The meeting, the first kiss, the giggles. Before baby, there is you.',img:'img/affiches/couple/fr-02-salon.jpg',s:['couple','jeu-toi-et-moi','lettres-couple','lot-saint-valentin','city-world-trip']},
+    {id:'grossesse',ic:'img/i-test.png',fr:'la grossesse',en:'pregnancy',tfr:'neuf mois à deux cœurs',ten:'nine months, two hearts',dfr:'Le test, l’annonce à la famille, les petits coups dans le ventre.',den:'The test, telling the family, the little kicks.',img:'img/scenes/scene-grossesse-femme-enceinte.jpg',s:['grossesse','cartes-grossesse','jeu-en-attendant-toi','cartes-annonce','livre-premieres-fois','kit-baby-shower','lot-grossesse-complete','lot-future-maman']},
+    {id:'bebe',ic:'img/i-poussette.png',fr:'bébé',en:'baby',tfr:'te voilà enfin',ten:'here you are at last',dfr:'Le premier bain, le premier sourire. Tout va si vite, alors on note tout.',den:'The first bath, the first smile. It all goes so fast, so we write it all down.',img:'img/scenes/scene-bebe-papa-et-fille-accrochent.jpg',s:['bebe','cartes-bebe','livre-premieres-fois','cartes-grandit','bebe-chretien','bebe-juif','bebe-musulman','fruits-legumes','lot-naissance']},
+    {id:'parents',ic:'img/i-biberon.png',fr:'maman & papa',en:'mum & dad',tfr:'on devient parents aussi',ten:'we become parents too',dfr:'Les nuits courtes, les doutes et tout cet amour. Votre histoire compte autant que la sienne.',den:'The short nights, the doubts and all that love. Your story matters as much as theirs.',img:'img/scenes/scene-papa-et-son-fils-devant-le-cadre.jpg',s:['maman','papa','jeu-nous-jeunes-parents','cartes-maman','cartes-papa','lettres-ouvrir-maman','lettres-ouvrir-papa','tout-sur-maman','tout-sur-papa','lot-lettres-maman-papa','lot-jeunes-parents']},
+    {id:'enfants',ic:'img/i-abc.png',fr:'il grandit',en:'growing up',tfr:'déjà si grand',ten:'already so big',dfr:'L’école, les bêtises, les bougies soufflées. Et des réponses qu’on voudrait garder toute la vie.',den:'School, mischief, candles blown out. And answers you want to keep for life.',img:'img/scenes/scene-grand-garcon-et-maman.jpg',s:['grand','interview-anniversaire','jeu-dis-moi-tout-petit','jeu-dis-moi-tout-grand','betises','cartes-grand','cartes-betises','lettres-plus-tard','lettres-souvenirs','coffret-enfance','lot-enfance','cartes-collection-complete','calendrier-ramadan']},
+    {id:'enigmes',ic:'img/frise/dino.png',fr:'jouer ensemble',en:'playing together',tfr:'à toi de mener l’enquête',ten:'your turn to investigate',dfr:'Les enquêtes d’Inspecteur Gribouille et les chasses au trésor, de 3 à 12 ans.',den:'Inspector Gribouille’s mysteries and scavenger hunts, ages 3 to 12.',img:'img/livres/3-6ans_1.jpg',s:['enigmes-3-6-ans','enigmes-7-10-ans','enigmes-mystere-au-parc','chasse-tresor-dinosaures','chasse-tresor-pirates','chasse-tresor-princesses-fees','chasse-tresor-safari','chasse-tresor-sirenes-ocean','chasse-paques','chasses-au-tresor-lot']},
+    {id:'mamie',ic:'img/frise/fauteuil.png',fr:'mamie & papi',en:'grandma & grandpa',tfr:'et l’histoire continue',ten:'and the story goes on',dfr:'Les gâteaux du mercredi, les bras grands ouverts et tout ce qu’ils ont à raconter.',den:'The home-made cakes, the open arms and all the stories they have to tell.',img:'img/scenes/scene-mamie-noel-grands-parents-cadeau.jpg',s:['mamie-papi','jeu-raconte-moi','lettres-souvenirs','lettres-proches']},
+    {id:'aussi',ic:'img/frise/patte.png',fr:'ceux qu’on aime',en:'those we love',tfr:'la famille, c’est tout ça',ten:'family is all of this',dfr:'Le chien, le chat, les amis, les voyages. Tous ceux et tout ce qui compte.',den:'The dog, the cat, friends, travels. Everyone and everything that matters.',img:'img/scenes/decor-city-trip-bureau.jpg',s:['chien-chat','lettres-proches','lettres-reconfort','coffret-lettres','city-world-trip']}
+  ];
+  // un nouveau produit pas encore rangé apparaît quand même, dans « ceux qu'on aime »
+  P.forEach(p=>{if(!WHO.some(w=>w.s.includes(p.slug)))WHO[WHO.length-1].s.push(p.slug)});
+  let pas='couple';
+  const nb=x=>parseFloat(String(x).replace(',','.'));
+  function des(p){const en=lang(),l=(p.cat==='lettres'||p.lettre);
+    if(p.amz)return en?(p.paus?'$'+p.paus+' · Amazon':'€'+nb(p.prix).toFixed(2)):p.prix+' € · Amazon';
+    const v=[p.prix,p.pimp,p.pq,...(l?[p.pp,p.pd]:[])].filter(Boolean),a=v.length?v:['24,00','10,00'],m=a.reduce((x,y)=>nb(y)<nb(x)?y:x);
+    const u=new Set(a).size>1;return en?(u?'from ':'')+'€'+nb(m).toFixed(2):(u?'dès ':'')+m+' €'}
+  function renderFrise(){
+    const en=lang(),t=o=>en?o.en:o.fr,m=innerWidth<=700,W=m?900:1120,c=W/WHO.length,h=m?45:56,lo=m?50:62;
+    let d='M0 '+(lo+30),px=0,py=lo+30;WHO.forEach((w,i)=>{const x=c*(i+.5),y=(i%2?lo:0)+h+6;d+=`C${(px+x)/2} ${py} ${(px+x)/2} ${y} ${x} ${y}`;px=x;py=y});d+=`C${(px+W)/2} ${py} ${(px+W)/2} ${h} ${W} ${h}`;
+    document.getElementById('fz-in').innerHTML=`<svg class="l" viewBox="0 0 ${W} ${m?200:230}" aria-hidden="true"><path d="${d}" fill="none" stroke="#a87a4c" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 13"/></svg>`+WHO.map((w,i)=>`<button data-p="${w.id}" class="${w.id===pas?'on':''}" aria-pressed="${w.id===pas}" style="left:${c*i}px;width:${c}px;top:${(i%2?lo:0)+6}px"><i><img src="${w.ic}" alt=""></i>${t(w)}</button>`).join('');
+    const i=WHO.findIndex(w=>w.id===pas),w=WHO[i],L=w.s.map(x=>P.find(p=>p.slug===x)).filter(Boolean),sv=WHO[(i+1)%WHO.length];
+    document.getElementById('fz-pan').innerHTML=`<div class="fz-h"><div><h3>${en?w.ten:w.tfr}</h3><p>${en?w.den:w.dfr}</p></div><div class="fz-n"><button data-d="-1" aria-label="${en?'previous products':'produits précédents'}">‹</button><button data-d="1" aria-label="${en?'next products':'produits suivants'}">›</button></div></div>
+      <div class="fz-r" id="fz-r">${L.map(p=>`<a href="${p.slug}.html"><img src="img/cards/${en?'en':'fr'}/${p.slug}.jpg?v=3" alt="" loading="lazy"><b>${t(p)}</b><span>${des(p)}</span></a>`).join('')}</div>
+      <div class="fz-s"><button data-p="${sv.id}">${en?'and then?':'et après ?'} ${t(sv)} →</button></div>`;
+    document.getElementById('fz-all').textContent=en?`see all ${P.length} products at once`:`voir les ${P.length} produits d'un coup`;
+    const r=document.getElementById('fz-r');document.querySelector('.fz-n').style.visibility=r.scrollWidth>r.clientWidth+4?'':'hidden';
+  }
+  function pickPas(id,go){pas=id;renderFrise();const f=document.getElementById('fz'),b=f.querySelector('.on');f.scrollTo({left:b.offsetLeft-(f.clientWidth-b.offsetWidth)/2,behavior:'smooth'});if(go)document.getElementById('pourqui').scrollIntoView({behavior:'smooth'});else if(document.activeElement===document.body)b.focus({preventScroll:true})}
+  WHO.forEach(w=>{if(w.img.indexOf('ETSY:')===0){const p=w.img.slice(5).split('/');w.img='https://i.etsystatic.com/55991679/r/il/'+p[0]+'/'+p[1]+'/il_794xN.'+p[1]+'_'+p[2]+'.jpg'}});
+  const TYPES=[
+    {cat:'affiches',img:'https://i.etsystatic.com/55991679/r/il/ec241b/9098709307/il_794xN.9098709307_atoq.jpg',dfr:'premières fois, à dater, voyage',den:'first times, to date, travel'},
+    {cat:'cartes',img:'img/cartes/fr/grossesse_1.jpg',dfr:'à photographier, avec l’anecdote au dos',den:'to photograph, with the story on the back'},
+    {cat:'lettres',img:'https://i.etsystatic.com/55991679/r/il/a03f22/8992780672/il_794xN.8992780672_14aa.jpg',dfr:'à écrire, à ouvrir quand…',den:'to write, open when…'},
+    {cat:'souvenirs',img:'https://i.etsystatic.com/55991679/r/il/b239b6/9044747147/il_794xN.9044747147_l519.jpg',dfr:'jeux de questions, livrets, livre souvenir',den:'question games, booklets, memory book'},
+    {cat:'enigmes',img:'img/livres/3-6ans_1.jpg',dfr:'Inspecteur Gribouille, chasses au trésor',den:'Inspector Gribouille, scavenger hunts'},
+    {cat:'fetes',img:'img/livrets/maman_1.jpg?v=3',dfr:'baby shower, Saint-Valentin, Pâques, Ramadan…',den:'baby shower, Valentine’s, Easter, Ramadan…'},
+    {cat:'lots',img:'img/lots/nouveaux/lp_fr_1.jpg',dfr:'des lots tout prêts, à prix réduit',den:'ready-made bundles, at a lower price'}
+  ];
+  let curWho=null;
+  function lang(){return document.documentElement.lang==='en'}
+  function renderWho(){
+    const en=lang(),t=o=>en?o.en:o.fr;
+    renderFrise();
+    document.getElementById('drop-qui-in').innerHTML=WHO.map(w=>`<a href="#pourqui" data-w="${w.id}"><img src="${w.img}" alt="" loading="lazy"><span>${t(w)}</span></a>`).join('');
+    document.getElementById('drop-type-in').innerHTML=TYPES.map(x=>{const c=CATS.find(c=>c.id===x.cat);return `<button data-c="${x.cat}"><img src="${x.img}" alt="" loading="lazy"><span><b>${t(c)}</b><small>${en?x.den:x.dfr}</small></span></button>`}).join('');
+    const w=WHO.find(w=>w.id===curWho);
+    document.getElementById('who').innerHTML=w?`<span>${en?'for':'pour'} : ${t(w)}</span><button data-clear="1">${en?'clear':'retirer ce filtre'}</button>`:'';
+  }
+  function pickWho(id){curWho=id;curSub=null;renderWho();renderCatalog();closeDrops();document.getElementById('creations').scrollIntoView({behavior:'smooth'})}
+  function pickCat(id){curWho=null;curCat=id;curSub=null;renderWho();renderCatalog();closeDrops();document.getElementById('creations').scrollIntoView({behavior:'smooth'})}
+  function closeDrops(){document.querySelectorAll('.drop').forEach(d=>d.classList.remove('open'));document.getElementById('menu').classList.remove('open')}
+  document.getElementById('fz-in').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)pickPas(b.dataset.p)});
+  document.getElementById('fz-pan').addEventListener('click',e=>{const b=e.target.closest('[data-p]'),d=e.target.closest('[data-d]');if(b)pickPas(b.dataset.p);else if(d)document.getElementById('fz-r').scrollBy({left:d.dataset.d*innerWidth*.6,behavior:'smooth'})});
+  document.getElementById('fz-all').addEventListener('click',e=>{e.preventDefault();pickCat('all')});
+  addEventListener('resize',(()=>{let m=innerWidth<=700;return()=>{if(m!==(innerWidth<=700)){m=!m;renderFrise()}}})());
+  document.getElementById('drop-qui').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(b){e.preventDefault();closeDrops();pickPas(b.dataset.w,1)}});
+  document.getElementById('drop-type').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)pickCat(b.dataset.c)});
+  document.getElementById('who').addEventListener('click',e=>{if(e.target.closest('[data-clear]')){curWho=null;renderWho();renderCatalog()}});
+  document.querySelectorAll('[data-drop]').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById('drop-'+b.dataset.drop),o=d.classList.contains('open');closeDrops();if(!o)d.classList.add('open')}));
+  document.getElementById('burger').addEventListener('click',()=>{const m=document.getElementById('menu');const o=m.classList.contains('open');closeDrops();if(!o)m.classList.add('open')});
+  document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>closeDrops()));
+  document.querySelector('[data-cat="coffrets"]').addEventListener('click',e=>{e.preventDefault();pickCat('lots')});
+  document.addEventListener('click',e=>{if(!e.target.closest('header'))closeDrops()});
+  renderWho();
+  renderCatalog();
+  function setLang(l){
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-fr]').forEach(el=>{const t=el.getAttribute('data-'+l); if(t!==null) el.innerHTML=t;});
+    document.querySelectorAll('img[data-card]').forEach(i=>i.src='img/cards/'+l+'/'+i.dataset.card+'.jpg?v=3');document.querySelectorAll('img[data-card-hero]').forEach(i=>i.src='img/accueil-'+l+'.jpg?v=3');
+    document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
+    try{localStorage.setItem('gdv-lang',l)}catch(e){}
+    renderWho();renderCatalog();
+  }
+  document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+  try{var qp=new URLSearchParams(location.search).get('lang');if(qp==='en'||qp==='fr')setLang(qp);else if(localStorage.getItem('gdv-lang')==='en') setLang('en')}catch(e){}
+  const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1}):null;
+  document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
+</script>
+<script src="bulle.js?v=6" defer></script>
+</body>
+</html>
