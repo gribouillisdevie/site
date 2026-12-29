@@ -274,8 +274,6 @@
 .ca{flex:none;position:relative;border:clamp(6px,.62vw,10px) solid var(--c);background:#fff;box-shadow:0 10px 22px rgba(70,45,25,.28);container-type:inline-size;pointer-events:none}
 .ca img{display:block;width:100%}
 .ca .tx{position:absolute;left:0;right:0;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Playwrite FR Trad',cursive;font-weight:300;color:#1c1714;transform:translateY(-50%);line-height:1.75;white-space:nowrap}
-.de img{position:absolute;pointer-events:none;-webkit-user-drag:none}
-.pi img{position:absolute;pointer-events:none;-webkit-user-drag:none;filter:drop-shadow(0 2px 2px rgba(80,50,25,.22))}
 .ct{display:grid;grid-template-columns:minmax(0,430px) minmax(0,1fr);gap:26px 40px;padding-top:34px;padding-bottom:70px;align-items:start}.ct>.al{grid-column:1/-1}.gp{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;display:flex;justify-content:center;background:#efe5d8;border-radius:16px;padding:26px}.gp .ca{width:100%;max-width:360px;border-width:14px}.ct>*{min-width:0}
 .ct h2{font-size:1.05rem;font-weight:600;color:#2b2420;margin-bottom:10px}
 .th{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px}
@@ -317,7 +315,7 @@ const M=[
 ['mamie','mamie-papi','mamie','grandma','',0,'v'],['papi','mamie-papi','papi','grandpa','',0,'v'],['chat','chien-chat','le chat','the cat','ani',['t',5,5.6],'a'],['chien','chien-chat','le chien','the dog','ani',['t',5,5.6],'a'],['city','city-world-trip','city trip','city trip','',0,'w'],['world','city-world-trip','world trip','world trip','',0,'w']
 ].map(([k,s,fr,e,ch,tx,de])=>({k,s,fr,en:e,ch,tx,de}));
 // décor : une pièce aquarelle, et sur le meuble les objets dessinés sur les affiches. [image, centre %, bas %, hauteur en % de la largeur]
-const S1=43.3,C1=46.9,D={c:['salon',['gramophone',39,S1,8],['roses',61.5,S1,6.6]],m:['salon',['livres',38.5,S1,4.4],['roses',61.5,S1,6.6]],p:['salon',['photo',38.5,S1,3.9],['livres',61.5,S1,4.4]],v:['salon',['tele',39.5,S1,7.6],['roses',61.5,S1,6.6]],a:['salon',['livres',38.5,S1,4.4],['chat',62,S1,6.6]],w:['salon',['valise',39,S1,6.4],['photo',61.5,S1,3.9]],n:['chambre',['sac',38.5,C1,5],['livres',58.5,C1,4.4]],b:['chambre',['cubes',37,C1,4.6],['dino',59.5,C1,5.4]],g:['chambre',['avion',38,C1,5.2],['livres',59,C1,4.4]]};
+const CH=['n','b','g'];
 const C=[['bois clair','light wood','#b98a59'],['noyer','walnut','#5f3f2b'],['noir','black','#221d1a'],['blanc','white','#f7f2ea']];
 let S={sel:['couple'],a:'Léa',b:'Julien',enf:'Alma',ani:'Gribouille',c:2,co:'#b98a59'};
 try{const o=JSON.parse(localStorage.getItem('gdv-mur'));if(o&&o.sel)S={...S,...o,sel:o.sel.filter(k=>M.some(m=>m.k===k))}}catch(e){}
@@ -332,7 +330,8 @@ const cadre=(k,w)=>{const p=M.find(m=>m.k===k);return `<div class="ca" style="${
 function wall(){const h=$('mu').clientHeight,n=S.sel.length,w=Math.round(h*(n>3?.245:n>2?.26:n>1?.275:.29));for(const i of['mu','gp'])$(i).style.setProperty('--c',S.co);
  $('cd').innerHTML=S.sel.map(k=>cadre(k,w)).join('')||`<p style="margin:auto;font-size:1.1rem;color:#4d3b2f">${T('Choisissez une affiche ci-dessous','Choose a poster below')}</p>`;
  const l=S.sel[S.sel.length-1];$('gp').hidden=!l;$('gp').innerHTML=l?cadre(l):'';
- const[f,...o]=D[(M.find(m=>m.k===l)||M[0]).de];$('mu').classList.toggle('chb',f==='chambre');$('de').style.backgroundImage=`url(img/decor/${f}.jpg)`;$('de').innerHTML=o.map(([i,x,b,t])=>`<img src="img/decor/${i}.png" alt="" style="left:${x}%;bottom:${b}%;height:${t}cqw;transform:translateX(-50%)">`).join('')}
+ const f=CH.includes((M.find(m=>m.k===l)||M[0]).de)?'chambre':'salon';$('mu').classList.toggle('chb',f==='chambre');
+ $('de').style.backgroundImage=`url(img/decor/${f}${n>1?'-vide':''}.jpg)`}
 function thumbs(){$('th').innerHTML=M.map(m=>`<button data-k="${m.k}" class="${S.sel.includes(m.k)?'on':''}" aria-pressed="${S.sel.includes(m.k)}"><img src="img/mur/${m.k}_${en()?'en':'fr'}.jpg" alt="" loading="lazy" draggable="false">${T(m.fr,m.en)}</button>`).join('')}
 function form(){const c=S.sel.map(k=>M.find(m=>m.k===k)),h=x=>c.some(m=>m.ch===x),i=(k,l,mx=14)=>`<label>${l}<input id="i-${k}" data-i="${k}" maxlength="${mx}" value="${esc(S[k])}" autocomplete="off"></label>`;
  $('fo').innerHTML=(h('duo')?`<div class="du">${i('a',T('Prénom 1','Name 1'),12)}${i('b',T('Prénom 2','Name 2'),12)}</div>`:'')+(h('enf')?i('enf',T('Prénom de l’enfant','Child’s name'),18):'')+(h('ani')?i('ani',T('Nom de votre compagnon','Your pet’s name'),18):'')
