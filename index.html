@@ -475,7 +475,7 @@
 </footer>
 
 <script src="etsy-data.js?v=19"></script>
-<script src="catalog.js?v=35"></script>
+<script src="catalog.js?v=36"></script>
 <script>
   let curCat='affiches',curSub=null;
   function renderCatalog(){
@@ -498,7 +498,7 @@
       const ph=`<div class="ph"><img src="img/cards/${en?"en":"fr"}/${p.slug}.jpg?v=3" alt="${t(p)}" loading="lazy"></div>`;
       return `<a class="prod in" href="${p.slug}.html">${ph}
         <p class="tag">${t(c)}${s?' · '+t(s):''}</p><h3>${t(p)}</h3><p>${en?p.den:p.dfr}</p>
-        <div class="price">${p.amz?(p.amzfr&&!en?`<b>${p.prix} €</b> livre relié · sur Amazon`:en?`<b>€${p.prix}</b> hardcover book · soon on Amazon`:`<b>${p.prix} €</b> livre relié · bientôt sur Amazon`):p.pl?(en?`<b>€${p.prix}</b> shipped to you`:`<b>${p.prix} €</b> envoyé chez vous`):p.q?(en?`<b>€${p.prix}</b> shipped to you${p.pq?` · <b>€${p.pq}</b> PDF to print`:''}`:`<b>${p.prix} €</b> envoyé chez vous${p.pq?` · <b>${p.pq} €</b> PDF à imprimer`:''}`):p.imp?(en?`<b>€${p.pimp}</b> shipped to you · <b>€${p.prix}</b> PDF to print`:`<b>${p.pimp} €</b> envoyées chez vous · <b>${p.prix} €</b> PDF à imprimer`):p.livre?(en?`<b>€${p.prix}</b> PDF to print`:`<b>${p.prix} €</b> PDF à imprimer`):lettre?(en?`<b>€${p.pp}</b> shipped to you · <b>€${p.pd}</b> PDF to print`:`<b>${p.pp} €</b> envoyées chez vous · <b>${p.pd} €</b> PDF à imprimer`):(en?'<b>€24</b> shipped to you · <b>€10</b> PDF to print':'<b>24 €</b> envoyée chez vous · <b>10 €</b> PDF à imprimer')}</div>
+        <div class="price">${p.amz?(p.amzfr&&!en?`<b>${p.prix} €</b> livre relié · sur Amazon`:en?(p.amzus?`<b>$${p.paus}</b> hardcover book · on Amazon`:`<b>€${p.prix}</b> hardcover book · soon on Amazon`):`<b>${p.prix} €</b> livre relié · bientôt sur Amazon`):p.pl?(en?`<b>€${p.prix}</b> shipped to you`:`<b>${p.prix} €</b> envoyé chez vous`):p.q?(en?`<b>€${p.prix}</b> shipped to you${p.pq?` · <b>€${p.pq}</b> PDF to print`:''}`:`<b>${p.prix} €</b> envoyé chez vous${p.pq?` · <b>${p.pq} €</b> PDF à imprimer`:''}`):p.imp?(en?`<b>€${p.pimp}</b> shipped to you · <b>€${p.prix}</b> PDF to print`:`<b>${p.pimp} €</b> envoyées chez vous · <b>${p.prix} €</b> PDF à imprimer`):p.livre?(en?`<b>€${p.prix}</b> PDF to print`:`<b>${p.prix} €</b> PDF à imprimer`):lettre?(en?`<b>€${p.pp}</b> shipped to you · <b>€${p.pd}</b> PDF to print`:`<b>${p.pp} €</b> envoyées chez vous · <b>${p.pd} €</b> PDF à imprimer`):(en?'<b>€24</b> shipped to you · <b>€10</b> PDF to print':'<b>24 €</b> envoyée chez vous · <b>10 €</b> PDF à imprimer')}</div>
         <span class="see">${en?'see the product':'voir le produit'} →</span></a>`}).join('');
   }
   document.getElementById('enq-home').addEventListener('click',function(e){var b=e.target.closest('.sus button');if(!b)return;document.querySelectorAll('#enq-home .sus button').forEach(function(x){x.classList.toggle('pick',x===b)});var en=document.documentElement.lang==='en',a=document.getElementById('enq-ans');a.textContent=b.dataset.s==='ok'?(en?'Well done, inspector! Eight arms, eight times more crumbs. The books are full of mysteries like this one.':'Bravo, inspecteur ! Huit bras, huit fois plus de miettes. Les livres contiennent plein d\'autres enquêtes comme celle-ci.'):(en?'Not at all! Look closely: who has the most arms?':'Pas du tout ! Regarde bien : qui a le plus de bras ?')});

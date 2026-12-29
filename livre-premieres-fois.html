@@ -222,7 +222,7 @@
   .enq .ans{max-width:720px;margin:0 auto;background:#fffdf8;border:2px dashed #b9ad8a;border-radius:16px;padding:16px 20px;font-weight:600}
   @media (max-width:540px){.sus{gap:8px}.sus button img{height:64px}.enq{padding:28px 14px}}
 </style>
-<!--plus--><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Tes premières fois · album souvenir de la grossesse à 10 ans et au-delà","description":"Tes premières fois : un album souvenir relié de 140 pages à remplir, de la grossesse à 10 ans et au-delà. Disponible sur Amazon.","url":"https://gribouillisdevie.fr/livre-premieres-fois.html","brand":{"@type":"Brand","name":"Gribouillis de vie"},"offers":{"@type":"AggregateOffer","priceCurrency":"EUR","lowPrice":"34.90","highPrice":"34.90","offerCount":1,"availability":"https://schema.org/InStock"},"image":"https://gribouillisdevie.fr/img/livres/premieres-fois/fr_1.jpg"}</script>
+<!--plus--><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Tes premières fois · album souvenir de la grossesse à 10 ans et au-delà","description":"Tes premières fois : un album souvenir relié de 140 pages à remplir, de la grossesse à 10 ans et au-delà. Disponible sur Amazon.","url":"https://gribouillisdevie.fr/livre-premieres-fois.html","brand":{"@type":"Brand","name":"Gribouillis de vie"},"offers":{"@type":"AggregateOffer","priceCurrency":"EUR","lowPrice":"39.60","highPrice":"39.60","offerCount":1,"availability":"https://schema.org/InStock"},"image":"https://gribouillisdevie.fr/img/livres/premieres-fois/fr_1.jpg"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Où l'acheter ?","acceptedAnswer":{"@type":"Answer","text":"Le livre est vendu sur Amazon, le lien est sur cette page."}},{"@type":"Question","name":"Existe-t-il en anglais ?","acceptedAnswer":{"@type":"Answer","text":"Oui, une version anglaise est aussi disponible sur Amazon."}}]}</script>
 <style id="plus-css">
   .plus{max-width:760px;margin:60px auto 10px;color:#3d3a37}
@@ -276,7 +276,7 @@
 </footer>
 
 <script src="etsy-data.js?v=19"></script>
-<script src="catalog.js?v=35"></script>
+<script src="catalog.js?v=36"></script>
 <script>
   const slug='livre-premieres-fois';
   const p=P.find(x=>x.slug===slug)||P[0];
@@ -327,7 +327,7 @@
     const en=document.documentElement.lang==='en', t=T[en?'en':'fr'], tt=o=>en?o.en:o.fr;
     const c=CATS.find(x=>x.id===p.cat), s=c.subs&&c.subs.find(x=>x.id===p.sub);
     const lettre=(p.cat==='lettres'||p.lettre);
-    const F=p.amz?[['papier',t.amzF,p.prix]]:p.q?[['papier',t.jeu,p.prix]]:p.pl?[['papier',t.lotp,p.prix]]:p.livre?[...(p.imp?[['imp',t.imp,p.pimp]]:[]),['papier',p.flab?tt(p.flab):p.cartes?t.cartes:t.livre,p.prix]]:lettre?[['papier',t.lp,p.pp],['pdf',t.pdf,p.pd],['en_',t.en_,p.pd]]:[['papier',t.papier,'24,00'],['pdf',t.pdf,'10,00']];
+    const F=p.amz?[['papier',t.amzF,en&&p.paus?p.paus:p.prix]]:p.q?[['papier',t.jeu,p.prix]]:p.pl?[['papier',t.lotp,p.prix]]:p.livre?[...(p.imp?[['imp',t.imp,p.pimp]]:[]),['papier',p.flab?tt(p.flab):p.cartes?t.cartes:t.livre,p.prix]]:lettre?[['papier',t.lp,p.pp],['pdf',t.pdf,p.pd],['en_',t.en_,p.pd]]:[['papier',t.papier,'24,00'],['pdf',t.pdf,'10,00']];
     if(!F.find(f=>f[0]===fmt)) fmt='papier';
     const id=(en&&p.pen&&fmt!=='imp')?p.pen:p[fmt], d=window.ETSY&&ETSY[id];
     const imgs=d?d[1]:[];
@@ -343,7 +343,7 @@
     document.getElementById('pg').innerHTML=gal+`<div class="info">
       <p class="tag">${tt(c)}${s?' · '+tt(s):''}</p><h1>${tt(p)}</h1><p class="lead">${lead}</p>
       <p class="fmt-l">${t.format}</p>
-      <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
+      <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${p.amz&&en&&p.paus?'$'+f[2]:en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
       ${p.amz?((en?p.amzus:p.amzfr)?`<a class="cta" id="buy" href="https://www.amazon.${en?'com':'fr'}/dp/${en?p.amzus:p.amzfr}" target="_blank" rel="noopener">${en?'order the book on Amazon':'commander le livre sur Amazon'}</a>
       <p class="cta-note">${en?'Printed, bound and shipped by Amazon.':'Imprimé, relié et livré par Amazon.'}</p>`:`<span class="cta" id="buy" style="opacity:.75;cursor:default">${t.amzCta}</span>
       <p class="cta-note">${t.amzNote}</p>`):`<a class="cta" id="buy" href="${L(id)}" target="_blank" rel="noopener">${(en?p.amzus:p.amzfr)?(en?'order the PDF on Etsy':'commander sur Etsy en PDF'):t.cta}</a>
