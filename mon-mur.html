@@ -320,13 +320,14 @@
 </footer>
 
 
-<script src="etsy-data.js?v=19"></script><script src="catalog.js?v=36"></script>
+<script src="etsy-data.js?v=20"></script><script src="catalog.js?v=37"></script>
 <script>
 {
 const $=i=>document.getElementById(i),en=()=>document.documentElement.lang==='en',T=(a,b)=>en()?b:a;
 // clé, produit du catalogue, FR, EN, champ (duo, enf, ani), place du texte [x,y,taille], décor
 const M=[
 ['couple','couple','le couple, un cœur','the couple, one heart','duo',[50,53.2,5],'c'],['couple2','couple','le couple, deux cœurs','the couple, two hearts','duo',[41.5,49.5,4.6],'c'],
+['couple-nous','couple','rien que nous deux, un cœur','just the two of us, one heart','duo',[50,53.2,5],'c'],['couple2-nous','couple','rien que nous deux, deux cœurs','just the two of us, two hearts','duo',[41.5,49.5,4.6],'c'],
 ['grossesse','grossesse','ma grossesse','my pregnancy','',0,'n'],['bebe','bebe','bébé','baby','enf',['t',5,5.6],'b'],['bebe-chretien','bebe-chretien','bébé, version chrétienne','baby, Christian version','enf',['t',5,5.6],'b'],['bebe-juif','bebe-juif','bébé, version juive','baby, Jewish version','enf',['t',5,5.6],'b'],['bebe-musulman','bebe-musulman','bébé, version musulmane','baby, Muslim version','enf',['t',5,5.6],'b'],
 ['fruits-legumes','fruits-legumes','fruits et légumes','fruits and veggies','enf',['f',47.5,3.7],'b'],['maman','maman','maman','mum','',0,'m'],['papa','papa','papa','dad','',0,'p'],['grand','grand','premières fois de grand','big kid','enf',['g',38,4.2],'g'],['betises','betises','les bêtises','little mischief','enf',['s',36.2,3.4],'g'],
 ['mamie','mamie-papi','mamie','grandma','',0,'v'],['papi','mamie-papi','papi','grandpa','',0,'v'],['chat','chien-chat','le chat','the cat','ani',['t',5,5.6],'a'],['chien','chien-chat','le chien','the dog','ani',['t',5,5.6],'a'],['city','city-world-trip','city trip','city trip','',0,'w'],['world','city-world-trip','world trip','world trip','',0,'w']
@@ -346,7 +347,7 @@ const de=n=>(/^[aeiouyhàâäéèêëîïôöûü]/i.test(n)?'d’':'de ')+n;
 const cx=document.createElement('canvas').getContext('2d'),la=t=>{cx.font="300 100px 'Playwrite FR Trad'";return cx.measureText(t).width/100};
 if(document.fonts)document.fonts.load("300 20px 'Playwrite FR Trad'").then(()=>{wall()});
 function txt(m){if(!m.tx)return'';let L,x=50,y,z;const n=(m.ch==='ani'?S.ani:S.enf).trim()||'…';
- if(m.ch==='duo'){[x,y,z]=m.tx;const a=S.a.trim()||'…',b=S.b.trim()||'…',k2=m.k==='couple2';L=[a+' & '+b];
+ if(m.ch==='duo'){[x,y,z]=m.tx;const a=S.a.trim()||'…',b=S.b.trim()||'…',k2=/^couple2/.test(m.k);L=[a+' & '+b];
   // trop long pour le cœur : un prénom au-dessus, l'autre en dessous
   if(la(L[0])*z<=(k2?33:44))z=Math.min(z,(k2?29:41)/la(L[0]));else{L=[a+' &',b];if(k2)x=40.5;else y=50.4;z=Math.min(z,...L.map(l=>(k2?26:36)/la(l)))}}
  else{const k=m.tx[0];y=m.tx[1];z=m.tx[2];L=en()?{t:[n+'’s first moments'],f:[n+'’s first','fruits & veggies'],g:[n+'’s big kid','first moments'],s:[n+'’s first','little mischief']}[k]:{t:['les premières fois '+de(n)],f:['les premiers fruits & légumes',de(n)],g:['les premières fois','de grand '+de(n)],s:['les premières petites','bêtises '+de(n)]}[k];const w={t:88,f:37,g:36,s:32}[k];z=Math.min(z,...L.map(l=>w/la(l)))}
