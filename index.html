@@ -305,8 +305,8 @@
   .grid .gt{grid-column:1/-1;font-family:'Playwrite FR Trad',cursive;font-weight:300;font-size:1.35rem;line-height:1.8;padding:14px 0 .75em;border-bottom:1px solid #e0d2bf;color:#2b2420}
   @media(max-width:700px){
     #pourqui h2{font-size:1.45rem}
-    .fz-in{width:900px;height:222px}.fz-in svg.l{width:900px;height:200px}
-    .fz-in button{width:112px;font-size:.92rem}.fz-in button i{width:90px;height:90px}.fz-in button i img{width:52px;height:52px}
+    .fz{overflow:visible}.fz-in{width:100%;height:322px}.fz-in svg.l{width:100%;height:322px}
+    .fz-in button{font-size:.79rem;line-height:1.2;gap:6px}.fz-in button i{width:74px;height:74px;border-width:3px}.fz-in button i img{width:44px;height:44px}
     .fz-pan{padding:26px 0}.fz-n{display:none}.fz-r{gap:12px;padding-top:18px}.fz-r a{width:148px;font-size:.88rem}.fz-r img{width:148px;height:222px}
     .grid.tout{grid-template-columns:1fr 1fr;gap:22px 14px}.grid.tout .prod>p:not(.tag),.grid.tout .see{display:none}.grid.tout h3{font-size:.95rem}.grid.tout .price{font-size:.8rem;line-height:1.4}
   }
@@ -582,9 +582,10 @@
     const v=[p.prix,p.pimp,p.pq,...(l?[p.pp,p.pd]:[])].filter(Boolean),a=v.length?v:['24,00','10,00'],m=a.reduce((x,y)=>nb(y)<nb(x)?y:x);
     const u=new Set(a).size>1;return en?(u?'from ':'')+'€'+nb(m).toFixed(2):(u?'dès ':'')+m+' €'}
   function renderFrise(){
-    const en=lang(),t=o=>en?o.en:o.fr,m=innerWidth<=700,W=m?900:1120,c=W/WHO.length,h=m?45:56,lo=m?50:62;
-    let d='M0 '+(lo+30),px=0,py=lo+30;WHO.forEach((w,i)=>{const x=c*(i+.5),y=(i%2?lo:0)+h+6;d+=`C${(px+x)/2} ${py} ${(px+x)/2} ${y} ${x} ${y}`;px=x;py=y});d+=`C${(px+W)/2} ${py} ${(px+W)/2} ${h} ${W} ${h}`;
-    document.getElementById('fz-in').innerHTML=`<svg class="l" viewBox="0 0 ${W} ${m?200:230}" aria-hidden="true"><path d="${d}" fill="none" stroke="#a87a4c" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 13"/></svg>`+WHO.map((w,i)=>`<button data-p="${w.id}" class="${w.id===pas?'on':''}" aria-pressed="${w.id===pas}" style="left:${c*i}px;width:${c}px;top:${(i%2?lo:0)+6}px"><i><img src="${w.ic}" alt=""></i>${t(w)}</button>`).join('');
+    const en=lang(),t=o=>en?o.en:o.fr,m=innerWidth<=700,W=m?document.getElementById('fz').clientWidth:1120,n=m?4:WHO.length,c=W/n,h=m?37:56,lo=m?30:62,RH=164;
+    // sur téléphone : deux lignes de quatre, toutes les étapes visibles sans faire glisser
+    let d='';for(let l=0;l<WHO.length;l+=n){const o=l/n*RH;let px=0,py=o+lo+(m?16:30);d+='M0 '+py;WHO.slice(l,l+n).forEach((w,i)=>{const x=c*(i+.5),y=o+(i%2?lo:0)+h+6;d+=`C${(px+x)/2} ${py} ${(px+x)/2} ${y} ${x} ${y}`;px=x;py=y});d+=`C${(px+W)/2} ${py} ${(px+W)/2} ${o+h} ${W} ${o+h}`}
+    document.getElementById('fz-in').innerHTML=`<svg class="l" viewBox="0 0 ${W} ${m?322:230}" aria-hidden="true"><path d="${d}" fill="none" stroke="#a87a4c" stroke-width="${m?3:4}" stroke-linecap="round" stroke-dasharray="1 ${m?10:13}"/></svg>`+WHO.map((w,i)=>`<button data-p="${w.id}" class="${w.id===pas?'on':''}" aria-pressed="${w.id===pas}" style="left:${c*(i%n)}px;width:${c}px;top:${(i%2?lo:0)+6+Math.floor(i/n)*RH}px"><i><img src="${w.ic}" alt=""></i>${t(w)}</button>`).join('');
     const i=WHO.findIndex(w=>w.id===pas),w=WHO[i],L=w.s.map(x=>P.find(p=>p.slug===x)).filter(Boolean),sv=WHO[(i+1)%WHO.length];
     document.getElementById('fz-pan').innerHTML=`<div class="fz-h"><div><h3>${en?w.ten:w.tfr}</h3><p>${en?w.den:w.dfr}</p></div><div class="fz-n"><button data-d="-1" aria-label="${en?'previous products':'produits précédents'}">‹</button><button data-d="1" aria-label="${en?'next products':'produits suivants'}">›</button></div></div>
       <div class="fz-r" id="fz-r">${L.map(p=>`<a href="${p.slug}.html"><img src="img/cards/${en?'en':'fr'}/${p.slug}.jpg?v=3" alt="" loading="lazy"><b>${t(p)}</b><span>${des(p)}</span></a>`).join('')}</div>
@@ -592,6 +593,7 @@
     document.getElementById('fz-all').textContent=en?`see all ${P.length} products at once`:`voir les ${P.length} produits d'un coup`;
     const r=document.getElementById('fz-r');document.querySelector('.fz-n').style.visibility=r.scrollWidth>r.clientWidth+4?'':'hidden';
   }
+  let lw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lw){lw=innerWidth;renderFrise()}});
   function pickPas(id,go){pas=id;renderFrise();const f=document.getElementById('fz'),b=f.querySelector('.on');f.scrollTo({left:b.offsetLeft-(f.clientWidth-b.offsetWidth)/2,behavior:'smooth'});if(go)document.getElementById('pourqui').scrollIntoView({behavior:'smooth'});else if(document.activeElement===document.body)b.focus({preventScroll:true})}
   WHO.forEach(w=>{if(w.img.indexOf('ETSY:')===0){const p=w.img.slice(5).split('/');w.img='https://i.etsystatic.com/55991679/r/il/'+p[0]+'/'+p[1]+'/il_794xN.'+p[1]+'_'+p[2]+'.jpg'}});
   const TYPES=[
