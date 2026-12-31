@@ -277,10 +277,11 @@
 
 <script src="etsy-data.js?v=20"></script>
 <script src="catalog.js?v=37"></script>
+<script src="langue.js?v=1"></script>
 <script>
   const slug='chasses-au-tresor-lot';
   const p=P.find(x=>x.slug===slug)||P[0];
-  let fmt=new URLSearchParams(location.search).get('f')||(p.imp?'imp':'papier'), idx=0;
+  let fmt=(new URLSearchParams(location.search).get('f')||(p.imp?'imp':'papier')).replace('en_','pdf'), idx=0;
   const T={
     fr:{papier:'affiche papier',pdf:'PDF à imprimer',lp:'lettres imprimées',en_:'PDF en anglais',format:'choisissez le format',
       cta:'commander sur Etsy',note:'Le paiement se fait pour l’instant sur Etsy, en toute sécurité.',
@@ -318,14 +319,14 @@
       lt:'the room settings are decoration ideas; your poster comes without a watermark.'}
   };
   function render(){
-    const en=document.documentElement.lang==='en', t=T[en?'en':'fr'], tt=o=>en?o.en:o.fr;
+    const en=document.documentElement.lang==='en', t=T[en?'en':'fr'], tt=o=>en?o.en:o.fr, pe=LG.get()==='en';
     const c=CATS.find(x=>x.id===p.cat), s=c.subs&&c.subs.find(x=>x.id===p.sub);
     const lettre=(p.cat==='lettres'||p.lettre);
-    const F=p.q?[['papier',t.jeu,p.prix],...(p.pq?[['pdf',t.pdf,p.pq]]:[])]:p.pl?[['papier',t.lotp,p.prix]]:p.livre?[...(p.imp?[['imp',t.imp,p.pimp]]:[]),['papier',p.flab?tt(p.flab):p.cartes?t.cartes:t.livre,p.prix]]:lettre?[['papier',t.lp,p.pp],['pdf',t.pdf,p.pd],['en_',t.en_,p.pd]]:[['papier',t.papier,'24,00'],['pdf',t.pdf,'10,00']];
-    const az=en?p.amzus:p.amzfr; if(az&&p.livre){F[F.length-1][1]=en?'PDF book to print · on Etsy':'livre PDF à imprimer · sur Etsy';F.push(['amz',en?'printed book · on Amazon':'livre imprimé · sur Amazon',en?p.paus:p.pafr])}
+    const F=p.q?[['papier',t.jeu,p.prix],...(p.pq?[['pdf',t.pdf,p.pq]]:[])]:p.pl?[['papier',t.lotp,p.prix]]:p.livre?[...(p.imp?[['imp',t.imp,p.pimp]]:[]),['papier',p.flab?tt(p.flab):p.cartes?t.cartes:t.livre,p.prix]]:lettre?[['papier',t.lp,p.pp],['pdf',t.pdf,p.pd]]:[['papier',t.papier,'24,00'],['pdf',t.pdf,'10,00']];
+    const az=pe?p.amzus:p.amzfr; if(az&&p.livre){F[F.length-1][1]=en?'PDF book to print · on Etsy':'livre PDF à imprimer · sur Etsy';F.push(['amz',en?'printed book · on Amazon':'livre imprimé · sur Amazon',pe?(en?p.paus:''):p.pafr])}
     if(!F.find(f=>f[0]===fmt)) fmt='papier';
-    const id=(en&&p.pden&&fmt==='pdf')?p.pden:(en&&p.pen&&fmt!=='imp')?p.pen:p[fmt==='amz'?'papier':fmt], d=window.ETSY&&ETSY[id];
-    const imgs=d?d[1]:[];
+    const id=LG.id(p,fmt);
+    const imgs=LG.photos(p,fmt);
     if(idx>=imgs.length) idx=0;
     const lead=(ETSY[p.papier]&&ETSY[p.papier][0]&&!en)?ETSY[p.papier][0]:(en?p.den:p.dfr);
     document.title=tt(p)+' · Gribouillis de vie';
@@ -337,23 +338,24 @@
     const how=fmt==='amz'?(en?['Click the button to open the book on Amazon','Order it as usual on Amazon']:['Cliquez sur le bouton pour ouvrir le livre sur Amazon','Commandez-le comme d’habitude sur Amazon']):fmt==='imp'?t.howImp:(p.hwp&&fmt==='pdf')?tt(p.hwp):p.hw?tt(p.hw):p.livre?(p.cartes?t.howCar:t.howLiv):lettre?t.howLL:t.howL;
     document.getElementById('pg').innerHTML=gal+`<div class="info">
       <p class="tag">${tt(c)}${s?' · '+tt(s):''}</p><h1>${tt(p)}</h1><p class="lead">${lead}</p>
+      ${LG.html()}
       <p class="fmt-l">${t.format}</p>
-      <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${!f[2]?(en?'see price':'voir le prix'):f[0]==='amz'&&en?'$'+f[2]:en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
-      ${fmt==='amz'?`<a class="cta" id="buy" href="https://www.amazon.${en?'com':'fr'}/dp/${az}" target="_blank" rel="noopener">${en?'order on Amazon':'commander sur Amazon'}</a>
-      <p class="cta-note">${en?'Paperback, shipped by Amazon.':'Livre broché, livré par Amazon.'}</p>`:`<a class="cta" id="buy" href="${L(id)}" target="_blank" rel="noopener">${az&&p.livre?(en?'order on Etsy':'commander sur Etsy'):t.cta}</a>
+      <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${!f[2]?(en?'see price':'voir le prix'):f[0]==='amz'&&en&&pe?'$'+f[2]:en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
+      ${fmt==='amz'?`<a class="cta" id="buy" href="https://www.amazon.${en&&pe?'com':'fr'}/dp/${az}" target="_blank" rel="noopener">${en?'order on Amazon':'commander sur Amazon'}</a>
+      <p class="cta-note">${en?'Paperback, shipped by Amazon.':'Livre broché, livré par Amazon.'}</p>`:`${LG.rappel(p,fmt)}<a class="cta" id="buy" href="${L(id)}" target="_blank" rel="noopener">${az&&p.livre?(en?'order on Etsy':'commander sur Etsy'):t.cta}</a>
       <p class="cta-note">${t.note}</p>`}
-      <div class="det"><h2>${t.what}</h2><ul>${list.map(x=>`<li>${x}</li>`).join('')}</ul>
+      <div class="det"><h2>${t.what}</h2><ul>${LG.txt(list).map(x=>`<li>${x}</li>`).join('')}</ul>
       <h2>${t.how}</h2><ul>${how.map(x=>`<li>${x}</li>`).join('')}</ul>${(lettre||p.livre||p.q||p.pl)?'':`<p style="margin-top:18px;font-size:.85rem">${t.lt}</p>`}</div></div>`;
   }
   function media(m,a){return /\.mp4$/.test(m)?`<video src="${m}" autoplay muted loop playsinline controls></video>`:`<img id="mi" src="${etsyImg(m,'794xN')}" alt="${a||''}">`}
-  function show(i){const en=document.documentElement.lang==='en';const d=ETSY[(en&&p.pden&&fmt==='pdf')?p.pden:(en&&p.pen&&fmt!=='imp')?p.pen:p[fmt==='amz'?'papier':fmt]];if(!d)return;const n=d[1].length;idx=(i+n)%n;document.getElementById('mw').innerHTML=media(d[1][idx],en?p.en:p.fr);
+  function show(i){const en=document.documentElement.lang==='en';const d=LG.photos(p,fmt),n=d.length;if(!n)return;idx=(i+n)%n;document.getElementById('mw').innerHTML=media(d[idx],en?p.en:p.fr);
     document.querySelectorAll('.thumbs button').forEach((b,k)=>b.classList.toggle('on',k===idx));document.querySelector('.count').textContent=(idx+1)+' / '+n;
     const tb=document.querySelectorAll('.thumbs button')[idx];tb&&tb.scrollIntoView({block:'nearest',inline:'nearest'});}
   document.getElementById('pg').addEventListener('click',e=>{
     const th=e.target.closest('.thumbs button'); if(th){show(+th.dataset.i);return}
     if(e.target.closest('.prev')){show(idx-1);return}
     if(e.target.closest('.next')){show(idx+1);return}
-    const f=e.target.closest('.fmts button'); if(f){fmt=f.dataset.f;idx=0;render();history.replaceState(null,'','?f='+fmt)}
+    const f=e.target.closest('.fmts button'); if(f){fmt=f.dataset.f;idx=0;render();const u=new URLSearchParams(location.search);u.set('f',fmt);history.replaceState(null,'','?'+u)}
   });
   document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)});
   let sx=null;document.addEventListener('touchstart',e=>{if(e.target.closest('.main'))sx=e.touches[0].clientX},{passive:true});
@@ -361,6 +363,7 @@
   function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-fr]').forEach(el=>{const v=el.getAttribute('data-'+l);if(v!==null)el.innerHTML=v});
     document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));try{localStorage.setItem('gdv-lang',l)}catch(e){}render()}
   document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+  window.LGchange=()=>{idx=0;render()};
   render(); try{if(localStorage.getItem('gdv-lang')==='en')setLang('en')}catch(e){}
 </script>
 <script src="partage.js?v=3"></script>
