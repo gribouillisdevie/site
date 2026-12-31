@@ -345,7 +345,7 @@
       <p class="fmt-l">${t.format}</p>
       <div class="fmts">${F.map(f=>`<button data-f="${f[0]}" class="${f[0]===fmt?'on':''}">${f[1]}<b>${p.amz&&en&&p.paus?'$'+f[2]:en?'€'+f[2]:f[2]+' €'}</b></button>`).join('')}</div>
       ${p.amz?((en?p.amzus:p.amzfr)?`<a class="cta" id="buy" href="https://www.amazon.${en?'com':'fr'}/dp/${en?p.amzus:p.amzfr}" target="_blank" rel="noopener">${p.amzus&&p.amzfr?(en?'order the English book':'commander le livre en français'):(en?'order the book on Amazon':'commander le livre sur Amazon')}</a>
-      ${p.amzus&&p.amzfr?`<a class="cta cta-amz" id="buy2" style="margin-top:12px" href="https://www.amazon.${en?'fr':'com'}/dp/${en?p.amzfr:p.amzus}" target="_blank" rel="noopener">${en?'order the French book, “Tes premières fois”':'commander le livre en anglais, « Your Firsts »'}</a>`:''}
+      ${p.amzus&&p.amzfr?`<a class="cta cta-amz" id="buy2" style="margin-top:12px" href="https://www.amazon.fr/dp/${en?p.amzfr:p.amzus}" target="_blank" rel="noopener">${en?'order the French book, “Tes premières fois”':'commander le livre en anglais, « Your Firsts »'}</a>`:''}
       <p class="cta-note">${en?'Printed, bound and shipped by Amazon.':'Imprimé, relié et livré par Amazon.'}</p>`:`<span class="cta" id="buy" style="opacity:.75;cursor:default">${t.amzCta}</span>
       <p class="cta-note">${t.amzNote}</p>`):`<a class="cta" id="buy" href="${L(id)}" target="_blank" rel="noopener">${(en?p.amzus:p.amzfr)?(en?'order the PDF on Etsy':'commander sur Etsy en PDF'):t.cta}</a>
       <p class="cta-note">${t.note}</p>
