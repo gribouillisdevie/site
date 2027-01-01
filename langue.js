@@ -15,7 +15,7 @@
       if(en&&f==='pdf'&&p.pden)return p.pden;
       if(en&&p.pen&&f!=='imp')return p.pen;
       return p[f==='amz'?'papier':f]},
-    photos:function(p,f){var d=window.ETSY&&(ETSY[LG.id(p,f)]||ETSY[p.papier]);return d?d[1]:[]},
+    photos:function(p,f){if(f==='amz'&&p.phamz&&LG.get()==='fr')return p.phamz;var d=window.ETSY&&(ETSY[LG.id(p,f)]||ETSY[p.papier]);return d?d[1]:[]},
     html:function(){var l=LG.get(),s=site()==='en';
       return '<p class="fmt-l">'+(s?'choose the language of your product':'choisissez la langue du produit')+'</p><div class="lgs" role="group">'+
         [['fr',s?'French':'français'],['en',s?'English':'anglais']].map(function(x){return '<button data-l="'+x[0]+'" class="'+(l===x[0]?'on':'')+'" aria-pressed="'+(l===x[0])+'">'+x[1]+'</button>'}).join('')+'</div>'},
