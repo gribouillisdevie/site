@@ -763,10 +763,10 @@ module.exports = {
   'enigmes-mystere-au-parc': enigmes(
     "Livre-jeu d'enquête dès 10 ans, Mystère au parc d'attractions",
     [
-      "Une grande enquête de 54 pages, en 5 chapitres, avec 320 suspects. Le lecteur avance d'indice en indice pour résoudre le mystère du parc d'attractions.",
+      "Une grande enquête de 72 pages, en 5 chapitres, avec 320 suspects. Le lecteur avance d'indice en indice pour résoudre le mystère du parc d'attractions.",
       "Les solutions sont en QR code, pour ne pas tricher par erreur. Pour les enfants dès 10 ans, et pour les adultes qui aiment les énigmes."
     ],
-    ["Une enquête de 54 pages en 5 chapitres", "320 suspects", "Les solutions en QR code", "PDF à imprimer (7,90 €) ou livre broché sur Amazon"],
+    ["Une enquête de 72 pages en 5 chapitres", "320 suspects", "Les solutions en QR code", "PDF à imprimer (7,90 €) ou livre broché sur Amazon"],
     [["Existe-t-il en livre papier ?", "Oui, il est aussi vendu en livre broché sur Amazon."], faqPdf]
   ),
 
